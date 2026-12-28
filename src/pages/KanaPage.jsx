@@ -12,6 +12,7 @@ import { current, firstTryCorrect, isDone, isFirstTry, scramble, shuffle, startR
 import { answer, due } from '../domain/schedule.js';
 import { NotFoundPage } from './NotFoundPage.jsx';
 import { Lines } from '../components/Lines.jsx';
+import { StrokePicker } from '../components/StrokeOrder.jsx';
 
 const REVIEW_SIZE = 10;
 
@@ -91,6 +92,7 @@ function Kana({ script }) {
         </ul>
         {speak && <p className="small muted">Tekan huruf untuk mendengar suara perangkat</p>}
       </section>
+      {group.id !== 'khusus' && <section className="section"><h2>Urutan goresan</h2><StrokePicker key={group.id} chars={[...new Set(group.items.flatMap(i => [...i.id]))]} /></section>}
       {group.words.length > 0 && <section className="section"><h2>Kata untuk dibaca</h2><Vocab words={group.words.map(w => kanaWord[w])} /></section>}
       <button type="button" className="btn primary" onClick={() => begin(group.items)}>Latih kelompok ini</button>
       <p><Link to={`/pelajaran/kana/${other.id}`}>Buka {other.name}</Link></p>

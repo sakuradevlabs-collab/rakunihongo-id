@@ -1,0 +1,268 @@
+=== N5 | Angka
+一 | satu | イチ、イツ | ひと、ひと（つ） | 一つ=ひとつ=satu buah; 一月=いちがつ=Januari; 一人=ひとり=satu orang
+二 | dua | ニ | ふた、ふた（つ） | 二つ=ふたつ=dua buah; 二月=にがつ=Februari; 二人=ふたり=dua orang
+三 | tiga | サン | み、みっ（つ） | 三つ=みっつ=tiga buah; 三月=さんがつ=Maret; 三日=みっか=tanggal tiga, tiga hari
+四 | empat | シ | よん、よ、よっ（つ） | 四つ=よっつ=empat buah; 四月=しがつ=April; 四時=よじ=pukul empat
+五 | lima | ゴ | いつ、いつ（つ） | 五つ=いつつ=lima buah; 五月=ごがつ=Mei; 五日=いつか=tanggal lima, lima hari
+六 | enam | ロク | む、むっ（つ） | 六つ=むっつ=enam buah; 六月=ろくがつ=Juni; 六時=ろくじ=pukul enam
+七 | tujuh | シチ | なな、なな（つ） | 七つ=ななつ=tujuh buah; 七月=しちがつ=Juli; 七時=しちじ=pukul tujuh
+八 | delapan | ハチ | や、やっ（つ） | 八つ=やっつ=delapan buah; 八月=はちがつ=Agustus; 八時=はちじ=pukul delapan
+九 | sembilan | キュウ、ク | ここの、ここの（つ） | 九つ=ここのつ=sembilan buah; 九月=くがつ=September; 九時=くじ=pukul sembilan
+十 | sepuluh | ジュウ | とお | 十=とお=sepuluh buah; 十月=じゅうがつ=Oktober; 十時=じゅうじ=pukul sepuluh
+=== N5 | Bilangan besar dan uang
+百 | ratus | ヒャク | - | 百=ひゃく=seratus; 三百=さんびゃく=tiga ratus; 百円=ひゃくえん=seratus yen
+千 | ribu | セン | ち | 千=せん=seribu; 三千=さんぜん=tiga ribu; 千円=せんえん=seribu yen
+万 | sepuluh ribu | マン、バン | - | 一万=いちまん=sepuluh ribu; 十万=じゅうまん=seratus ribu; 百万=ひゃくまん=satu juta
+円 | yen, bulat | エン | まる（い） | 五円=ごえん=lima yen; 円い=まるい=bulat; 十円=じゅうえん=sepuluh yen
+半 | setengah | ハン | なか（ば） | 半分=はんぶん=setengah; 二時半=にじはん=pukul setengah tiga; 半年=はんとし=setengah tahun
+何 | apa, berapa | カ | なに、なん | 何=なに=apa; 何時=なんじ=pukul berapa; 何人=なんにん=berapa orang
+=== N5 | Hari dan unsur alam
+日 | matahari, hari | ニチ、ジツ | ひ、か | 日本=にほん=Jepang; 日=ひ=hari; 二日=ふつか=tanggal dua, dua hari
+月 | bulan | ゲツ、ガツ | つき | 月=つき=bulan; 今月=こんげつ=bulan ini; 月よう日=げつようび=hari Senin
+火 | api | カ | ひ | 火=ひ=api; 火よう日=かようび=hari Selasa; 火山=かざん=gunung berapi
+水 | air | スイ | みず | 水=みず=air; 水よう日=すいようび=hari Rabu; 水道=すいどう=air ledeng
+木 | pohon, kayu | モク、ボク | き | 木=き=pohon; 木よう日=もくようび=hari Kamis; 大木=たいぼく=pohon besar
+金 | emas, uang | キン、コン | かね | お金=おかね=uang; 金よう日=きんようび=hari Jumat; 金=きん=emas
+土 | tanah | ド、ト | つち | 土=つち=tanah; 土よう日=どようび=hari Sabtu; 土地=とち=lahan
+天 | langit | テン | あま | 天気=てんき=cuaca; 天の川=あまのがわ=galaksi Bima Sakti
+気 | udara, perasaan | キ、ケ | - | 元気=げんき=sehat, bersemangat; 電気=でんき=listrik, lampu; 人気=にんき=popularitas
+雨 | hujan | ウ | あめ、あま | 雨=あめ=hujan; 大雨=おおあめ=hujan lebat; 雨水=あまみず=air hujan
+山 | gunung | サン | やま | 山=やま=gunung; 山道=やまみち=jalan gunung; 高山=こうざん=gunung tinggi
+川 | sungai | セン | かわ | 川=かわ=sungai; 小川=おがわ=sungai kecil
+=== N5 | Orang dan keluarga
+人 | orang | ジン、ニン | ひと | 人=ひと=orang; 日本人=にほんじん=orang Jepang; 三人=さんにん=tiga orang
+男 | laki-laki | ダン、ナン | おとこ | 男の人=おとこのひと=pria; 男の子=おとこのこ=anak laki-laki; 男子=だんし=siswa laki-laki
+女 | perempuan | ジョ、ニョ | おんな | 女の人=おんなのひと=wanita; 女の子=おんなのこ=anak perempuan; 女子=じょし=siswa perempuan
+子 | anak | シ、ス | こ | 子ども=こども=anak; 子犬=こいぬ=anak anjing; 女子=じょし=siswa perempuan
+父 | ayah | フ | ちち | 父=ちち=ayah saya; お父さん=おとうさん=ayah (orang lain); 父母=ふぼ=ayah dan ibu
+母 | ibu | ボ | はは | 母=はは=ibu saya; お母さん=おかあさん=ibu (orang lain); 母国=ぼこく=tanah air
+友 | teman | ユウ | とも | 友だち=ともだち=teman; 友人=ゆうじん=teman; 親友=しんゆう=sahabat
+名 | nama | メイ、ミョウ | な | 名前=なまえ=nama; 有名=ゆうめい=terkenal; 名人=めいじん=orang yang sangat ahli
+=== N5 | Letak dan arah
+上 | atas | ジョウ | うえ、あ（がる）、のぼ（る） | 上=うえ=atas; 上がる=あがる=naik; 上手=じょうず=pandai
+下 | bawah | カ、ゲ | した、さ（がる）、くだ（さい） | 下=した=bawah; 下がる=さがる=turun; 地下=ちか=bawah tanah
+中 | tengah, dalam | チュウ | なか | 中=なか=dalam; 中国=ちゅうごく=Tiongkok; 一日中=いちにちじゅう=sepanjang hari
+外 | luar | ガイ、ゲ | そと、ほか | 外=そと=luar; 外国=がいこく=luar negeri; 外国人=がいこくじん=orang asing
+前 | depan, sebelum | ゼン | まえ | 前=まえ=depan, sebelum; 午前=ごぜん=pagi, sebelum tengah hari; 名前=なまえ=nama
+後 | belakang, sesudah | ゴ、コウ | うし（ろ）、あと、のち | 後ろ=うしろ=belakang; 午後=ごご=siang, setelah tengah hari; 後=あと=sesudah
+左 | kiri | サ | ひだり | 左=ひだり=kiri; 左手=ひだりて=tangan kiri; 左右=さゆう=kiri dan kanan
+右 | kanan | ウ、ユウ | みぎ | 右=みぎ=kanan; 右手=みぎて=tangan kanan; 左右=さゆう=kiri dan kanan
+東 | timur | トウ | ひがし | 東=ひがし=timur; 東口=ひがしぐち=pintu timur; 東京=とうきょう=Tokyo
+西 | barat | セイ、サイ | にし | 西=にし=barat; 西口=にしぐち=pintu barat; 西洋=せいよう=Barat
+南 | selatan | ナン | みなみ | 南=みなみ=selatan; 南口=みなみぐち=pintu selatan; 東南=とうなん=tenggara
+北 | utara | ホク | きた | 北=きた=utara; 北口=きたぐち=pintu utara; 東北=とうほく=timur laut, wilayah Tohoku
+=== N5 | Waktu
+時 | waktu, jam | ジ | とき | 時間=じかん=waktu; 時=とき=saat; 時計=とけい=jam
+分 | bagian, menit, mengerti | ブン、フン、ブ | わ（かる）、わ（ける） | 分かる=わかる=mengerti; 五分=ごふん=lima menit; 自分=じぶん=diri sendiri
+間 | antara | カン、ケン | あいだ、ま | 間=あいだ=antara; 時間=じかん=waktu; 一週間=いっしゅうかん=satu minggu
+今 | sekarang | コン | いま | 今=いま=sekarang; 今週=こんしゅう=minggu ini; 今日=きょう=hari ini
+年 | tahun | ネン | とし | 今年=ことし=tahun ini; 来年=らいねん=tahun depan; 年=とし=tahun, usia
+毎 | setiap | マイ | - | 毎日=まいにち=setiap hari; 毎朝=まいあさ=setiap pagi; 毎週=まいしゅう=setiap minggu
+先 | lebih dulu, ujung | セン | さき | 先生=せんせい=guru; 先月=せんげつ=bulan lalu; 先に=さきに=lebih dulu
+午 | tengah hari | ゴ | - | 午前=ごぜん=pagi, sebelum tengah hari; 午後=ごご=siang, setelah tengah hari; 正午=しょうご=tepat tengah hari
+来 | datang | ライ | く（る）、き、こ | 来る=くる=datang; 来週=らいしゅう=minggu depan; 来月=らいげつ=bulan depan
+=== N5 | Sekolah dan bahasa
+学 | belajar | ガク | まな（ぶ） | 学校=がっこう=sekolah; 学生=がくせい=siswa, mahasiswa; 大学=だいがく=universitas
+校 | sekolah | コウ | - | 高校=こうこう=SMA; 校長=こうちょう=kepala sekolah; 小学校=しょうがっこう=SD
+生 | hidup, lahir | セイ、ショウ | い（きる）、う（まれる）、なま | 生きる=いきる=hidup; 生まれる=うまれる=lahir; 一生=いっしょう=seumur hidup
+本 | buku, asal | ホン | もと | 本=ほん=buku; 日本語=にほんご=bahasa Jepang; 本屋=ほんや=toko buku
+語 | bahasa, bercerita | ゴ | かた（る） | 英語=えいご=bahasa Inggris; 外国語=がいこくご=bahasa asing; 物語=ものがたり=cerita
+国 | negara | コク | くに | 国=くに=negara; 外国=がいこく=luar negeri; 国語=こくご=bahasa nasional
+電 | listrik | デン | - | 電話=でんわ=telepon; 電車=でんしゃ=kereta listrik; 電気=でんき=listrik, lampu
+車 | kendaraan | シャ | くるま | 車=くるま=mobil; 電車=でんしゃ=kereta listrik; 自転車=じてんしゃ=sepeda
+=== N5 | Kegiatan
+見 | melihat | ケン | み（る）、み（せる） | 見る=みる=melihat; 見せる=みせる=memperlihatkan; 意見=いけん=pendapat
+聞 | mendengar, bertanya | ブン | き（く）、き（こえる） | 聞く=きく=mendengar, bertanya; 聞こえる=きこえる=terdengar; 新聞=しんぶん=surat kabar
+読 | membaca | ドク | よ（む） | 読む=よむ=membaca; 読み方=よみかた=cara membaca; 読書=どくしょ=membaca buku
+書 | menulis | ショ | か（く） | 書く=かく=menulis; 辞書=じしょ=kamus; 図書館=としょかん=perpustakaan
+話 | berbicara | ワ | はな（す）、はなし | 話す=はなす=berbicara; 話=はなし=cerita; 会話=かいわ=percakapan
+食 | makan | ショク | た（べる）、く（う） | 食べる=たべる=makan; 食べ物=たべもの=makanan; 食堂=しょくどう=kantin
+行 | pergi, mengadakan | コウ、ギョウ | い（く）、おこな（う） | 行く=いく=pergi; 銀行=ぎんこう=bank; 旅行=りょこう=perjalanan
+出 | keluar | シュツ | で（る）、だ（す） | 出る=でる=keluar; 出す=だす=mengeluarkan; 出口=でぐち=pintu keluar
+入 | masuk | ニュウ | はい（る）、い（れる） | 入る=はいる=masuk; 入れる=いれる=memasukkan; 入学=にゅうがく=masuk sekolah
+休 | istirahat, libur | キュウ | やす（む） | 休む=やすむ=beristirahat, libur; 休み=やすみ=hari libur; 休日=きゅうじつ=hari libur
+=== N5 | Sifat
+大 | besar | ダイ、タイ | おお（きい） | 大きい=おおきい=besar; 大学=だいがく=universitas; 大切=たいせつ=penting
+小 | kecil | ショウ | ちい（さい）、こ | 小さい=ちいさい=kecil; 小学生=しょうがくせい=murid SD; 小鳥=ことり=burung kecil
+高 | tinggi, mahal | コウ | たか（い） | 高い=たかい=tinggi, mahal; 高校=こうこう=SMA; 高校生=こうこうせい=siswa SMA
+長 | panjang, pemimpin | チョウ | なが（い） | 長い=ながい=panjang; 社長=しゃちょう=direktur; 部長=ぶちょう=kepala bagian
+白 | putih | ハク | しろ、しろ（い） | 白い=しろい=putih; 白=しろ=warna putih; 白紙=はくし=kertas kosong
+=== N4 | Keluarga dan orang
+私 | saya, pribadi | シ | わたし、わたくし | 私=わたし=saya; 私立=しりつ=swasta
+兄 | kakak laki-laki | ケイ、キョウ | あに | 兄=あに=kakak laki-laki saya; お兄さん=おにいさん=kakak laki-laki (orang lain); 兄弟=きょうだい=saudara kandung
+弟 | adik laki-laki | テイ、ダイ | おとうと | 弟=おとうと=adik laki-laki; 兄弟=きょうだい=saudara kandung
+姉 | kakak perempuan | シ | あね | 姉=あね=kakak perempuan saya; お姉さん=おねえさん=kakak perempuan (orang lain); 姉妹=しまい=kakak beradik perempuan
+妹 | adik perempuan | マイ | いもうと | 妹=いもうと=adik perempuan; 姉妹=しまい=kakak beradik perempuan
+親 | orang tua, akrab | シン | おや、した（しい） | 親=おや=orang tua; 両親=りょうしん=kedua orang tua; 親切=しんせつ=baik hati
+族 | keluarga, suku | ゾク | - | 家族=かぞく=keluarga; 水族館=すいぞくかん=akuarium
+者 | orang | シャ | もの | 医者=いしゃ=dokter; 学者=がくしゃ=ilmuwan; 若者=わかもの=anak muda
+員 | anggota | イン | - | 会社員=かいしゃいん=karyawan; 店員=てんいん=pelayan toko; 駅員=えきいん=petugas stasiun
+主 | tuan, utama | シュ | ぬし、おも | 主人=しゅじん=suami saya; ご主人=ごしゅじん=suami (orang lain); 主な=おもな=utama
+=== N4 | Tubuh dan hati
+体 | badan | タイ | からだ | 体=からだ=badan; 体力=たいりょく=stamina; 体重=たいじゅう=berat badan
+口 | mulut, pintu | コウ | くち | 口=くち=mulut; 入口=いりぐち=pintu masuk; 人口=じんこう=jumlah penduduk
+目 | mata | モク | め | 目=め=mata; 目的=もくてき=tujuan; 二番目=にばんめ=yang kedua
+手 | tangan | シュ | て | 手=て=tangan; 手紙=てがみ=surat; 歌手=かしゅ=penyanyi
+足 | kaki, cukup | ソク | あし、た（りる） | 足=あし=kaki; 足りる=たりる=cukup; 一足=いっそく=sepasang (sepatu)
+心 | hati | シン | こころ | 心=こころ=hati; 安心=あんしん=rasa lega; 中心=ちゅうしん=pusat
+力 | tenaga | リョク、リキ | ちから | 力=ちから=tenaga; 協力=きょうりょく=kerja sama; 学力=がくりょく=kemampuan belajar
+思 | berpikir, merasa | シ | おも（う） | 思う=おもう=berpikir; 思い出す=おもいだす=teringat; 思い出=おもいで=kenangan
+考 | memikirkan | コウ | かんが（える） | 考える=かんがえる=memikirkan; 考え=かんがえ=pemikiran; 参考=さんこう=acuan
+知 | tahu | チ | し（る） | 知る=しる=mengetahui; 知らせる=しらせる=memberitahukan; 知人=ちじん=kenalan
+=== N4 | Hewan dan makanan
+犬 | anjing | ケン | いぬ | 犬=いぬ=anjing; 子犬=こいぬ=anak anjing; 番犬=ばんけん=anjing penjaga
+牛 | sapi | ギュウ | うし | 牛=うし=sapi; 牛肉=ぎゅうにく=daging sapi; 牛乳=ぎゅうにゅう=susu sapi
+鳥 | burung | チョウ | とり | 鳥=とり=burung; 小鳥=ことり=burung kecil; 白鳥=はくちょう=angsa
+魚 | ikan | ギョ | さかな、うお | 魚=さかな=ikan; 魚屋=さかなや=toko ikan; 金魚=きんぎょ=ikan mas hias
+肉 | daging | ニク | - | 肉=にく=daging; 牛肉=ぎゅうにく=daging sapi; 鳥肉=とりにく=daging ayam
+飯 | nasi, makan | ハン | めし | ご飯=ごはん=nasi, makan; 朝ご飯=あさごはん=sarapan; 夕飯=ゆうはん=makan malam
+茶 | teh | チャ、サ | - | お茶=おちゃ=teh; 茶色=ちゃいろ=warna cokelat; 喫茶店=きっさてん=kedai kopi
+料 | bahan, biaya | リョウ | - | 料理=りょうり=masakan; 料金=りょうきん=biaya; 無料=むりょう=gratis
+理 | alasan, aturan | リ | - | 理由=りゆう=alasan; 地理=ちり=geografi; 無理=むり=mustahil, memaksakan
+飲 | minum | イン | の（む） | 飲む=のむ=minum; 飲み物=のみもの=minuman; 飲食店=いんしょくてん=rumah makan
+味 | rasa | ミ | あじ | 味=あじ=rasa; 意味=いみ=arti; 趣味=しゅみ=hobi
+品 | barang | ヒン | しな | 品物=しなもの=barang; 作品=さくひん=karya; 食品=しょくひん=bahan makanan
+=== N4 | Alam dan musim
+春 | musim semi | シュン | はる | 春=はる=musim semi; 春休み=はるやすみ=libur musim semi; 春分=しゅんぶん=hari ekuinoks musim semi
+夏 | musim panas | カ | なつ | 夏=なつ=musim panas; 夏休み=なつやすみ=libur musim panas; 初夏=しょか=awal musim panas
+秋 | musim gugur | シュウ | あき | 秋=あき=musim gugur; 秋分=しゅうぶん=hari ekuinoks musim gugur
+冬 | musim dingin | トウ | ふゆ | 冬=ふゆ=musim dingin; 冬休み=ふゆやすみ=libur musim dingin; 春夏秋冬=しゅんかしゅうとう=empat musim
+花 | bunga | カ | はな | 花=はな=bunga; 花見=はなみ=melihat bunga sakura; 花火=はなび=kembang api
+海 | laut | カイ | うみ | 海=うみ=laut; 海外=かいがい=luar negeri; 北海道=ほっかいどう=Hokkaido
+野 | ladang, padang | ヤ | の | 野菜=やさい=sayur; 野球=やきゅう=bisbol; 分野=ぶんや=bidang
+田 | sawah | デン | た | 田んぼ=たんぼ=sawah; 田中=たなか=Tanaka (nama); 水田=すいでん=sawah berair
+空 | langit, kosong | クウ | そら、あ（く）、から | 空=そら=langit; 空気=くうき=udara; 空港=くうこう=bandara
+風 | angin, gaya | フウ | かぜ | 風=かぜ=angin; 台風=たいふう=topan; 和風=わふう=gaya Jepang
+地 | tanah, tempat | チ、ジ | - | 地図=ちず=peta; 地下鉄=ちかてつ=kereta bawah tanah; 地震=じしん=gempa bumi
+世 | dunia, zaman | セイ、セ | よ | 世界=せかい=dunia; 世話=せわ=perawatan, bantuan; 世の中=よのなか=masyarakat, dunia ini
+界 | dunia, batas | カイ | - | 世界=せかい=dunia; 世界中=せかいじゅう=seluruh dunia
+=== N4 | Warna dan sifat
+赤 | merah | セキ | あか、あか（い） | 赤い=あかい=merah; 赤ちゃん=あかちゃん=bayi; 赤道=せきどう=khatulistiwa
+青 | biru | セイ | あお、あお（い） | 青い=あおい=biru; 青空=あおぞら=langit biru; 青年=せいねん=pemuda
+黒 | hitam | コク | くろ、くろ（い） | 黒い=くろい=hitam; 黒=くろ=warna hitam; 黒板=こくばん=papan tulis
+色 | warna | ショク | いろ | 色=いろ=warna; 茶色=ちゃいろ=warna cokelat; 特色=とくしょく=ciri khas
+新 | baru | シン | あたら（しい） | 新しい=あたらしい=baru; 新聞=しんぶん=surat kabar; 新年=しんねん=tahun baru
+古 | lama, tua | コ | ふる（い） | 古い=ふるい=lama, tua; 中古=ちゅうこ=barang bekas; 古本=ふるほん=buku bekas
+多 | banyak | タ | おお（い） | 多い=おおい=banyak; 多分=たぶん=mungkin; 多数=たすう=jumlah besar
+少 | sedikit | ショウ | すく（ない）、すこ（し） | 少ない=すくない=sedikit; 少し=すこし=sedikit; 少年=しょうねん=anak laki-laki
+広 | luas | コウ | ひろ（い） | 広い=ひろい=luas; 広場=ひろば=alun-alun; 広告=こうこく=iklan
+明 | terang, jelas | メイ | あか（るい）、あ（ける） | 明るい=あかるい=terang; 説明=せつめい=penjelasan; 明日=あした=besok
+強 | kuat | キョウ、ゴウ | つよ（い） | 強い=つよい=kuat; 勉強=べんきょう=belajar; 強力=きょうりょく=bertenaga kuat
+重 | berat | ジュウ、チョウ | おも（い）、かさ（ねる） | 重い=おもい=berat; 体重=たいじゅう=berat badan; 重ねる=かさねる=menumpuk
+早 | awal, cepat | ソウ | はや（い） | 早い=はやい=awal, cepat; 早く=はやく=cepat-cepat; 早朝=そうちょう=pagi buta
+悪 | buruk | アク | わる（い） | 悪い=わるい=buruk; 悪人=あくにん=orang jahat; 最悪=さいあく=paling buruk
+正 | benar | セイ、ショウ | ただ（しい） | 正しい=ただしい=benar; 正月=しょうがつ=tahun baru; 正解=せいかい=jawaban benar
+安 | murah, tenang | アン | やす（い） | 安い=やすい=murah; 安心=あんしん=rasa lega; 安全=あんぜん=aman
+近 | dekat | キン | ちか（い） | 近い=ちかい=dekat; 近く=ちかく=tempat dekat; 近所=きんじょ=sekitar rumah
+同 | sama | ドウ | おな（じ） | 同じ=おなじ=sama; 同時=どうじ=bersamaan; 同意=どうい=persetujuan
+=== N4 | Tempat dan kota
+町 | kota kecil | チョウ | まち | 町=まち=kota kecil; 町長=ちょうちょう=kepala kota; 下町=したまち=kawasan kota lama
+京 | ibu kota | キョウ | - | 東京=とうきょう=Tokyo; 京都=きょうと=Kyoto; 上京=じょうきょう=pergi ke Tokyo
+道 | jalan | ドウ | みち | 道=みち=jalan; 道具=どうぐ=alat; 北海道=ほっかいどう=Hokkaido
+駅 | stasiun | エキ | - | 駅=えき=stasiun; 駅前=えきまえ=depan stasiun; 東京駅=とうきょうえき=Stasiun Tokyo
+店 | toko | テン | みせ | 店=みせ=toko; 店員=てんいん=pelayan toko; 書店=しょてん=toko buku
+屋 | toko, atap | オク | や | 本屋=ほんや=toko buku; 部屋=へや=kamar; 屋上=おくじょう=atap datar gedung
+家 | rumah, keluarga | カ | いえ、うち、や | 家=いえ=rumah; 家族=かぞく=keluarga; 作家=さっか=penulis
+場 | tempat | ジョウ | ば | 場所=ばしょ=tempat; 工場=こうじょう=pabrik; 会場=かいじょう=tempat acara
+院 | lembaga | イン | - | 病院=びょういん=rumah sakit; 大学院=だいがくいん=program pascasarjana; 入院=にゅういん=rawat inap
+館 | gedung | カン | - | 図書館=としょかん=perpustakaan; 映画館=えいがかん=bioskop; 旅館=りょかん=penginapan tradisional
+堂 | aula | ドウ | - | 食堂=しょくどう=kantin; 講堂=こうどう=aula
+室 | ruangan | シツ | - | 教室=きょうしつ=ruang kelas; 会議室=かいぎしつ=ruang rapat; 研究室=けんきゅうしつ=ruang penelitian
+台 | alas, hitungan mesin | ダイ、タイ | - | 台所=だいどころ=dapur; 台風=たいふう=topan; 一台=いちだい=satu unit
+図 | gambar, bagan | ズ、ト | はか（る） | 地図=ちず=peta; 図=ず=gambar, bagan; 図書館=としょかん=perpustakaan
+=== N4 | Kerja dan masyarakat
+会 | bertemu, perkumpulan | カイ | あ（う） | 会う=あう=bertemu; 会社=かいしゃ=perusahaan; 会議=かいぎ=rapat
+社 | perusahaan, kuil | シャ | やしろ | 会社=かいしゃ=perusahaan; 社長=しゃちょう=direktur; 社会=しゃかい=masyarakat
+仕 | melayani | シ | つか（える） | 仕事=しごと=pekerjaan; 仕方=しかた=cara melakukan
+事 | hal, perkara | ジ | こと | 事=こと=hal; 食事=しょくじ=makan; 用事=ようじ=keperluan
+業 | usaha, pelajaran | ギョウ | わざ | 授業=じゅぎょう=pelajaran di kelas; 工業=こうぎょう=industri; 卒業=そつぎょう=kelulusan
+工 | kerajinan, konstruksi | コウ、ク | - | 工場=こうじょう=pabrik; 工業=こうぎょう=industri; 大工=だいく=tukang kayu
+用 | keperluan, memakai | ヨウ | もち（いる） | 用事=ようじ=keperluan; 利用=りよう=pemanfaatan; 用意=ようい=persiapan
+計 | mengukur, rencana | ケイ | はか（る） | 計画=けいかく=rencana; 時計=とけい=jam; 計算=けいさん=hitungan
+画 | gambar, rencana | ガ、カク | - | 映画=えいが=film; 計画=けいかく=rencana; 画家=がか=pelukis
+代 | zaman, mengganti | ダイ、タイ | か（わる）、よ | 時代=じだい=zaman; 代わる=かわる=menggantikan; 電話代=でんわだい=biaya telepon
+公 | umum | コウ | おおやけ | 公園=こうえん=taman; 公立=こうりつ=milik pemerintah daerah
+不 | tidak | フ、ブ | - | 不便=ふべん=tidak praktis; 不安=ふあん=cemas; 不思議=ふしぎ=ajaib, aneh
+特 | khusus | トク | - | 特別=とくべつ=istimewa; 特に=とくに=terutama; 特急=とっきゅう=kereta ekspres
+別 | berpisah, lain | ベツ | わか（れる） | 別れる=わかれる=berpisah; 特別=とくべつ=istimewa; 別々=べつべつ=terpisah
+=== N4 | Sekolah dan ilmu
+文 | kalimat, tulisan | ブン、モン | ふみ | 文化=ぶんか=budaya; 作文=さくぶん=karangan; 文学=ぶんがく=sastra
+字 | huruf | ジ | - | 字=じ=huruf; 漢字=かんじ=kanji; 文字=もじ=huruf, aksara
+漢 | Tiongkok (Han) | カン | - | 漢字=かんじ=kanji; 漢和辞典=かんわじてん=kamus kanji
+英 | Inggris | エイ | - | 英語=えいご=bahasa Inggris; 英国=えいこく=negara Inggris; 英会話=えいかいわ=percakapan bahasa Inggris
+勉 | berusaha | ベン | - | 勉強=べんきょう=belajar; 勉強会=べんきょうかい=kelompok belajar
+習 | belajar, berlatih | シュウ | なら（う） | 習う=ならう=belajar dari orang; 練習=れんしゅう=latihan; 習慣=しゅうかん=kebiasaan
+教 | mengajar | キョウ | おし（える）、おそ（わる） | 教える=おしえる=mengajar; 教室=きょうしつ=ruang kelas; 教会=きょうかい=gereja
+問 | bertanya | モン | と（う）、と（い） | 問題=もんだい=soal, masalah; 質問=しつもん=pertanyaan; 問い合わせ=といあわせ=permintaan informasi
+答 | jawaban | トウ | こた（える）、こた（え） | 答える=こたえる=menjawab; 答え=こたえ=jawaban; 回答=かいとう=tanggapan
+題 | judul, topik | ダイ | - | 問題=もんだい=soal, masalah; 宿題=しゅくだい=PR; 話題=わだい=bahan pembicaraan
+試 | mencoba | シ | ため（す）、こころ（みる） | 試験=しけん=ujian; 試合=しあい=pertandingan; 試す=ためす=mencoba
+験 | menguji | ケン | - | 試験=しけん=ujian; 経験=けいけん=pengalaman; 実験=じっけん=percobaan
+質 | mutu, bertanya | シツ | - | 質問=しつもん=pertanyaan; 質=しつ=mutu; 品質=ひんしつ=mutu barang
+研 | mengasah, meneliti | ケン | と（ぐ） | 研究=けんきゅう=penelitian; 研究者=けんきゅうしゃ=peneliti; 研修=けんしゅう=pelatihan
+究 | mendalami | キュウ | きわ（める） | 研究=けんきゅう=penelitian; 研究室=けんきゅうしつ=ruang penelitian
+医 | pengobatan | イ | - | 医者=いしゃ=dokter; 医学=いがく=ilmu kedokteran; 医院=いいん=klinik
+=== N4 | Hari dan waktu
+朝 | pagi | チョウ | あさ | 朝=あさ=pagi; 毎朝=まいあさ=setiap pagi; 朝食=ちょうしょく=sarapan
+昼 | siang | チュウ | ひる | 昼=ひる=siang; 昼休み=ひるやすみ=istirahat siang; 昼食=ちゅうしょく=makan siang
+夕 | petang | セキ | ゆう | 夕方=ゆうがた=sore; 夕べ=ゆうべ=tadi malam; 夕食=ゆうしょく=makan malam
+夜 | malam | ヤ | よる、よ | 夜=よる=malam; 今夜=こんや=malam ini; 夜中=よなか=tengah malam
+週 | minggu | シュウ | - | 今週=こんしゅう=minggu ini; 来週=らいしゅう=minggu depan; 週末=しゅうまつ=akhir pekan
+曜 | hari dalam seminggu | ヨウ | - | 日曜日=にちようび=hari Minggu; 月曜日=げつようび=hari Senin; 何曜日=なんようび=hari apa
+度 | kali, derajat | ド | たび | 一度=いちど=satu kali; 今度=こんど=lain kali; 温度=おんど=suhu
+始 | mulai | シ | はじ（める）、はじ（まる） | 始める=はじめる=memulai; 始まる=はじまる=dimulai; 開始=かいし=permulaan
+終 | selesai | シュウ | お（わる）、お（える） | 終わる=おわる=selesai; 終わり=おわり=akhir; 終電=しゅうでん=kereta terakhir
+去 | berlalu, pergi | キョ、コ | さ（る） | 去年=きょねん=tahun lalu; 過去=かこ=masa lalu; 去る=さる=pergi, berlalu
+=== N4 | Bergerak
+歩 | berjalan | ホ | ある（く） | 歩く=あるく=berjalan; 散歩=さんぽ=jalan-jalan; 歩道=ほどう=trotoar
+走 | berlari | ソウ | はし（る） | 走る=はしる=berlari; 走り方=はしりかた=cara berlari; 競走=きょうそう=lomba lari
+止 | berhenti | シ | と（まる）、と（める） | 止まる=とまる=berhenti; 止める=とめる=menghentikan; 中止=ちゅうし=pembatalan
+立 | berdiri | リツ | た（つ）、た（てる） | 立つ=たつ=berdiri; 国立=こくりつ=milik negara; 目立つ=めだつ=mencolok
+起 | bangun | キ | お（きる）、お（こす） | 起きる=おきる=bangun; 起こす=おこす=membangunkan; 早起き=はやおき=bangun pagi
+動 | bergerak | ドウ | うご（く） | 動く=うごく=bergerak; 運動=うんどう=olahraga; 動物=どうぶつ=hewan
+運 | mengangkut, nasib | ウン | はこ（ぶ） | 運ぶ=はこぶ=mengangkut; 運転=うんてん=mengemudi; 運動=うんどう=olahraga
+転 | berputar, jatuh | テン | ころ（ぶ） | 運転=うんてん=mengemudi; 自転車=じてんしゃ=sepeda; 転ぶ=ころぶ=terjatuh
+通 | lewat, pergi rutin | ツウ | とお（る）、かよ（う） | 通る=とおる=lewat; 通う=かよう=pergi rutin; 交通=こうつう=lalu lintas
+帰 | pulang | キ | かえ（る） | 帰る=かえる=pulang; 帰り=かえり=perjalanan pulang; 帰国=きこく=pulang ke negara asal
+送 | mengirim | ソウ | おく（る） | 送る=おくる=mengirim; 送り物=おくりもの=kiriman; 放送=ほうそう=siaran
+急 | bergegas, mendadak | キュウ | いそ（ぐ） | 急ぐ=いそぐ=bergegas; 急行=きゅうこう=kereta cepat; 急に=きゅうに=tiba-tiba
+旅 | perjalanan | リョ | たび | 旅行=りょこう=perjalanan; 旅館=りょかん=penginapan tradisional; 旅=たび=pengembaraan
+着 | memakai, tiba | チャク | き（る）、つ（く） | 着る=きる=memakai (baju); 着く=つく=tiba; 着物=きもの=kimono
+発 | berangkat, muncul | ハツ | - | 出発=しゅっぱつ=keberangkatan; 発音=はつおん=pengucapan; 発表=はっぴょう=pengumuman, presentasi
+=== N4 | Tindakan sehari-hari
+言 | berkata | ゲン、ゴン | い（う）、こと | 言う=いう=berkata; 言葉=ことば=kata; 方言=ほうげん=dialek
+歌 | lagu, menyanyi | カ | うた、うた（う） | 歌=うた=lagu; 歌う=うたう=menyanyi; 歌手=かしゅ=penyanyi
+音 | bunyi | オン | おと、ね | 音=おと=bunyi; 音楽=おんがく=musik; 発音=はつおん=pengucapan
+楽 | menyenangkan, musik | ガク、ラク | たの（しい）、たの（しむ） | 楽しい=たのしい=menyenangkan; 音楽=おんがく=musik; 楽=らく=ringan, nyaman
+作 | membuat | サク、サ | つく（る） | 作る=つくる=membuat; 作文=さくぶん=karangan; 作り方=つくりかた=cara membuat
+使 | memakai | シ | つか（う） | 使う=つかう=memakai; 使い方=つかいかた=cara memakai; 大使館=たいしかん=kedutaan besar
+持 | memegang, punya | ジ | も（つ） | 持つ=もつ=memegang, punya; 気持ち=きもち=perasaan; 持ち物=もちもの=barang bawaan
+待 | menunggu | タイ | ま（つ） | 待つ=まつ=menunggu; 期待=きたい=harapan; 招待=しょうたい=undangan
+切 | memotong | セツ | き（る） | 切る=きる=memotong; 切手=きって=prangko; 大切=たいせつ=penting
+開 | membuka | カイ | あ（ける）、ひら（く） | 開ける=あける=membuka; 開く=ひらく=membuka, terbuka; 開店=かいてん=toko buka
+集 | berkumpul | シュウ | あつ（まる）、あつ（める） | 集まる=あつまる=berkumpul; 集める=あつめる=mengumpulkan; 集中=しゅうちゅう=pemusatan perhatian
+住 | tinggal | ジュウ | す（む） | 住む=すむ=tinggal; 住所=じゅうしょ=alamat; 住人=じゅうにん=penghuni
+死 | mati | シ | し（ぬ） | 死ぬ=しぬ=meninggal; 死=し=kematian
+写 | menyalin, memotret | シャ | うつ（す） | 写真=しゃしん=foto; 写す=うつす=menyalin; 写真家=しゃしんか=fotografer
+映 | memantul, tayang | エイ | うつ（る） | 映画=えいが=film; 映画館=えいがかん=bioskop; 映る=うつる=terpantul, tampak
+真 | benar, asli | シン | ま | 写真=しゃしん=foto; 真ん中=まんなか=tengah-tengah; 真っ白=まっしろ=putih bersih
+建 | membangun | ケン | た（てる）、た（つ） | 建てる=たてる=membangun; 建物=たてもの=bangunan; 建国=けんこく=pendirian negara
+=== N4 | Jual beli dan barang
+買 | membeli | バイ | か（う） | 買う=かう=membeli; 買い物=かいもの=belanja; 売買=ばいばい=jual beli
+売 | menjual | バイ | う（る）、う（れる） | 売る=うる=menjual; 売れる=うれる=laku; 売り場=うりば=bagian penjualan
+貸 | meminjamkan | タイ | か（す） | 貸す=かす=meminjamkan; 貸し出し=かしだし=peminjaman
+借 | meminjam | シャク | か（りる） | 借りる=かりる=meminjam; 借金=しゃっきん=utang
+物 | benda | ブツ、モツ | もの | 物=もの=benda; 動物=どうぶつ=hewan; 荷物=にもつ=barang bawaan
+紙 | kertas | シ | かみ | 紙=かみ=kertas; 手紙=てがみ=surat; 白紙=はくし=kertas kosong
+服 | pakaian | フク | - | 服=ふく=pakaian; 洋服=ようふく=pakaian bergaya Barat; 和服=わふく=pakaian tradisional Jepang
+洋 | Barat, samudra | ヨウ | - | 洋服=ようふく=pakaian bergaya Barat; 洋食=ようしょく=masakan Barat; 東洋=とうよう=Timur (Asia)
+銀 | perak | ギン | - | 銀行=ぎんこう=bank; 銀=ぎん=perak; 銀色=ぎんいろ=warna perak
+有 | ada, punya | ユウ、ウ | あ（る） | 有名=ゆうめい=terkenal; 有る=ある=ada; 有料=ゆうりょう=berbayar
+病 | sakit | ビョウ | や（む） | 病気=びょうき=penyakit; 病院=びょういん=rumah sakit; 病人=びょうにん=orang sakit
+=== N4 | Kata pengait
+自 | diri | ジ、シ | みずか（ら） | 自分=じぶん=diri sendiri; 自動車=じどうしゃ=mobil; 自転車=じてんしゃ=sepeda
+元 | asal | ゲン、ガン | もと | 元気=げんき=sehat, bersemangat; 元=もと=asal; 地元=じもと=daerah asal
+以 | sejak, batas | イ | - | 以上=いじょう=ke atas, lebih dari; 以下=いか=ke bawah, kurang dari; 以前=いぜん=dahulu
+意 | maksud, pikiran | イ | - | 意味=いみ=arti; 意見=いけん=pendapat; 注意=ちゅうい=perhatian, peringatan
+注 | menuang, mencurahkan | チュウ | そそ（ぐ） | 注意=ちゅうい=perhatian, peringatan; 注文=ちゅうもん=pesanan; 注ぐ=そそぐ=menuang
+方 | arah, cara | ホウ | かた | 使い方=つかいかた=cara memakai; 方法=ほうほう=metode; 夕方=ゆうがた=sore

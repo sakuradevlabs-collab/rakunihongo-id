@@ -3,6 +3,7 @@ import { useProgress } from '../app/ProgressProvider.jsx';
 import { Ja } from '../components/Japanese.jsx';
 import { conversations } from '../data/conversations/index.js';
 import { scripts } from '../data/kana.js';
+import { levels, MODES } from '../data/kanji/index.js';
 import { lessons } from '../data/lessons/index.js';
 import { Lines } from '../components/Lines.jsx';
 import { PageTitle } from '../components/PageTitle.jsx';
@@ -36,7 +37,15 @@ export function LessonListPage() {
           );
         })}
       </ol>
-      <h2>Percakapan</h2>
+      <h2>Kanji</h2>
+      <p className="muted">Mulai setelah hiragana dan katakana terasa lancar</p>
+      <ol className="column">
+        {levels.map(l => {
+          const known = l.items.filter(k => MODES.every(m => progress.kanji[`${k.id}:${m}`])).length;
+          return <Item key={l.id} to="/kanji" cell={l.items[0].id} title={`Kanji ${l.name}`} text={`${l.items.length} kanji dalam ${l.groups.length} kelompok`} done={known === l.items.length} status={`${known} dari ${l.items.length} kanji pernah dilatih`} />;
+        })}
+      </ol>
+      <h2 id="percakapan">Percakapan</h2>
       <p className="muted">Baca dialognya, jawab soal, lalu berlatih menjadi salah satu tokohnya</p>
       <ol className="column">
         {conversations.map(c => {

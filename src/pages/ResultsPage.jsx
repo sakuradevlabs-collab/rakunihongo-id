@@ -1,6 +1,7 @@
 import { Link } from 'react-router';
 import { useProgress } from '../app/ProgressProvider.jsx';
 import { scripts } from '../data/kana.js';
+import { levels, MODES } from '../data/kanji/index.js';
 import { lessons } from '../data/lessons/index.js';
 import { vocabulary, wordById } from '../data/vocabulary.js';
 import { PageTitle } from '../components/PageTitle.jsx';
@@ -34,6 +35,8 @@ export function ResultsPage() {
         <dl className="vocab single">
           {lessons.map(l => <div key={l.number}><dt>Bab {l.number}: {l.subtitle}</dt><dd>{l.patterns.filter(p => patternStatus(progress, p.id) === 'selesai').length} dari {l.patterns.length} pola selesai</dd></div>)}
           {Object.values(scripts).map(s => { const items = s.groups.flatMap(g => g.items); return <div key={s.id}><dt>{s.name}</dt><dd>{items.filter(i => progress.kana[i.id]).length} dari {items.length} bunyi pernah dilatih</dd></div>; })}
+          {levels.map(l => <div key={l.id}><dt>Kanji {l.name}</dt><dd>{l.items.filter(k => MODES.every(m => progress.kanji[`${k.id}:${m}`])).length} dari {l.items.length} kanji pernah dilatih</dd></div>)}
+          <div><dt>Ujian latihan</dt><dd>{progress.exams.length ? <Link to="/ujian">{progress.exams.length} ujian selesai</Link> : 'Belum pernah'}</dd></div>
           <div><dt>Kosakata</dt><dd>{Object.keys(progress.cards).filter(id => wordById[id]).length} dari {vocabulary.length.toLocaleString('id-ID')} kata pernah dilatih</dd></div>
           <div><dt>Hari belajar</dt><dd>{Object.keys(progress.days).length} hari</dd></div>
         </dl>

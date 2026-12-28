@@ -167,10 +167,10 @@ main p { max-width: 68ch; }
 @media (min-width: 560px) { .tasks { grid-template-columns: 1fr 1fr; } }
 @media (min-width: 1240px) { .tasks { grid-template-columns: repeat(4, 1fr); } }
 .tasks a { --fill: var(--surface); display: grid; align-content: start; gap: 2px; height: 100%; min-height: 104px; padding: var(--space-4) var(--space-5) var(--space-5); border-radius: var(--round-panel); background: var(--fill); box-shadow: var(--clay-panel); color: var(--text); text-decoration: none; transition: transform 0.2s var(--ease-out); }
-.tasks li:nth-child(1) a { --fill: var(--primary-soft); }
-.tasks li:nth-child(2) a { --fill: var(--info-soft); }
-.tasks li:nth-child(3) a { --fill: var(--success-soft); }
-.tasks li:nth-child(4) a { --fill: var(--warning-soft); }
+.tasks li:nth-child(4n+1) a { --fill: var(--primary-soft); }
+.tasks li:nth-child(4n+2) a { --fill: var(--info-soft); }
+.tasks li:nth-child(4n+3) a { --fill: var(--success-soft); }
+.tasks li:nth-child(4n+4) a { --fill: var(--warning-soft); }
 .tasks strong { font-size: 1.1875rem; }
 @media (hover: hover) and (pointer: fine) { .tasks a:hover { transform: translateY(-5px); } }
 .tasks a:active { transform: translateY(2px) scale(0.98); }
@@ -213,7 +213,8 @@ mark { background: var(--primary-soft); color: var(--on-primary-soft); font-weig
 @media (min-width: 560px) { .filters { grid-template-columns: 1fr 1fr; } }
 .filters label { display: grid; gap: var(--space-1); font-weight: 600; font-size: 0.875rem; }
 select, input[type="search"] { width: 100%; min-width: 0; min-height: var(--touch-min); padding: 8px 12px; border: 2px solid var(--border-strong); border-radius: var(--round-control); background: var(--surface); box-shadow: var(--clay-well); color: var(--text); font: 400 1rem var(--font-latin); }
-.pager { display: flex; justify-content: space-between; }
+.pager { display: flex; justify-content: space-between; gap: var(--space-3); }
+.pager button { white-space: nowrap; padding-inline: 14px; }
 .pager .next { margin-left: auto; }
 
 /* pelajaran dan latihan */
@@ -321,3 +322,75 @@ summary::-webkit-details-marker { display: none; }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
 .details.stacked > div { grid-template-columns: minmax(0, 1fr); gap: 2px; }
 .details.stacked dt { font-size: 1.125rem; }
+
+/* kanji dan urutan goresan */
+.kanji-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(96px, 1fr)); gap: var(--space-3); }
+.kanji-grid a { display: grid; justify-items: center; align-content: start; gap: 2px; height: 100%; padding: var(--space-3) var(--space-1); border-radius: var(--round-control); background: var(--surface); box-shadow: var(--clay-button); color: var(--text); text-align: center; text-decoration: none; }
+.kanji-grid a.trained { background: var(--primary-soft); color: var(--on-primary-soft); }
+.kanji-grid [lang="ja"] { font: 600 2.25rem/1.25 var(--font-jp-heading); }
+.kanji-grid span:not([lang]) { font-size: 0.8125rem; line-height: 1.35; overflow-wrap: anywhere; }
+.page-title .kanji-title[lang="ja"] { margin-right: 0.15em; font: 700 1.4em/1.2 var(--font-jp-heading); letter-spacing: 0; color: inherit; }
+.kanji-ask { font: 700 clamp(3rem, 16vw, 5rem)/1.5 var(--font-jp-heading); text-align: center; justify-self: center; background: var(--surface); border-radius: var(--round-card); box-shadow: var(--clay-raised); padding: 0 var(--space-6); }
+.strokes { display: grid; gap: var(--space-4); justify-items: center; }
+.strokes svg { width: min(220px, 70vw); aspect-ratio: 1; border-radius: var(--round-card); background: var(--surface); box-shadow: var(--clay-raised); }
+.stroke, .stroke-ghost, .stroke-guide { fill: none; stroke-linecap: round; stroke-linejoin: round; }
+.stroke-guide { stroke: var(--guide); stroke-width: 0.8; stroke-dasharray: 3 3; }
+.stroke-ghost { stroke: var(--border); stroke-width: 4.5; }
+.stroke { stroke: var(--text); stroke-width: 4.5; }
+.stroke.now { stroke: var(--primary); stroke-dasharray: 100; animation: draw 0.6s ease-out backwards; }
+.stroke-no { font: 600 7.5px var(--font-latin); fill: var(--accent-text); paint-order: stroke; stroke: var(--surface); stroke-width: 2px; }
+.stroke-side { display: grid; gap: var(--space-3); align-content: center; justify-items: center; text-align: center; }
+.stroke-side .actions { justify-content: center; }
+@media (min-width: 640px) { .strokes { grid-template-columns: 220px minmax(0, 1fr); } .stroke-side { justify-items: start; text-align: left; } .stroke-side .actions { justify-content: flex-start; } }
+
+/* permainan */
+.match { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--space-3); }
+.match-col { display: grid; gap: var(--space-3); grid-auto-rows: 1fr; }
+.match-col .btn { width: 100%; height: 100%; min-height: 60px; padding: var(--space-2); font-weight: 500; overflow-wrap: anywhere; }
+.match-col .btn[aria-pressed="true"] { background: var(--button-bg); color: var(--button-fg); border-color: transparent; }
+.match-col .btn.found { background: var(--success-soft); border-color: var(--success); cursor: default; }
+.match-col .tag { color: var(--success); }
+.memory { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--space-3); width: 100%; max-width: 440px; justify-self: center; }
+.memory button { width: 100%; aspect-ratio: 1; border: 0; border-radius: var(--round-control); background: var(--button-bg); box-shadow: var(--clay-primary); color: var(--text); font: 600 clamp(1.75rem, 8vw, 2.5rem)/1 var(--font-jp-body); cursor: pointer; transition: background-color 0.18s ease; }
+.memory button.up { background: var(--surface); box-shadow: var(--clay-raised); }
+.memory button.found { background: var(--success-soft); color: var(--success); cursor: default; }
+.memory-note { min-height: 3.2em; justify-self: center; text-align: center; }
+.sentence.center { text-align: center; }
+.time-bar { height: 10px; border-radius: 99px; background: var(--surface-sunken); box-shadow: var(--clay-well); overflow: hidden; }
+.time-bar span { display: block; height: 100%; border-radius: 99px; background: var(--primary); transform-origin: 0 50%; transition: transform 1s linear; }
+
+/* ujian latihan */
+.bullets { display: grid; gap: var(--space-2); padding-left: 1.2em; list-style: disc; }
+.bullets li::marker { color: var(--accent-text); }
+.exam-head { display: flex; align-items: center; justify-content: space-between; gap: var(--space-3); }
+.exam-title { font-size: clamp(1.25rem, 5vw, 1.625rem); }
+.exam-time { padding: var(--space-1) var(--space-3); border-radius: 99px; background: var(--surface); box-shadow: var(--clay-button); font-weight: 700; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.exam-time.short { background: var(--danger-soft); color: var(--danger); }
+.exam-q { font-size: 1.125rem; font-weight: 600; }
+.exam-options { display: grid; gap: var(--space-3); border: 0; min-width: 0; }
+.exam-options label { position: relative; }
+.exam-options input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
+.exam-options span { display: flex; align-items: center; min-height: 52px; padding: var(--space-2) var(--space-4); border: 2px solid var(--border); border-radius: var(--round-control); background: var(--surface); box-shadow: var(--clay-button); }
+.exam-options span[lang="ja"] { font-size: 1.125rem; }
+.exam-options input:checked + span { background: var(--primary-soft); border-color: var(--primary); color: var(--on-primary-soft); font-weight: 600; }
+.exam-options input:focus-visible + span { outline: 3px solid var(--focus); outline-offset: 2px; }
+.exam-map { display: grid; grid-template-columns: repeat(auto-fill, minmax(44px, 1fr)); gap: var(--space-2); }
+.exam-map button { position: relative; width: 100%; min-height: 44px; border: 2px solid var(--border-strong); border-radius: 12px; background: var(--surface); color: var(--text); font: 600 0.9375rem var(--font-latin); cursor: pointer; }
+.exam-map button.done { background: var(--primary-soft); color: var(--on-primary-soft); border-color: var(--primary); }
+.exam-map button[aria-current] { outline: 3px solid var(--text); outline-offset: 1px; }
+.exam-map button:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+.exam-map button span { position: absolute; top: -6px; right: -3px; color: var(--accent-text); }
+.passage { display: grid; gap: var(--space-2); padding: var(--space-4); border-radius: var(--round-card); background: var(--surface); box-shadow: var(--clay-raised); }
+.passage p { font-size: 1.125rem; line-height: 1.8; }
+.score { display: grid; gap: var(--space-4); }
+.score > div { display: grid; grid-template-columns: 1fr auto; gap: var(--space-1) var(--space-3); }
+.score dt { font-weight: 600; }
+.score-bar { grid-column: 1 / -1; height: 12px; border-radius: 99px; background: var(--surface-sunken); box-shadow: var(--clay-well); overflow: hidden; }
+.score-bar span { display: block; height: 100%; background: var(--primary); }
+.answers { display: grid; }
+.answers li { display: grid; gap: var(--space-2); padding: var(--space-4) 0; border-top: 1px solid var(--border); }
+.answers-jp { font-size: 1.25rem; }
+.tag.good { color: var(--success); }
+.tag.bad { color: var(--danger); }
+@media (max-width: 899px) { .wide-only { display: none; } }
+#percakapan { scroll-margin-top: var(--space-4); }

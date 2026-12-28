@@ -4,6 +4,8 @@ import { Chibi } from '../components/Chibi.jsx';
 import { HeroKana } from '../components/HeroKana.jsx';
 import { lessonPatternById, lessonPatternIds, lessons } from '../data/lessons/index.js';
 import { kanaById } from '../data/kana.js';
+import { allKanji, parseKanjiKey } from '../data/kanji/index.js';
+import { conversations } from '../data/conversations/index.js';
 import { patternChapters } from '../data/patterns/index.js';
 import { vocabulary, wordById } from '../data/vocabulary.js';
 import { nextPattern, patternStatus } from '../domain/progress.js';
@@ -19,6 +21,11 @@ export function HomePage() {
   const known = Object.keys(progress.cards).filter(id => wordById[id]).length;
   const kanaKnown = Object.keys(progress.kana).length;
   const kanaDue = due(progress.kana, Date.now()).length;
+
+  const kanjiKnown = new Set(Object.keys(progress.kanji).filter(parseKanjiKey).map(k => k.split(':')[0])).size;
+  const kanjiDue = due(progress.kanji, Date.now()).filter(parseKanjiKey).length;
+  const lastExam = progress.exams[0]?.scores.reduce(([a, b], [c, d]) => [a + c, b + d], [0, 0]);
+  const talks = conversations.filter(c => patternStatus(progress, c.id) === 'selesai').length;
 
   return (
     <>
@@ -48,6 +55,10 @@ export function HomePage() {
         <li><Link to="/ulangan"><strong>Ulangan</strong><span>{dueCount ? `${dueCount} soal menunggu diulang` : 'Belum ada soal yang perlu diulang'}</span></Link></li>
         <li><Link to="/kosakata"><strong>Kosakata</strong><span>{known} dari {vocabulary.length.toLocaleString('id-ID')} kata pernah dilatih</span></Link></li>
         <li><Link to="/pola"><strong>Pola Kalimat</strong><span>{patternChapters.length} bab untuk dibaca dan dicari</span></Link></li>
+        <li><Link to="/kanji"><strong>Kanji</strong><span>{kanjiDue ? `${kanjiDue} soal perlu diulang` : `${kanjiKnown} dari ${allKanji.length} kanji pernah dilatih`}</span></Link></li>
+        <li><Link to="/pelajaran#percakapan"><strong>Percakapan</strong><span>{talks} dari {conversations.length} percakapan selesai</span></Link></li>
+        <li><Link to="/permainan"><strong>Permainan</strong><span>5 permainan untuk kana, kata, kanji, dan kalimat</span></Link></li>
+        <li><Link to="/ujian"><strong>Ujian Latihan</strong><span>{progress.exam ? 'Ujianmu belum selesai' : lastExam ? `Ujian terakhir: ${lastExam[0]} dari ${lastExam[1]} benar` : 'Paket soal N5 dan N4 dengan pembahasan'}</span></Link></li>
       </ul>
       <p className="note">Materi buatan sendiri dan belum diperiksa guru bahasa Jepang</p>
     </>

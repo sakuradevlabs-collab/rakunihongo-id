@@ -13,7 +13,7 @@ npm run build    # hasil siap terbit di dist/
 
 | Folder | Isi |
 |---|---|
-| `src/data` | Materi: `kana.js` (hiragana dan katakana), `conversations` (percakapan), `lessons` (pelajaran lengkap), `patterns` (pola Bab 1–50), `vocabulary.txt` (kosakata Bab 1–50, satu daftar untuk pelajaran dan kartu), `kanaWords.js` (kata latihan membaca kana) |
+| `src/data` | Materi: `kana.js` (hiragana dan katakana), `conversations` (percakapan), `lessons` (pelajaran lengkap), `patterns` (pola Bab 1–50), `vocabulary.txt` (kosakata Bab 1–50, satu daftar untuk pelajaran dan kartu), `kanji` (kanji N5 dan N4), `strokes` (urutan goresan KanjiVG, CC BY-SA 3.0), `exam` (bacaan dan penyusun ujian latihan), `wordQuiz.js` dan `similar.js` (pembuat soal kata), `kanaWords.js` (kata latihan membaca kana) |
 | `src/domain` | Aturan belajar: ulangan berjarak, putaran soal, bentuk data progres |
 | `src/services/progress` | Tempat progres disimpan |
 | `src/pages`, `src/components` | Tampilan |
