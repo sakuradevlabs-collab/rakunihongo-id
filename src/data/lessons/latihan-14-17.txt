@@ -1,0 +1,220 @@
+=== 14
+## b14p1 | て ください
+kata: なまえ; あけます; まちます; すわります; けします; ゆっくり; はなします; パスポート; みせます; いちど; みち; まど; たくさん; もう; かします; おしえます; かきます; ちょっと
+? Apa arti kalimat ini? | ここに なまえを かいて ください | Tolong tulis nama di sini | Nama saya ditulis di sini | Jangan menulis nama di sini | て ください dipakai untuk meminta
+? Mana bentuk yang tepat dari まちます? | ちょっと ＿ ください | まって | まちて | まいて | まちます termasuk golongan 1 dan berubah menjadi まって
+? Kamu ingin meminta tolong dengan lebih halus // Kata apa yang ditaruh di awal? | ＿、えきへ いく みちを おしえて ください | すみませんが | おやすみなさい | いただきます | すみませんが membuat permintaan lebih sopan
+? Gurumu ingin kamu membuka buku // Mana kalimat yang tepat? | | ほんを あけて ください | ほんを あけます ください | ほんを あけ ください | Bentuk て + ください
+? Tamu datang dan kamu mempersilakan duduk // Mana kalimat yang tepat? | | どうぞ すわって ください | すみませんが すわりますか | すわりませんでした | どうぞ + て ください dipakai untuk mempersilakan
++ Tolong matikan televisinya | テレビ-を けして_ください | けします menjadi けして
++ Tolong bicara pelan-pelan | ゆっくり はなして_ください | はなします menjadi はなして
++ Permisi, tolong pinjamkan pulpen | すみませんが、 ボールペン-を かして_ください | かします menjadi かして
++ Tolong tunjukkan paspornya | パスポート-を みせて_ください | みせます menjadi みせて
++ Silakan makan yang banyak | どうぞ たくさん たべて_ください | たべます menjadi たべて
+## b14p2 | て います
+kata: ふります; あそびます; およぎます; あめ; うみ; こうえん; そと; こども; りょうり; かけます; もう; よみます; なに; しゅくだい; いま; でんわ; ほん; しんぶん
+? Apa arti kalimat ini? | デウィさんは いま でんわを かけて います | Dewi sedang menelepon | Dewi akan menelepon | Dewi sudah menelepon | て います menyatakan kegiatan yang sedang berlangsung
+? Kamu ingin tahu kegiatan temanmu saat ini // Mana pertanyaan yang tepat? | | いま なにを して いますか | いま なにを しましたか | いま なにが ありますか | して いますか berarti sedang melakukan apa
+? Mana yang tepat? | そとは いま あめが ＿ | ふって います | ふりて います | ふって あります | ふります (turun) menjadi ふって
+? Mana jawaban yang tepat? | もう しゅくだいを しましたか | いいえ、いま して います | いいえ、いま しました | はい、いま して ください | いま して います berarti sedang dikerjakan
+? Mana bentuk negatifnya? | いま ほんを よんで います | よんで いません | よみて いません | よんで ありません | います berubah menjadi いません
++ Andi sedang membaca koran | アンディさん-は いま しんぶん-を よんで_います | よみます menjadi よんで
++ Sekarang Siti sedang memasak | シティさん-は いま りょうり-を して_います | します menjadi して
++ Rama sedang apa? | ラマさん-は なに-を して_います-か | て います + か
++ Sekarang tidak hujan | いま あめ-は ふって_いません | Bentuk negatifnya いません
++ Budi sedang berenang di laut | ブディさん-は うみ-で およいで_います | およぎます menjadi およいで
+## b14p3 | ましょうか
+kata: てつだいます; もちます; よびます; エアコン; つけます; ちず; あけます; むかえます; まど; けっこうです; かします; にもつ; かきます; タクシー; えき; いきます; かさ
+? Barang temanmu tampak berat // Mana tawaran yang tepat? | | にもつを もちましょうか | にもつを もちましたか | にもつを もって ください | ましょうか menawarkan bantuan
+? Kamu menerima tawaran bantuan // Mana jawaban yang tepat? | まどを あけましょうか | ええ、おねがいします | いいえ、おねがいします | はい、あけましょうか | おねがいします menerima bantuan dengan sopan
+? Kamu menolak tawaran bantuan dengan sopan // Mana jawaban yang tepat? | てつだいましょうか | いいえ、けっこうです | いいえ、てつだって ください | はい、けっこうですか | けっこうです berarti tidak usah, terima kasih
+? Siapa yang akan memanggil taksi? | タクシーを よびましょうか | Pembicara | Lawan bicara | Sopir taksi | Pembicara menawarkan diri untuk melakukannya
+? Apa beda ましょう dan ましょうか di sini? // かさを かしましょうか | | ましょうか menawarkan bantuan dan menunggu jawaban | ましょうか menyuruh lawan bicara | Tidak ada bedanya | か di akhir memberi kesempatan untuk menjawab
++ Mau saya bantu? | てつだいましょう-か | てつだいます menjadi てつだいましょうか
++ Mau saya nyalakan AC-nya? | エアコン-を つけましょう-か | つけます menjadi つけましょうか
++ Mau saya buatkan peta? | ちず-を かきましょう-か | Peta digambar, jadi memakai かきます
++ Mau saya jemput ke stasiun? | えき-へ むかえ-に いきましょう-か | むかえに いきます berarti pergi menjemput
++ Mau saya pinjamkan payung? | かさ-を かしましょう-か | かします berarti meminjamkan
+## b14p4 | て
+kata: まちます; いそぎます; よびます; はやく; ちょっと; のみます; かきます; みます; ともだち; かえります; いきます; まいにち; おきます; ここ; じむしょ; しんぶん; いしゃ
+? Mana bentuk て dari のみます? | | のんで | のみて | のって | Akhiran み, び, に menjadi んで
+? Mana bentuk て dari いきます? | | いって | いいて | いきて | いきます adalah pengecualian
+? Mana bentuk て dari かきます? | | かいて | かって | かきて | Akhiran き menjadi いて
+? Mana bentuk て dari みます? | | みて | みんで | みって | みます termasuk golongan 2, jadi ます langsung diganti て
+? Mana bentuk て dari きます (datang)? | | きて | きって | くて | きます termasuk golongan 3 dan menjadi きて
++ Tolong tunggu sebentar | ちょっと まって_ください | まちます menjadi まって
++ Tolong datang ke kantor pukul sembilan | くじ-に じむしょ-へ きて_ください | きます menjadi きて
++ Tolong cepat pulang | はやく かえって_ください | かえります termasuk golongan 1 dan menjadi かえって
++ Tolong panggil dokter | いしゃ-を よんで_ください | よびます menjadi よんで
++ Tolong bangun pukul enam | ろくじ-に おきて_ください | おきます termasuk golongan 2 dan menjadi おきて
+=== 15
+## b15p1 | も いい
+kata: すわります; つかいます; あけます; はいります; まど; いいですよ; かけます; かります; もう; しゃしん; とります; たばこ; すいます; ちょっと; かえります; ここ; でんわ; すみません
+? Kamu ingin memotret di museum // Mana cara meminta izin yang tepat? | | ここで しゃしんを とっても いいですか | ここで しゃしんを とって ください | ここで しゃしんを とりましたか | ても いいですか dipakai untuk meminta izin
+? Apa arti kalimat ini? | この えんぴつを つかっても いいですか | Boleh saya memakai pensil ini? | Tolong pakai pensil ini | Apakah pensil ini bagus? | つかいます menjadi つかっても
+? Mana jawaban yang mengizinkan? | ここに すわっても いいですか | ええ、どうぞ | すみません、ちょっと… | いいえ、すわりません | ええ、どうぞ berarti "ya, silakan"
+? Mana jawaban yang menolak dengan halus? | たばこを すっても いいですか | すみません、ちょっと… | ええ、いいですよ | はい、どうぞ | ちょっと… menolak tanpa berkata "tidak boleh"
+? Mana yang tepat? | もう かえって ＿ いいですか | も | は | が | Bentuk て + も いいです
++ Boleh saya duduk di sini? | ここ-に すわって-も_いい-です-か | すわります menjadi すわって
++ Boleh saya membuka jendela? | まど-を あけて-も_いい-です-か | あけます menjadi あけて
++ Kamu boleh pulang | かえって-も_いい-です-よ | よ memberi tahu bahwa itu boleh
++ Boleh saya meminjam kamus ini? | この_じしょ-を かりて-も_いい-です-か | かります termasuk golongan 2 dan menjadi かりて
++ Boleh saya masuk? | はいって-も_いい-です-か | はいります menjadi はいって
+## b15p2 | は いけません
+kata: かみます; きけん; おふろ; とめます; はなします; はいります; びじゅつ; およぎます; びじゅつかん; なか; こども; たばこ; すいます; しゃしん; とります; おさけ; のみます; たべます
+? Apa arti kalimat ini? | ここに くるまを とめては いけません | Tidak boleh memarkir mobil di sini | Boleh memarkir mobil di sini | Tolong parkir mobil di sini | ては いけません menyatakan larangan
+? Di rumah sakit dilarang merokok // Mana kalimat yang tepat? | | びょういんで たばこを すっては いけません | びょういんで たばこを すっても いいです | びょういんで たばこを すいましょう | すいます menjadi すっては
+? Bagaimana は dibaca pada pola ini? | はいっては いけません | わ | は | あ | は berfungsi sebagai partikel, jadi dibaca わ
+? Mana jawaban yang tepat dari petugas museum? | ここで たべても いいですか | いいえ、たべては いけません | いいえ、たべても いいです | はい、たべては いけません | いいえ diikuti larangan
+? Kepada siapa pola ini sebaiknya TIDAK dipakai? | | Atasan | Anak kecil | Pengunjung, lewat papan peraturan | Larangan ini terdengar tegas, jadi tidak sopan untuk atasan
++ Tidak boleh berenang di sini | ここ-で およいで-は_いけません | およぎます menjadi およいで
++ Tidak boleh memotret di dalam museum | びじゅつかん-の_なか-で しゃしん-を とって-は_いけません | とります menjadi とって
++ Tidak boleh masuk ke kamar ini | この_へや-に はいって-は_いけません | はいります memakai に untuk tempat yang dimasuki
++ Anak-anak tidak boleh minum minuman beralkohol | こども-は おさけ-を のんで-は_いけません | のみます menjadi のんで
++ Hari ini tidak boleh mandi | きょう おふろ-に はいって-は_いけません | おふろに はいります berarti mandi berendam
+## b15p3 | て います
+kata: すみます; しります; もちます; じゅうしょ; けっこんします; いい; ばんごう; ジャカルタ; でんわ; どこ; くるま; カメラ; わたし
+? Apa arti kalimat ini? | わたしは バンドンに すんで います | Saya tinggal di Bandung | Saya pernah tinggal di Bandung | Saya akan pindah ke Bandung | すんで います menyatakan keadaan sekarang
+? Mana cara yang benar untuk "Saya sudah menikah"? | | わたしは けっこんして います | わたしは けっこんします | わたしは けっこんして ください | Keadaan yang masih berlaku memakai て います
+? Kamu tidak tahu nomor teleponnya // Mana jawaban yang tepat? | デウィさんの でんわばんごうを しって いますか | いいえ、しりません | いいえ、しって いません | いいえ、しります | Bentuk negatif dari しって います adalah しりません
+? Partikel mana yang tepat? | どこ ＿ すんで いますか | に | で | を | すみます memakai に untuk tempat tinggal
+? Apa arti もって います? | ブディさんは くるまを もって います | Memiliki | Sedang membeli | Sedang menunggu | もって います berarti punya atau memiliki
++ Saya tinggal di Jakarta | わたし-は ジャカルタ-に すんで_います | Tempat tinggal + に
++ Siti sudah menikah | シティさん-は けっこんして_います | Keadaan yang masih berlaku
++ Kamu tahu Pak Tanaka? | たなかさん-を しって_います-か | しります menjadi しって
++ Rama punya kamera bagus | ラマさん-は いい_カメラ-を もって_います | もちます menjadi もって
++ Tidak, saya tidak tahu | いいえ、 しりません | Bukan しって いません
+## b15p4 | て います
+kata: けいざい; つくります; うります; わたしたち; おします; だいがく; きって; コンビニ; おしえます; あね; きっぷ; ちち; みせ; おちゃ; ぎんこう; はたらきます; べんきょうします; かいしゃ
+? Apa pekerjaan Andi? | アンディさんは ぎんこうで はたらいて います | Karyawan bank | Guru | Mahasiswa | ぎんこうで はたらいて います berarti bekerja di bank
+? Mana pertanyaan yang tepat untuk menanyakan pekerjaan? | | おしごとは なんですか | おしごとは どこへ いきますか | おしごとは いくらですか | なにを して いますか juga bisa dipakai
+? Apa arti kalimat ini? | やまださんは だいがくで おしえて います | Bu Yamada mengajar di universitas | Bu Yamada belajar di universitas | Bu Yamada pergi ke universitas | て います di sini menyatakan pekerjaan yang dilakukan sehari-hari
+? Mana yang tepat? | この みせは おちゃを ＿ | うって います | うりて います | うて います | うります menjadi うって
+? Mana kalimat yang menyatakan kegiatan tetap, bukan yang sedang berlangsung? | | デウィさんは だいがくで べんきょうして います | デウィさんは いま へやで ねて います | いま あめが ふって います | Belajar di universitas berlangsung lama dan berulang
++ Saya bekerja di perusahaan komputer | わたし-は コンピューター-の_かいしゃ-で はたらいて_います | はたらきます menjadi はたらいて
++ Dewi belajar di universitas | デウィさん-は だいがく-で べんきょうして_います | べんきょうします menjadi べんきょうして
++ Perusahaan kami membuat mobil | わたしたち-の_かいしゃ-は くるま-を つくって_います | つくります menjadi つくって
++ Di mana kamu bisa membeli tiket? Dijual di minimarket | きっぷ-は どこ-で うって_います-か // コンビニ-で うって_います | うって います berarti dijual
++ Ayah saya mengajar bahasa Inggris | ちち-は えいご-を おしえて_います | おしえます menjadi おしえて
+=== 16
+## b16p1 | て、
+kata: かお; シャワー; あびます; のります; いれます; ボタン; おします; あらいます; としょかん; コーヒー; まえ; かります; おかね; ごはん; たべます; みます; おちゃ; のみます
+? Apa yang dilakukan pertama kali? | あさ おきて、シャワーを あびて、かいしゃへ いきます | Bangun | Mandi | Berangkat ke kantor | Urutan kegiatan mengikuti urutan kalimat
+? Mana yang tepat? | きのう こうべへ ＿、えいがを みました | いって | いきました | いきて | Kegiatan pertama memakai bentuk て
+? Waktu lampau ditunjukkan oleh bagian mana? | としょかんへ いって、ほんを かりて、かえりました | Kata kerja terakhir | Kata kerja pertama | Semua kata kerja | Bentuk て tidak menunjukkan waktu
+? Mana kalimat yang benar? | | ごはんを たべて、コーヒーを のみます | ごはんを たべますて、コーヒーを のみます | ごはんを たべて、コーヒーを のんで | Kalimat harus ditutup dengan bentuk lengkap
+? Apa arti kalimat ini? | えきで ともだちに あって、いっしょに ひるごはんを たべました | Saya bertemu teman di stasiun, lalu makan siang bersama | Saya makan siang, lalu bertemu teman | Saya akan bertemu teman untuk makan siang | あって berasal dari あいます
++ Saya pulang, makan malam, lalu tidur | うち-へ_かえって、 ばんごはん-を_たべて、 ねます | Dua kegiatan pertama memakai bentuk て
++ Kemarin saya pergi ke Tokyo dan bertemu teman | きのう とうきょう-へ_いって、 ともだち-に あいました | いきます menjadi いって
++ Hari Minggu saya bersih-bersih, lalu berbelanja | にちようび-は そうじ-を_して、 かいもの-に いきます | します menjadi して
++ Andi naik bus, lalu turun di depan bank | アンディさん-は バス-に_のって、 ぎんこう-の_まえ-で おりました | のります memakai に
++ Tolong masukkan uang, lalu tekan tombolnya | おかね-を_いれて、 ボタン-を おして_ください | Permintaan cukup dinyatakan di akhir
+## b16p2 | てから
+kata: いれます; ボタン; おします; はじめます; あらいます; くすり; おふろ; はいります; だいがく; しごと; おかね; ちち; かけます; もう; のみます; たべます; なに; いきます
+? Mana yang dilakukan lebih dulu? | しごとが おわってから、のみに いきます | Pekerjaan selesai | Pergi minum | Keduanya bersamaan | てから berarti setelah
+? Kamu ingin mengatakan "setelah mencuci tangan, saya makan" // Mana yang tepat? | てを ＿、たべます | あらってから | あらいますから | あらうから | Bentuk て + から berarti setelah // ますから berarti karena
+? Apa arti から pada kalimat ini? | くにへ かえってから、なにを しますか | Setelah | Karena | Dari | Setelah bentuk て, から menyatakan urutan
+? Mana kalimat yang benar? | | でんわを かけてから、ともだちの うちへ いきます | でんわを かけますてから、ともだちの うちへ いきます | でんわを かけるてから、ともだちの うちへ いきます | かけます menjadi かけて
+? Mana jawaban yang tepat? | もう しょくじを しましたか | いいえ、この しごとが おわってから します | いいえ、この しごとが おわりますから しました | はい、これから しました | おわってから します berarti akan dilakukan setelah selesai
++ Setelah makan, saya minum obat | しょくじ-を して-から、 くすり-を のみます | して + から
++ Setelah datang ke Jepang, saya mulai belajar bahasa Jepang | にほん-へ きて-から、 にほんご-の_べんきょう-を はじめました | きます menjadi きて
++ Setelah mandi, saya tidur | おふろ-に はいって-から、 ねます | はいります menjadi はいって
++ Setelah lulus universitas, kamu mau apa? | だいがく-を でて-から、 なに-を します-か | だいがくを でます berarti lulus universitas
++ Setelah memasukkan uang, tolong tekan tombol | おかね-を いれて-から、 ボタン-を おして_ください | いれます menjadi いれて
+## b16p3 | くて
+kata: あかるい; みどり; わかい; きょうし; ひろい; おおい; かるい; しんせつ; げんき; まち; しずか; きれい; べんり; にぎやか; おおきい; おもしろい; やすい; いい
+? Mana sambungan yang benar dari おおきい? | この まちは ＿、にぎやかです | おおきくて | おおきいて | おおきで | KS-i: い menjadi くて
+? Mana sambungan yang benar dari しんせつ? | デウィさんは ＿、おもしろいです | しんせつで | しんせつくて | しんせつなで | KS-na dan KB memakai で
+? Mana sambungan yang benar dari いい? | この カメラは ＿、やすいです | よくて | いくて | いいで | いい berubah menjadi よくて
+? Apa arti kalimat ini? | ラマさんは インドネシアじんで、がくせいです | Rama orang Indonesia dan ia mahasiswa | Rama mahasiswa di Indonesia | Rama belajar tentang orang Indonesia | KB + で menyambung dua keterangan
+? Sifatnya berlawanan: enak tetapi mahal // Mana yang lebih tepat? | | おいしいですが、たかいです | おいしくて、たかいです | おいしいで、たかいです | Untuk hal yang berlawanan dipakai が
++ Kamar ini luas dan terang | この_へや-は ひろくて、 あかるい-です | ひろい menjadi ひろくて
++ Kyoto tenang dan indah | きょうと-は しずか-で、 きれい-です | しずか + で
++ Siti muda dan sehat | シティさん-は わかくて、 げんき-です | わかい menjadi わかくて
++ Bu Yamada orang Jepang dan bekerja sebagai guru | やまださん-は にほんじん-で、 きょうし-です | KB + で
++ Tas ini ringan dan praktis | この_かばん-は かるくて、 べんり-です | かるい menjadi かるくて
+## b16p4 | は
+kata: ながい; め; みどり; みじかい; あたま; かみ@16; はな@16; おおい; ぞう; たかい; たべもの; おいしい; おおきい; まち; レストラン; ひと; わたし
+? Apa arti kalimat ini? | ブディさんは せが たかいです | Budi berbadan tinggi | Punggung Budi sakit | Budi lebih tinggi daripada saya | せが たかい berarti berbadan tinggi
+? Partikel mana yang tepat? | ぞうは はな ＿ ながいです | が | を | は | Bagian yang dijelaskan ditandai が
+? Mana cara yang wajar untuk mengatakan "Dewi berambut panjang"? | | デウィさんは かみが ながいです | デウィさんは かみを ながいです | デウィさんが かみは ながいです | Orangnya は, bagiannya が
+? Apa yang dijelaskan tentang Tokyo? | とうきょうは ひとが おおいです | Banyak orangnya | Orangnya besar | Orangnya baik | おおい berarti banyak
+? Kepalamu sakit // Mana kalimat yang tepat? | | わたしは あたまが いたいです | わたしは あたまを いたいです | わたしの いたいは あたまです | Bagian tubuh + が いたいです
++ Rama bermata besar | ラマさん-は め-が_おおきい-です | Orang は, bagian tubuh が
++ Gigi saya sakit | わたし-は は-が_いたい-です | は (gigi) + が いたい
++ Kota ini banyak hijaunya | この_まち-は みどり-が_おおい-です | みどり berarti hijau atau pepohonan
++ Siti berambut pendek | シティさん-は かみ-が_みじかい-です | かみ berarti rambut
++ Restoran ini makanannya enak | この_レストラン-は たべもの-が_おいしい-です | Topiknya restoran, yang dinilai makanannya
+## b16p5 | どうやって
+kata: どうやって; のります; だします; いれます; おします; きかい; あるきます; つくります; つかいます; こうえん; まえ; りょうり; おかね; きっぷ; かいます; いきます; えき; あるいて
+? Kamu ingin tahu cara pergi ke taman // Mana pertanyaan yang tepat? | | こうえんまで どうやって いきますか | こうえんまで どうして いきますか | こうえんまで どなたが いきますか | どうやって menanyakan cara // どうして menanyakan alasan
+? Mana jawaban yang tepat? | どうやって がっこうへ きますか | バスに のって、えきで おりて、あるきます | にほんごを べんきょうしますから | まいにち きます | Jawabannya menjelaskan caranya langkah demi langkah
+? Partikel mana yang tepat? | えきで ごばんの バス ＿ のります | に | を | へ | のります memakai に
+? Partikel mana yang tepat? | ぎんこうまえで バス ＿ おります | を | に | で | おります memakai を untuk kendaraan yang ditinggalkan
+? Apa yang ditanyakan? | この りょうりは どうやって つくりますか | Cara membuat masakannya | Alasan membuat masakannya | Waktu membuat masakannya | どうやって juga dipakai untuk menanyakan cara membuat sesuatu
++ Bagaimana cara pergi ke stasiun? | えき-まで どうやって いきます-か | どうやって tanpa partikel
++ Mesin ini dipakai bagaimana? | この_きかい-は どうやって つかいます-か | Benda menjadi topik
++ Kamu pulang ke rumah naik apa saja? | うち-まで どうやって かえります-か | Jawabannya bisa berupa beberapa kendaraan
++ Naik kereta, lalu turun di Shinjuku | でんしゃ-に_のって、 しんじゅく-で おります | Naik memakai に, tempat turun memakai で
++ Bagaimana cara membeli tiketnya? | きっぷ-は どうやって かいます-か | きっぷ menjadi topik
+=== 17
+## b17p1 | ないで
+kata: しんぱいします; わすれます; すてます; むり; こえ; はいります; パスポート; あけます; とめます; はなします; おそい; まど; おおきい; かみ; しゃしん; とります; たばこ; すいます
+? Apa arti kalimat ini? | ここで しゃしんを とらないで ください | Tolong jangan memotret di sini | Silakan memotret di sini | Tidak ada foto di sini | ないで ください meminta agar tidak melakukan sesuatu
+? Mana bentuk ない dari すいます? | たばこを ＿ ください | すわないで | すあないで | すいないで | Golongan 1 berakhiran い berubah menjadi わない
+? Mana bentuk ない dari たべます? | | たべない | たべらない | たばない | Golongan 2: ます diganti ない
+? Temanmu cemas dan kamu ingin menenangkannya // Mana kalimat yang tepat? | | しんぱいしないで ください | しんぱいして ください | しんぱいしましたか | しんぱいします berarti cemas
+? Mana bentuk ない dari きます (datang)? | | こない | きない | くない | きます termasuk golongan 3 dan menjadi こない
++ Tolong jangan masuk ke sini | ここ-に はいらないで_ください | はいります menjadi はいらない
++ Tolong jangan lupa paspornya | パスポート-を わすれないで_ください | わすれます termasuk golongan 2
++ Tolong jangan membuka jendela | まど-を あけないで_ください | あけます menjadi あけない
++ Tolong jangan memarkir mobil di depan rumah | うち-の_まえ-に くるま-を とめないで_ください | とめます termasuk golongan 2
++ Tolong jangan bicara keras-keras | おおきい_こえ-で はなさないで_ください | おおきい こえで berarti dengan suara keras
+## b17p2 | なければ
+kata: くすり; かえします; ざんぎょうします; はらいます; ぬぎます; だします; パスポート; みせます; としょかん; がいこく; はやく; おかね; のみます; レポート; かきます; いきます; あした; おきます
+? Apa arti kalimat ini? | あした はやく おきなければ なりません | Besok saya harus bangun pagi | Besok saya tidak perlu bangun pagi | Besok saya tidak boleh bangun pagi | なければ なりません berarti harus
+? Mana yang tepat dari のみます? | くすりを ＿ なりません | のまなければ | のみなければ | のまないば | のまない menjadi のまなければ
+? Kamu tidak bisa ikut karena ada kewajiban // Mana alasan yang tepat? | こんばん のみに いきませんか | すみません、レポートを かかなければ なりません | すみません、レポートを かかなくても いいです | すみません、レポートを かいては いけません | Kewajiban menjadi alasan menolak
+? Apa makna dua kata negatif pada pola ini? | かえさなければ なりません | Wajib dilakukan | Dilarang dilakukan | Boleh tidak dilakukan | "Kalau tidak dikembalikan, tidak bisa" berarti harus dikembalikan
+? Mana yang wajib di luar negeri? | がいこくで ＿ | パスポートを みせなければ なりません | パスポートを みせては いけません | パスポートを わすれなければ なりません | Paspor harus diperlihatkan
++ Saya harus mengembalikan buku ke perpustakaan | としょかん-に ほん-を かえさなければ_なりません | かえします menjadi かえさなければ
++ Hari ini Budi harus lembur | ブディさん-は きょう ざんぎょうしなければ_なりません | します menjadi しなければ
++ Saya harus membayar uangnya | わたし-は おかね-を はらわなければ_なりません | はらいます menjadi はらわなければ
++ Besok saya harus pergi ke rumah sakit | あした びょういん-へ いかなければ_なりません | いきます menjadi いかなければ
++ Harus melepas sepatu di sini | ここ-で くつ-を ぬがなければ_なりません | ぬぎます menjadi ぬがなければ
+## b17p3 | なくても
+kata: ぬぎます; はらいます; くすり; もって いきます; なまえ; いそぎます; もちます; りょうり; こども; はやく; げんき; おかね; もう; かきます; のみます; いきます; あした; きょう
+? Apa arti kalimat ini? | あしたは こなくても いいです | Besok tidak perlu datang | Besok harus datang | Besok tidak boleh datang | なくても いいです berarti tidak perlu
+? Mana yang tepat dari かきます? | なまえを ＿ いいです | かかなくても | かきなくても | かかなければ | かかない menjadi かかなくても
+? Besok hari libur // Mana kalimat yang masuk akal? | | あしたは はやく おきなくても いいです | あしたは はやく おきなければ なりません | あしたは おきては いけません | Karena libur, tidak perlu bangun pagi
+? Mana jawaban yang tepat? | くつを ぬがなければ なりませんか | いいえ、ぬがなくても いいです | いいえ、ぬがなければ なりません | はい、ぬがなくても いいです | Lawan dari "harus" adalah "tidak perlu"
+? Apa beda dengan larangan? // たべなくても いいです // たべては いけません | | Yang pertama tidak perlu makan, yang kedua dilarang makan | Yang pertama dilarang makan, yang kedua tidak perlu makan | Keduanya larangan | なくても いいです masih memberi pilihan
++ Tidak perlu melepas sepatu | くつ-を ぬがなくても_いい-です | ぬぎます menjadi ぬがなくても
++ Hari ini tidak perlu memasak | きょう-は りょうり-を しなくても_いい-です | します menjadi しなくても
++ Tidak perlu membawa payung | かさ-を もって_いかなくても_いい-です | もって いきます berarti membawa pergi
++ Anak-anak tidak perlu membayar | こども-は おかね-を はらわなくても_いい-です | はらいます menjadi はらわなくても
++ Karena sudah sembuh, tidak perlu minum obat | もう げんき-です-から、 くすり-を のまなくても_いい-です | Alasan + から
+## b17p4 | は
+kata: くすり; だします; おきます@15; あとで; つかいます; にもつ; もう; パソコン; レポート; しゅくだい; ごはん; たべます; のみます; かきます; ひるごはん; きんようび; よる; あした
+? Apa fungsi は di kalimat ini? | にもつは ここに おかないで ください | Mengangkat objek menjadi topik | Menandai pelaku | Menandai tempat | Aslinya にもつを, lalu diangkat menjadi topik
+? Mana bentuk aslinya? | この くすりは しょくじの あとで のみます | この くすりを しょくじの あとで のみます | この くすりが しょくじの あとで のみます | この くすりに しょくじの あとで のみます | Obat adalah objek dari のみます
+? Partikel mana yang hilang saat objek menjadi topik? | かいしゃの しょくどうで ひるごはんを たべます // ひるごはんは かいしゃの しょくどうで たべます | を | で | の | を diganti は
+? Apa arti kalimat ini? | レポートは あした だして ください | Laporannya, tolong serahkan besok | Besok ada laporan yang keluar | Laporan itu besok selesai | レポート diangkat menjadi topik
+? Kapan pola ini cocok dipakai? | | Saat bendanya sudah jelas dan ingin dibicarakan | Saat bendanya baru pertama kali disebut | Saat menanyakan pelaku | Topik biasanya hal yang sudah diketahui pendengar
++ Barangnya, tolong taruh di sini | にもつ-は ここ-に おいて_ください | おきます menjadi おいて
++ Obat ini diminum tiga kali sehari | この_くすり-は いちにち-に_さんかい のみます | Obatnya menjadi topik
++ Kamus tidak boleh dipakai | じしょ-は つかって-は_いけません | Objek + は
++ Laporannya saya tulis dengan komputer | レポート-は パソコン-で かきます | Alat tetap memakai で
++ Makan siang saya makan di kantin | ひるごはん-は しょくどう-で たべます | Tempat tetap memakai で
+## b17p5 | までに
+kata: かえします; はらいます; もうしこみます; だします; てがみ; レポート; かえります; いきます; かいぎ; おわります; どようび; げつようび; なんじ; あした; はたらきます; きんようび; ほん
+? Kapan bukunya harus dikembalikan? | ほんは どようびまでに かえさなければ なりません | Paling lambat hari Sabtu | Setelah hari Sabtu | Terus-menerus sampai Sabtu | までに menandai batas akhir
+? Mana yang tepat? // Rapat terus berlangsung sampai pukul lima | かいぎは ごじ ＿ です | まで | までに | に | まで untuk kegiatan yang terus berlangsung
+? Mana yang tepat? // Tugas diserahkan paling lambat hari Jumat | きんようび ＿ レポートを だして ください | までに | まで | から | までに untuk tindakan yang selesai sekali sebelum batas
+? Mana kalimat yang benar? | | くじまでに きて ください | くじまでに ねて います | くじまで きて ください | Datang adalah tindakan sekali, jadi memakai までに
+? Mana pertanyaan yang tepat untuk menanyakan batas waktu? | | なんじまでに ださなければ なりませんか | なんじから ださなければ なりませんか | なんじの ださなければ なりませんか | までに menanyakan batas akhirnya
++ Tolong datang paling lambat pukul delapan | はちじ-までに きて_ください | Batas waktu + までに
++ Harus dibayar paling lambat besok | あした-までに はらわなければ_なりません | Tindakan selesai sebelum batas
++ Saya harus pulang sebelum pukul sepuluh | じゅうじ-までに かえらなければ_なりません | かえります menjadi かえらなければ
++ Tolong kirim surat ini paling lambat hari Senin | この_てがみ-は げつようび-までに だして_ください | てがみを だします berarti mengirim surat
++ Sampai pukul berapa kamu bekerja? | なんじ-まで はたらきます-か | Kegiatan berlangsung terus, jadi まで

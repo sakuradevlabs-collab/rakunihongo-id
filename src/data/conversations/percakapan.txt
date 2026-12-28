@@ -1,0 +1,168 @@
+=== belanja | Belanja di toko | かいもの | 3
+konteks: Siti mencari payung di pusat perbelanjaan // Petugas toko bernama Yamada membantunya
+peran: シティ=Siti; やまだ=Yamada (petugas toko)
+@ やまだ | いらっしゃいませ | Selamat datang | いただきます | おやすみなさい | いらっしゃいませ diucapkan petugas toko kepada pembeli // Pembeli tidak perlu membalasnya
+@ シティ | すみません // かさは どこですか | Permisi // Payung di sebelah mana? | すみません // かさは だれですか | すみません // かさは なんじですか | どこ menanyakan tempat
+@ やまだ | かさは あそこです | Payungnya di sebelah sana | かさは いま くじです | かさは たなかさんです | あそこ menunjuk tempat yang jauh dari kalian berdua
+@ シティ | その かさを みせて ください | Tolong perlihatkan payung itu | その かさは わたしのです | その かさは かさじゃ ありません | みせて ください dipakai untuk meminta diperlihatkan // その dipakai karena payungnya dekat petugas
+@ やまだ | はい、どうぞ | Ya, silakan | はい、どうも | いいえ、かさです | どうぞ diucapkan saat menyerahkan sesuatu
+@ シティ | これは いくらですか | Ini berapa harganya? | これは なんさいですか | これは どなたですか | いくら menanyakan harga
+@ やまだ | にせんえんです | Dua ribu yen | にじです | にかいです | Harga disebut dengan えん
+@ シティ | じゃ、これを ください | Kalau begitu, saya ambil yang ini | じゃ、これは どこですか | じゃ、これじゃ ありません | ～を ください dipakai saat memutuskan membeli
+! すみません | Dipakai untuk memanggil petugas sebelum bertanya
+! みせて ください | Untuk melihat barang dari dekat
+! いらっしゃいませ | Salam petugas toko // Cukup dibalas dengan anggukan
+! ～を ください | Sebutkan barangnya, lalu tambahkan を ください
+? Barang apa yang dicari Siti? | | Payung | Sepatu | Tas | Siti bertanya かさは どこですか
+? Berapa harga barangnya? | | 2.000 yen | 1.000 yen | 20.000 yen | にせんえん berarti dua ribu yen
+? Mengapa Siti memakai その? | その かさを みせて ください | Karena payungnya dekat petugas | Karena payungnya dekat Siti | Karena payungnya jauh dari keduanya | その menunjuk benda di dekat lawan bicara
+? Kamu ingin tahu harga jam di tanganmu // Mana pertanyaan yang tepat? | | この とけいは いくらですか | この とけいは どこですか | この とけいは だれですか | いくら menanyakan harga
+? Kamu sudah memutuskan membeli // Mana kalimat yang tepat? | | これを ください | これは なんですか | これは だれのですか | を ください berarti "saya minta ini"
+
+=== kereta | Naik kereta | でんしゃ | 5
+konteks: Budi mau pergi ke Kobe // Di peron ia bertanya kepada Tanaka
+peran: ブディ=Budi; たなか=Tanaka
+@ ブディ | すみません // この でんしゃは こうべへ いきますか | Permisi // Apakah kereta ini pergi ke Kobe? | すみません // この でんしゃは こうべですか | すみません // こうべは でんしゃへ いきますか | Tujuan ditandai へ, dan keretanya menjadi topik
+@ たなか | いいえ、いきません // つぎの でんしゃですよ | Tidak // Yang ke sana kereta berikutnya, lho | いいえ、いきます // つぎの でんしゃですよ | はい、いきません // つぎの でんしゃですよ | いいえ diikuti bentuk negatif // よ memberi tahu hal yang belum diketahui Budi
+@ ブディ | つぎの でんしゃは なんじですか | Kereta berikutnya pukul berapa? | つぎの でんしゃは なんさいですか | つぎの でんしゃは だれですか | なんじ menanyakan jam
+@ たなか | じゅうじはんです | Pukul setengah sebelas | じゅうがつです | じゅうえんです | じゅうじはん berarti pukul 10.30
+@ ブディ | なんばんせんですか | Di peron nomor berapa? | なんようびですか | なんがつですか | なんばんせん menanyakan nomor peron
+@ たなか | さんばんせんです | Peron nomor tiga | さんじです | さんにちです | ～ばんせん menyebut nomor peron
+@ ブディ | どうも ありがとう ございます | Terima kasih banyak | どう いたしまして | いらっしゃいませ | Budi yang dibantu, jadi ia mengucapkan terima kasih
+@ たなか | どう いたしまして | Sama-sama | はじめまして | しつれいですが | どう いたしまして membalas ucapan terima kasih
+! ～ばんせん | なん + ばんせん menanyakan nomor peron
+! つぎの ～ | Diikuti kata benda, misalnya kereta atau bus
+! どうも ありがとう ございます | Ucapan terima kasih yang sopan
+! どう いたしまして | Balasan untuk ucapan terima kasih
+? Ke mana Budi mau pergi? | | Kobe | Kyoto | Osaka | Budi bertanya tentang kereta ke こうべ
+? Mengapa Budi tidak naik kereta yang ada di depannya? | | Keretanya tidak ke Kobe | Keretanya penuh | Keretanya mahal | Tanaka menjawab いいえ、いきません
+? Pukul berapa kereta berikutnya? | | 10.30 | 10.00 | 11.30 | じゅうじはん berarti pukul 10.30
+? Apa fungsi よ di kalimat ini? | つぎの でんしゃですよ | Memberi tahu hal yang belum diketahui | Meminta persetujuan | Bertanya | よ dipakai untuk informasi baru
+? Seseorang berterima kasih kepadamu // Mana balasan yang tepat? | どうも ありがとう ございます | どう いたしまして | おやすみなさい | はじめまして | どう いたしまして berarti sama-sama
+
+=== mengajak | Mengajak teman | いっしょに | 6
+konteks: Hari ini hari Jumat // Rama mengajak Dewi menonton film
+peran: ラマ=Rama; デウィ=Dewi
+@ ラマ | デウィさん、あした なにを しますか | Dewi, besok mau melakukan apa? | デウィさん、あした なにを しましたか | デウィさん、あした だれを しますか | Besok belum terjadi, jadi memakai しますか
+@ デウィ | なにも しません | Tidak ada kegiatan apa-apa | なにを しません | なにも しました | なにも diikuti bentuk negatif
+@ ラマ | じゃ、いっしょに えいがを みませんか | Kalau begitu, mau menonton film bersama? | じゃ、いっしょに えいがを みましたか | じゃ、ひとりで えいがを みませんか | いっしょに ～ませんか adalah ajakan yang halus
+@ デウィ | ええ、いいですね // どこで みますか | Ya, ide bagus // Menonton di mana? | ええ、いいですね // どこへ みますか | いいえ、みません // どこで みますか | いいですね menerima ajakan // Tempat kegiatan ditandai で
+@ ラマ | とうきょうで みましょう | Ayo menonton di Tokyo | とうきょうへ みましょう | とうきょうで みました | ましょう dipakai karena Dewi sudah setuju
+@ デウィ | なんじに あいましょうか | Kita bertemu pukul berapa? | なんじで あいましょうか | なんじに あいましたか | Jam ditandai に
+@ ラマ | じゅうじに えきで あいましょう | Ayo bertemu di stasiun pukul sepuluh | じゅうじで えきに あいました | じゅうじに えきへ あいましょう | Jam memakai に, tempat bertemu memakai で
+@ デウィ | わかりました // じゃ、また あした | Baik // Sampai besok | わかりません // じゃ、また あした | わかりました // はじめまして | わかりました menyatakan bahwa kamu mengerti dan setuju
+! いっしょに | Ditaruh di depan ajakan, artinya bersama-sama
+! いいですね | Menerima ajakan dengan ramah
+! わかりました | Menyatakan bahwa kamu mengerti dan setuju
+! じゃ、また | Dipakai saat berpisah dengan teman // じゃ、また あした berarti "sampai besok"
+? Apa rencana mereka besok? | | Menonton film | Makan siang | Belajar | Rama mengajak dengan えいがを みませんか
+? Di mana mereka bertemu? | | Di stasiun | Di bioskop | Di rumah Dewi | Rama mengatakan えきで あいましょう
+? Pukul berapa mereka bertemu? | | Pukul sepuluh | Pukul empat | Pukul tujuh | じゅうじ berarti pukul sepuluh
+? Temanmu mengajak minum teh dan kamu mau // Mana jawaban yang tepat? | いっしょに おちゃを のみませんか | ええ、のみましょう | いいえ、のみません | ええ、のみました | ましょう menerima ajakan
+? Mengapa Rama memakai ましょう di akhir, bukan ませんか? | えきで あいましょう | Karena Dewi sudah setuju | Karena Dewi menolak | Karena acaranya sudah lewat | ましょう dipakai saat rencananya sudah disepakati
+
+=== bertamu | Bertamu ke rumah | いらっしゃい | 8
+konteks: Andi berkunjung ke rumah Yamada untuk pertama kali
+peran: アンディ=Andi; やまだ=Yamada (tuan rumah)
+@ やまだ | いらっしゃい // どうぞ おあがり ください | Selamat datang // Silakan masuk | いってらっしゃい // どうぞ おあがり ください | いただきます // どうぞ おあがり ください | いらっしゃい menyambut tamu // いってらっしゃい diucapkan kepada orang yang akan pergi
+@ アンディ | しつれいします | Permisi | ごちそうさまでした | おやすみなさい | しつれいします diucapkan saat masuk ke rumah orang lain
+@ やまだ | コーヒーは いかがですか | Bagaimana kalau kopi? | コーヒーは だれですか | コーヒーは どこですか | いかがですか dipakai untuk menawarkan dengan sopan
+@ アンディ | ありがとう ございます // いただきます | Terima kasih // Saya minum, ya | ありがとう ございます // ごちそうさまでした | いいえ、けっこうです // いただきます | いただきます diucapkan sebelum makan atau minum
+@ やまだ | にほんの せいかつは どうですか | Bagaimana kehidupan di Jepang? | にほんの せいかつは どこですか | にほんの せいかつは どれですか | どうですか menanyakan kesan
+@ アンディ | いそがしいですが、おもしろいです | Sibuk, tetapi menarik | いそがしいですが、いそがしいです | いそがしくないですが、ひまです | が menghubungkan dua hal yang berlawanan
+@ やまだ | もう いっぱい いかがですか | Mau tambah secangkir lagi? | もう ごじですか | もう いっぱい のみましたか | もう いっぱい berarti satu cangkir lagi
+@ アンディ | いいえ、けっこうです // そろそろ しつれいします | Tidak usah, terima kasih // Saya mau pamit | はい、けっこうです // いらっしゃい | いいえ、いただきます // はじめまして | けっこうです menolak dengan sopan // そろそろ しつれいします dipakai untuk berpamitan
+! しつれいします | Diucapkan saat masuk dan saat meninggalkan rumah orang
+! いただきます | Diucapkan sebelum makan atau minum
+! もう いっぱい いかがですか | Tawaran untuk menambah minuman
+! けっこうです | Penolakan yang sopan, biasanya setelah いいえ
+! そろそろ しつれいします | Cara halus untuk berpamitan
+? Minuman apa yang ditawarkan? | | Kopi | Teh | Air | Yamada mengatakan コーヒーは いかがですか
+? Bagaimana kesan Andi tentang kehidupan di Jepang? | | Sibuk, tetapi menarik | Santai dan murah | Sulit dan membosankan | Andi mengatakan いそがしいですが、おもしろいです
+? Apakah Andi menambah kopinya? | | Tidak | Ya | Tidak disebutkan | Andi menjawab いいえ、けっこうです
+? Kamu akan mulai makan di rumah teman // Apa yang kamu ucapkan? | | いただきます | ごちそうさまでした | いってらっしゃい | ごちそうさまでした diucapkan setelah selesai
+? Kamu ingin berpamitan // Mana kalimat yang tepat? | | そろそろ しつれいします | どうぞ おあがり ください | もう いっぱい いかがですか | そろそろ berarti sudah waktunya
+
+=== restoran | Di restoran | レストラン | 13
+konteks: Siti dan Budi lapar setelah berjalan-jalan // Mereka masuk ke sebuah restoran
+peran: シティ=Siti; ブディ=Budi
+@ シティ | おなかが すきましたね // なにか たべませんか | Lapar, ya // Mau makan sesuatu? | おなかが すきましたね // なにも たべませんか | のどが かわきましたね // だれか たべませんか | なにか berarti sesuatu, dan jenisnya belum ditentukan
+@ ブディ | ええ、そう しましょう // あの レストランは どうですか | Ya, ayo // Bagaimana kalau restoran itu? | いいえ、そう しましょう // あの レストランは どうですか | ええ、そう しました // あの レストランは だれですか | そう しましょう menyetujui usul lawan bicara
+@ シティ | いいですね // ブディさんは なにが たべたいですか | Boleh // Budi mau makan apa? | いいですね // ブディさんは なにが たべましたいですか | いいですね // ブディさんは だれが たべたいですか | Keinginan memakai bentuk ます tanpa ます + たい
+@ ブディ | わたしは さかなが たべたいです // シティさんは さかなと にくと どちらが すきですか | Saya ingin makan ikan // Siti lebih suka ikan atau daging? | わたしは さかなが たべたいです // シティさんは さかなと にくと どれが すきですか | わたしは さかなが ほしくたべます // シティさんは にくですか | Untuk dua pilihan dipakai どちら
+@ シティ | にくの ほうが すきです | Saya lebih suka daging | にくより すきです | にくの なかが すきです | Pilihan dijawab dengan の ほうが
+@ ブディ | すみません // さかなの ていしょくと ぎゅうどんを おねがいします | Permisi // Minta paket ikan dan nasi daging sapi | すみません // さかなの ていしょくと ぎゅうどんを たべました | いらっしゃいませ // さかなの ていしょくと ぎゅうどんです | おねがいします dipakai saat memesan
+@ シティ | おいしかったですね | Enak, ya | おいしいでしたね | おいしくないですね | KS-i di masa lampau berakhiran かったです
+@ ブディ | ええ、とても おいしかったです // また きましょう | Ya, enak sekali // Ayo ke sini lagi | ええ、あまり おいしかったです // また きましょう | ええ、とても おいしかったです // また きました | とても dipakai dengan kalimat positif // ましょう mengajak
+! おなかが すきます | Saat lapar diucapkan おなかが すきました
+! そう しましょう | Menyetujui usul teman
+! ていしょく | Paket lengkap, biasanya dengan nasi dan sup
+! ぎゅうどん | Semangkuk nasi dengan irisan daging sapi
+? Apa yang ingin dimakan Budi? | | Ikan | Daging | Telur | Budi mengatakan さかなが たべたいです
+? Mana yang lebih disukai Siti? | | Daging | Ikan | Dua-duanya | Siti menjawab にくの ほうが すきです
+? Bagaimana rasa makanannya? | | Enak sekali | Tidak begitu enak | Terlalu pedas | Budi mengatakan とても おいしかったです
+? Kamu ingin memesan kopi // Mana kalimat yang tepat? | | コーヒーを おねがいします | コーヒーを いただきました | コーヒーは どなたですか | を おねがいします dipakai untuk memesan
+? Temanmu mengusulkan makan siang dan kamu setuju // Mana jawaban yang tepat? | ひるごはんを たべませんか | ええ、そう しましょう | ええ、そう しませんでした | いいえ、そう しましょう | そう しましょう berarti "ayo, begitu saja"
+
+=== dokter | Di dokter | びょういん | 17
+konteks: Dewi tidak enak badan sejak kemarin // Ia berobat kepada dokter Tanaka
+peran: たなか=Dokter Tanaka; デウィ=Dewi
+@ たなか | どう しましたか | Ada keluhan apa? | どう おもいますか | どうやって きましたか | どう しましたか adalah pertanyaan khas dokter
+@ デウィ | きのうから あたまが いたいです // ねつも あります | Sejak kemarin kepala saya sakit // Saya juga demam | きのうまで あたまを いたいです // ねつも あります | きのうから あたまが いたいです // ねつも いります | Bagian tubuh yang sakit ditandai が // ねつが あります berarti demam
+@ たなか | くちを あけて ください | Tolong buka mulut | くちを あけないで ください | くちを あけても いいですか | Dokter meminta dengan て ください
+@ デウィ | はい | Ya | はい、けっこうです | いいえ、まだです | Cukup jawab はい, lalu lakukan yang diminta
+@ たなか | かぜですね // この くすりを のんで ください | Ini flu // Tolong minum obat ini | かぜですね // この くすりを たべて ください | かぜですね // この くすりを のんでは いけません | Minum obat dalam bahasa Jepang memakai のみます
+@ デウィ | かいしゃへ いっても いいですか | Boleh saya pergi ke kantor? | かいしゃへ いかなくても いいでしたか | かいしゃへ いって ください | ても いいですか meminta izin
+@ たなか | いいえ、いかないで ください // うちで ゆっくり やすんで ください | Jangan dulu // Tolong istirahat di rumah | いいえ、いっても いいです // うちで ゆっくり やすんで ください | はい、いかないで ください // うちで はたらいて ください | ないで ください melarang dengan sopan
+@ デウィ | わかりました // ありがとう ございました | Baik // Terima kasih | わかりました // おだいじに | わかりません // ごちそうさまでした | おだいじに diucapkan dokter, bukan pasien
+! どう しましたか | Pertanyaan dokter tentang keluhanmu
+! ねつが あります | Demam // Dengan も menjadi ねつも あります, "juga demam"
+! あたまが いたい | Tambahkan です supaya sopan
+! おだいじに | Diucapkan kepada orang yang sakit, artinya "semoga lekas sembuh"
+? Sejak kapan Dewi sakit kepala? | | Sejak kemarin | Sejak tadi pagi | Sejak minggu lalu | Dewi mengatakan きのうから
+? Apa sakitnya? | | Flu | Sakit gigi | Alergi | Dokter mengatakan かぜですね
+? Apa yang tidak boleh dilakukan Dewi? | | Pergi ke kantor | Minum obat | Tidur | Dokter mengatakan いかないで ください
+? Kamu sakit perut // Bagaimana mengatakannya kepada dokter? | どう しましたか | おなかが いたいです | おなかを いたいです | おなかが すきました | Bagian tubuh + が いたいです // おなかが すきました berarti lapar
+? Temanmu sedang sakit dan akan pulang // Apa yang kamu ucapkan? | | おだいじに | いただきます | おめでとう ございます | おだいじに mendoakan supaya lekas sembuh
+
+=== rencana-libur | Obrolan akrab | なつやすみ | 20
+konteks: Rama dan Dewi berteman dekat // Mereka mengobrol tentang liburan dengan bahasa akrab
+peran: ラマ=Rama; デウィ=Dewi
+@ ラマ | なつやすみ、どこか いく？ | Liburan musim panas mau pergi ke suatu tempat? | なつやすみ、どこか いった | なつやすみ、どこか いくですか | Pertanyaan akrab memakai bentuk biasa dengan nada naik
+@ デウィ | うん、ほっかいどうへ いく // ラマさんは？ | Iya, aku mau ke Hokkaido // Kalau Rama? | ううん、ほっかいどうへ いく // ラマさんは？ | うん、ほっかいどうへ いきますだ // ラマさんは？ | うん berarti ya dan ううん berarti tidak
+@ ラマ | まだ わからない // おかねが ないから | Belum tahu // Soalnya tidak punya uang | まだ わかる // おかねが ないから | まだ わからない // おかねが あらないから | Bentuk biasa dari ありません adalah ない
+@ デウィ | そうか // じゃ、うみは どう？ | Oh, begitu // Kalau ke laut, bagaimana? | そうか // じゃ、うみは だれ？ | そうか // じゃ、うみだ どう？ | どう？ adalah bentuk akrab dari どうですか
+@ ラマ | いいね // いつ いく？ | Boleh juga // Kapan perginya? | よくないね // いつ いく？ | いいだね // いつ いく？ | KS-i langsung diikuti ね, tanpa だ
+@ デウィ | らいしゅうの どようびは ひま？ | Sabtu minggu depan senggang? | らいしゅうの どようびは ひまだか？ | らいしゅうの どようびは ひまい？ | Pada pertanyaan akrab, だ dibuang
+@ ラマ | うん、ひまだよ // いっしょに いこう | Iya, senggang // Ayo pergi bersama | ううん、ひまだよ // いっしょに いこう | うん、ひまいよ // いっしょに いこう | いこう adalah bentuk akrab dari いきましょう // Bentuk ini dipelajari di Bab 31
+@ デウィ | じゃ、また らいしゅう | Kalau begitu, sampai minggu depan | じゃ、また せんしゅう | では、はじめまして | また + waktu dipakai untuk berpamitan dengan teman
+! うん | Bentuk akrab dari はい
+! ううん | Bentuk akrab dari いいえ, bunyi う dibaca panjang
+! まだ@30 | まだ わからない berarti "belum tahu"
+! どこか | どこか いく？ berarti "mau pergi ke suatu tempat?"
+? Ke mana Dewi akan berlibur? | | Hokkaido | Laut | Kyoto | Dewi mengatakan ほっかいどうへ いく
+? Mengapa Rama belum punya rencana? | | Tidak punya uang | Tidak punya waktu | Sedang sakit | Rama mengatakan おかねが ないから
+? Kapan mereka pergi ke laut? | | Sabtu minggu depan | Sabtu minggu ini | Minggu bulan depan | らいしゅうの どようび berarti Sabtu minggu depan
+? Mana bentuk sopan dari pertanyaan ini? | いつ いく？ | いつ いきますか | いつ いきましたか | いつ いって いますか | いく adalah bentuk biasa dari いきます
+? Kepada siapa gaya bahasa ini cocok dipakai? | | Teman dekat | Atasan baru | Pelanggan | Bentuk biasa dipakai dengan orang yang akrab
+
+=== jalan | Menanyakan jalan | みち | 23
+konteks: Budi mencari kantor pos // Ia bertanya kepada Yamada yang sedang lewat
+peran: ブディ=Budi; やまだ=Yamada
+@ ブディ | すみません // ゆうびんきょくへ いきたいんですが、みちを おしえて ください | Permisi // Saya mau ke kantor pos, tolong tunjukkan jalannya | すみません // ゆうびんきょくを いきたいですが、みちを かして ください | すみません // ゆうびんきょくへ いきましたが、みちを おしえて ください | んですが membuka permintaan dengan halus // Pola ini dipelajari di Bab 26, jadi hafalkan dulu
+@ やまだ | この みちを まっすぐ いって ください | Tolong jalan lurus di jalan ini | この みちに まっすぐ いって ください | この みちを まっすぐ いかないで ください | Jalan yang dilalui ditandai を
+@ ブディ | まっすぐですね | Lurus, ya | まっすぐじゃ ありませんよ | まっすぐですか、いいえ | Ulangi petunjuk dengan ですね untuk memastikan
+@ やまだ | はい // ふたつめの しんごうを みぎへ まがると、はしが あります | Ya // Kalau belok kanan di lampu merah kedua, ada jembatan | はい // ふたつめの しんごうで みぎを まがると、はしが います | はい // ふたつめの しんごうを みぎへ まがって、はしを あります | と menyatakan yang akan kamu temukan setelah berbelok
+@ ブディ | はしを わたりますか | Apakah saya menyeberangi jembatannya? | はしに わたりますか | はしが わたりますか | わたります memakai を untuk tempat yang diseberangi
+@ やまだ | ええ、はしを わたると、ひだりに あります | Ya, setelah menyeberang, kantornya ada di sebelah kiri | ええ、はしを わたると、ひだりを います | いいえ、はしを わたると、ひだりに あります | Letak bangunan ditandai に dan memakai あります
+@ ブディ | あるいて どのくらい かかりますか | Berapa lama kalau berjalan kaki? | あるいて どのくらい ありますか | あるいて いくつ かかりますか | どのくらい かかりますか menanyakan lamanya
+@ やまだ | ごふんぐらいです | Kira-kira lima menit | ごじぐらいです | ごかいぐらいです | Lama waktu dalam menit memakai ふん
+! まっすぐ | Lurus, tanpa partikel
+! はし@23 | Di sini berarti jembatan // Kata はし juga bisa berarti sumpit
+! しんごう | Di Jepang, lampu lalu lintas sering dipakai sebagai patokan
+! まがります | Tempat berbeloknya ditandai を, arahnya ditandai へ
+? Tempat apa yang dicari Budi? | | Kantor pos | Bank | Stasiun | ゆうびんきょく berarti kantor pos
+? Di lampu merah keberapa Budi berbelok? | | Kedua | Pertama | Ketiga | ふたつめ berarti yang kedua
+? Di mana letak kantor posnya? | | Di kiri, setelah jembatan | Di kanan, sebelum jembatan | Di kiri, sebelum lampu merah | Yamada mengatakan はしを わたると、ひだりに あります
+? Berapa lama berjalan kaki ke sana? | | Kira-kira lima menit | Kira-kira lima puluh menit | Kira-kira lima jam | ごふん berarti lima menit
+? Kamu ingin mengatakan "belok kiri di perempatan" // Mana kalimat yang tepat? | | こうさてんを ひだりへ まがって ください | こうさてんへ ひだりを まがって ください | こうさてんに ひだりで まがって ください | Tempat berbelok + を, arah + へ

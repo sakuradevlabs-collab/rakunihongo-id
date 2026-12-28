@@ -75,7 +75,7 @@ catat: これ, それ, あれ berdiri sendiri, tidak langsung diikuti kata benda
 arti: KB1 ini atau itu adalah KB2
 fungsi: Menunjuk benda atau orang sambil menyebut jenisnya
 jelas: この, その, あの harus selalu diikuti kata benda
-catat: Jangan mengatakan これ ほん; yang benar この ほん
+catat: これ ほん keliru, yang benar この ほん
 - この ほんは わたしのです|Buku ini milik saya
 - その かばんは ブディさんのです|Tas itu milik Budi
 - あの ひとは せんせいです|Orang di sana itu guru
@@ -206,7 +206,7 @@ catat: Sering disertai きのう atau せんしゅう
 - おととい はたらきませんでした|Kemarin lusa saya tidak bekerja
 - せんしゅう やすみましたか|Apakah minggu lalu Anda libur?
 ## KB(waktu) に KK
-arti: Melakukan KK pada waktu KB
+arti: Melakukan sesuatu pada pukul, hari, atau tanggal tertentu
 fungsi: Menunjuk waktu tertentu suatu kegiatan
 jelas: に mengikuti waktu yang berupa angka, seperti jam dan tanggal
 catat: きょう, あした, まいにち, らいしゅう tidak memakai に // Untuk nama hari, に boleh dipakai
@@ -278,7 +278,7 @@ catat: Berjalan kaki adalah あるいて, tanpa で
 - タクシーで うちへ かえりました|Saya pulang naik taksi
 - えきから あるいて かえります|Saya pulang dari stasiun dengan berjalan kaki
 ## KB(orang) と KK
-arti: Melakukan KK bersama KB
+arti: Melakukan sesuatu bersama KB
 fungsi: Menyebut teman dalam suatu kegiatan
 jelas: と setelah orang atau hewan berarti bersama
 catat: Sendirian dikatakan ひとりで, tanpa と
@@ -288,7 +288,7 @@ catat: Sendirian dikatakan ひとりで, tanpa と
 - だれと いきますか|Anda pergi dengan siapa?
 - ひとりで とうきょうへ いきます|Saya pergi ke Tokyo sendirian
 ## いつ KK-ますか
-arti: Kapan KK?
+arti: Kapan ...?
 fungsi: Menanyakan waktu suatu kegiatan
 jelas: いつ sudah berarti kapan, jadi tidak diikuti に
 catat: Untuk menanyakan jam, pakai なんじに
@@ -320,7 +320,7 @@ catat: Bacaan khusus: ついたち (1), ふつか (2), みっか (3), はつか 
 
 === 6 | いっしょに いかがですか | Makan minum dan mengajak
 ## KB を KK
-arti: Melakukan KK terhadap KB
+arti: Melakukan sesuatu pada KB, misalnya makan nasi
 fungsi: Menandai objek kata kerja
 jelas: を mengikuti benda yang dikenai tindakan dan dibaca お
 catat: Objek disebut dulu, kata kerja di akhir
@@ -330,7 +330,7 @@ catat: Objek disebut dulu, kata kerja di akhir
 - てがみを かきます|Saya menulis surat
 - きのう えいがを みました|Kemarin saya menonton film
 ## KB を します
-arti: Melakukan KB
+arti: Bermain, mengerjakan, atau mengadakan KB
 fungsi: Menyatakan kegiatan seperti olahraga atau pekerjaan
 jelas: します bisa dipasangkan dengan banyak kata benda kegiatan
 catat: Sebagian kata bisa digabung langsung, misalnya べんきょうします
@@ -340,17 +340,17 @@ catat: Sebagian kata bisa digabung langsung, misalnya べんきょうします
 - かいぎを します|Kami mengadakan rapat
 - まいあさ そうじを します|Setiap pagi saya bersih-bersih
 ## なにを KK-ますか
-arti: KK apa?
+arti: ... apa?
 fungsi: Menanyakan objek atau kegiatan
 jelas: なに menanyakan benda dan menempati posisi objek
 catat: Dibaca なん sebelum です, の, dan penghitung
 - なにを たべますか|Anda makan apa?
 - なにを のみましたか|Tadi Anda minum apa?
-- にちようびに なにを しますか|Hari Minggu Anda melakukan apa?
+- にちようびに なにを しますか|Apa kegiatan Anda hari Minggu?
 - けさ なにを よみましたか|Tadi pagi Anda membaca apa?
 - あした なにを かいますか|Besok Anda mau membeli apa?
 ## KB(tempat) で KK
-arti: Melakukan KK di KB
+arti: Melakukan sesuatu di KB
 fungsi: Menyebut tempat terjadinya kegiatan
 jelas: で menandai tempat suatu tindakan dilakukan
 catat: Bedakan dengan へ, yang menunjukkan arah
@@ -360,7 +360,7 @@ catat: Bedakan dengan へ, yang menunjukkan arah
 - うちで テレビを みます|Saya menonton TV di rumah
 - どこで その かばんを かいましたか|Di mana Anda membeli tas itu?
 ## いっしょに KK(ます)ませんか
-arti: Mau KK bersama?
+arti: Mau ... bersama?
 fungsi: Mengajak dengan sopan
 jelas: ます menjadi ませんか // Bentuknya negatif, maknanya ajakan
 catat: Setuju: ええ、いいですね // Menolak halus: すみません、ちょっと
@@ -370,7 +370,7 @@ catat: Setuju: ええ、いいですね // Menolak halus: すみません、ち�
 - いっしょに えいがを みませんか|Mau nonton film bersama?
 - にちようびに テニスを しませんか|Mau main tenis hari Minggu?
 ## KK(ます)ましょう
-arti: Ayo KK
+arti: Ayo ...
 fungsi: Mengajak dengan pasti atau menerima ajakan
 jelas: ます menjadi ましょう
 catat: Lebih tegas daripada ませんか, cocok bila lawan bicara sudah setuju
@@ -382,7 +382,7 @@ catat: Lebih tegas daripada ませんか, cocok bila lawan bicara sudah setuju
 
 === 7 | プレゼント | Alat serta memberi dan menerima
 ## KB(alat) で KK
-arti: Melakukan KK dengan KB
+arti: Melakukan sesuatu dengan KB
 fungsi: Menyebut alat atau cara
 jelas: で menandai alat yang dipakai
 catat: Bahasa juga dianggap sarana: にほんごで
@@ -405,7 +405,7 @@ catat: Sangat berguna saat belum tahu suatu kata
 arti: Memberi / meminjamkan / mengajarkan KB kepada seseorang
 fungsi: Menyatakan tindakan yang ditujukan kepada orang lain
 jelas: Penerima ditandai に, bendanya ditandai を
-catat: あげます tidak dipakai bila penerimanya saya; untuk itu ada くれます di Bab 24
+catat: あげます tidak dipakai bila penerimanya saya // Untuk itu ada くれます di Bab 24
 - わたしは シティさんに はなを あげました|Saya memberi Siti bunga
 - ブディさんに じしょを かします|Saya meminjamkan kamus kepada Budi
 - がくせいに にほんごを おしえます|Saya mengajarkan bahasa Jepang kepada murid
@@ -422,7 +422,7 @@ catat: Bila sumbernya lembaga, pakai から
 - かいしゃから おかねを かりました|Saya meminjam uang dari perusahaan
 - だれに その とけいを もらいましたか|Anda mendapat jam itu dari siapa?
 ## もう KK-ました
-arti: Sudah KK
+arti: Sudah ...
 fungsi: Menanyakan atau menyatakan apakah sesuatu sudah selesai
 jelas: もう berarti sudah // Jawaban belum: いいえ、まだです
 catat: Jangan menjawab "belum" dengan KK-ませんでした
@@ -434,7 +434,7 @@ catat: Jangan menjawab "belum" dengan KK-ませんでした
 
 === 8 | どんな まちですか | Kata sifat
 ## KB は KS-na です
-arti: KB itu KS
+arti: KB bersifat ..., misalnya tenang
 fungsi: Menggambarkan sifat dengan kata sifat-na
 jelas: Sebelum です, な tidak ditulis
 catat: きれい, ゆうめい, きらい termasuk KS-na walaupun berakhiran い
@@ -444,9 +444,9 @@ catat: きれい, ゆうめい, きらい termasuk KS-na walaupun berakhiran い
 - あの レストランは ゆうめいです|Restoran itu terkenal
 - にほんの ちかてつは べんりです|Kereta bawah tanah Jepang praktis
 ## KB は KS-i です
-arti: KB itu KS
+arti: KB bersifat ..., misalnya menarik
 fungsi: Menggambarkan sifat dengan kata sifat-i
-jelas: KS-i langsung diikuti です; い tetap dipertahankan
+jelas: KS-i langsung diikuti です dan い tidak dibuang
 catat: Cuaca dingin さむい, sedangkan benda atau minuman dingin つめたい
 - この ほんは おもしろいです|Buku ini menarik
 - ふじさんは たかいです|Gunung Fuji tinggi
@@ -454,7 +454,7 @@ catat: Cuaca dingin さむい, sedangkan benda atau minuman dingin つめたい
 - この りょうりは おいしいです|Masakan ini enak
 - わたしの へやは せまいです|Kamar saya sempit
 ## KS-na じゃ ありません
-arti: Tidak KS
+arti: Tidak ...
 fungsi: Menyangkal sifat KS-na
 jelas: Sama seperti kata benda: です diganti じゃ ありません
 catat: Dalam tulisan resmi dipakai では ありません
@@ -464,7 +464,7 @@ catat: Dalam tulisan resmi dipakai では ありません
 - わたしは きょう ひまじゃ ありません|Hari ini saya tidak senggang
 - その みせは ゆうめいじゃ ありません|Toko itu tidak terkenal
 ## KS-i~くないです
-arti: Tidak KS
+arti: Tidak ...
 fungsi: Menyangkal sifat KS-i
 jelas: Buang い, lalu tambahkan くないです atau くありません
 catat: いい berubah menjadi よくないです
@@ -472,9 +472,9 @@ catat: いい berubah menjadi よくないです
 - この ほんは むずかしくないです|Buku ini tidak sulit
 - その かばんは たかくないです|Tas itu tidak mahal
 - この コンピューターは よくないです|Komputer ini tidak bagus
-- しごとは いそがしくないです|Pekerjaannya tidak sibuk
+- わたしは きょう いそがしくないです|Hari ini saya tidak sibuk
 ## KS-na な KB／KS-i KB
-arti: KB yang KS
+arti: KB yang ...
 fungsi: Menerangkan kata benda secara langsung
 jelas: KS-na memakai な sebelum benda // KS-i langsung menempel
 catat: Jangan menambahkan の di antara kata sifat dan benda
@@ -484,7 +484,7 @@ catat: Jangan menambahkan の di antara kata sifat dan benda
 - ふじさんは たかい やまです|Gunung Fuji gunung yang tinggi
 - あたらしい くるまを かいました|Saya membeli mobil baru
 ## とても KS／あまり KS (negatif)
-arti: Sangat KS / tidak begitu KS
+arti: Sangat ... / tidak begitu ...
 fungsi: Menyatakan tingkat suatu sifat
 jelas: とても dipakai di kalimat positif, あまり di kalimat negatif
 catat: Dalam arti ini, あまり tidak diikuti bentuk positif
@@ -504,7 +504,7 @@ catat: Versi sopannya いかがですか, juga dipakai untuk menawarkan
 - にほんごの べんきょうは どうですか|Bagaimana belajar bahasa Jepangnya?
 - おちゃは いかがですか|Mau teh?
 ## KB1 は どんな KB2 ですか
-arti: KB1 itu KB2 yang bagaimana?
+arti: KB1 itu KB2 yang seperti apa?
 fungsi: Meminta gambaran tentang sesuatu
 jelas: どんな diikuti kata benda // Jawabannya kata sifat + kata benda
 catat: Bedakan dengan どの, yang meminta pilihan
@@ -521,7 +521,7 @@ catat: Jangan tertukar dengan が penanda subjek
 - にほんの たべものは おいしいですが、たかいです|Makanan Jepang enak, tetapi mahal
 - この へやは せまいですが、きれいです|Kamar ini sempit, tetapi bersih
 - にほんごは むずかしいですが、おもしろいです|Bahasa Jepang sulit, tetapi menarik
-- しごとは いそがしいですが、たのしいです|Pekerjaannya sibuk, tetapi menyenangkan
+- しごとは いそがしいですが、たのしいです|Pekerjaan saya banyak, tetapi menyenangkan
 - この くるまは ふるいですが、べんりです|Mobil ini tua, tetapi praktis
 ## KB は どれですか
 arti: KB yang mana?

@@ -4,6 +4,7 @@ import { Ja } from '../components/Japanese.jsx';
 import { conversations } from '../data/conversations/index.js';
 import { scripts } from '../data/kana.js';
 import { lessons } from '../data/lessons/index.js';
+import { Lines } from '../components/Lines.jsx';
 import { PageTitle } from '../components/PageTitle.jsx';
 import { patternStatus } from '../domain/progress.js';
 
@@ -36,14 +37,15 @@ export function LessonListPage() {
         })}
       </ol>
       <h2>Percakapan</h2>
+      <p className="muted">Baca dialognya, jawab soal, lalu berlatih menjadi salah satu tokohnya</p>
       <ol className="column">
         {conversations.map(c => {
           const status = patternStatus(progress, c.id);
-          return <Item key={c.id} to={`/pelajaran/percakapan/${c.slug}`} cell={c.jpTitle[0]} title={c.title} text={<Ja>{c.jpTitle}</Ja>}
+          return <Item key={c.id} to={`/pelajaran/percakapan/${c.slug}`} cell={c.jpTitle[0]} title={c.title} text={`Cocok setelah Bab ${c.after}`}
             done={status === 'selesai'} status={{ baru: 'Belum mulai', sedang: 'Sedang dipelajari', selesai: 'Selesai' }[status]} />;
         })}
       </ol>
-      <p><span className="one-line">Bab berikutnya ditambahkan setelah Bab 1 diperiksa guru dan dicoba pemula</span><span className="one-line">Penjelasan pola Bab 1 sampai 25 sudah bisa dibaca di <Link to="/pola">Pola Kalimat</Link></span></p>
+      <p className="muted"><Lines text={'Materi ditulis sendiri dan belum diperiksa guru bahasa Jepang\nUntuk membaca pola tanpa latihan, buka Pola Kalimat'} /></p>
     </>
   );
 }

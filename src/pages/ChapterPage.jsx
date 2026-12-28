@@ -28,7 +28,7 @@ export function ChapterPage() {
           return (
             <li key={p.id}>
               <Link className={`row ${status}`} to={`/pelajaran/${bab}/${p.id}`}>
-                <Ja className="cell" aria-hidden="true"><span>{p.cell}</span></Ja>
+                <Ja className={`cell${p.cell.length > 2 ? ' long' : ''}`} aria-hidden="true"><span>{p.cell}</span></Ja>
                 <span className="row-text">
                   <Formula text={p.rumus} />
                   <span><Lines text={p.arti} /></span>

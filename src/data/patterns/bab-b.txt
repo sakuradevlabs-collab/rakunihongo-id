@@ -3,7 +3,7 @@
 arti: Suka / tidak suka KB
 fungsi: Menyatakan kesukaan
 jelas: Benda yang disukai ditandai が, bukan を
-catat: すき dan きらい adalah KS-na // きらい bisa terdengar keras; lebih halus あまり すきじゃ ありません
+catat: すき dan きらい adalah KS-na // きらい bisa terdengar keras // Lebih halus: あまり すきじゃ ありません
 - わたしは りょうりが すきです|Saya suka memasak
 - シティさんは スポーツが すきです|Siti suka olahraga
 - ブディさんは さかなが きらいです|Budi tidak suka ikan
@@ -13,7 +13,7 @@ catat: すき dan きらい adalah KS-na // きらい bisa terdengar keras; lebi
 arti: Pandai / tidak pandai dalam KB
 fungsi: Menilai kemahiran
 jelas: Kemampuan atau keterampilannya ditandai が
-catat: Untuk diri sendiri hindari じょうず karena terkesan menyombong; pakai とくい
+catat: Untuk diri sendiri hindari じょうず karena terkesan menyombong // Pakai とくい (andal)
 - たなかさんは うたが じょうずです|Pak Tanaka pandai menyanyi
 - デウィさんは りょうりが じょうずですね|Dewi pintar memasak, ya
 - わたしは ダンスが へたです|Saya tidak pandai menari
@@ -24,16 +24,16 @@ arti: Mengerti KB
 fungsi: Menyatakan pemahaman
 jelas: Yang dimengerti ditandai が
 catat: Tingkatnya bisa diperjelas: よく, だいたい, すこし, ぜんぜん (dengan negatif)
-- わたしは にほんごが すこし わかります|Saya sedikit mengerti bahasa Jepang
+- わたしは にほんごが すこし わかります|Saya mengerti bahasa Jepang sedikit
 - シティさんは えいごが よく わかります|Siti sangat mengerti bahasa Inggris
-- この かんじの よみかたが わかりません|Saya tidak tahu cara baca huruf ini
-- ひらがなは だいたい わかります|Hiragana sebagian besar saya mengerti
+- この かんじの よみかたが わかりません|Saya tidak tahu cara membaca kanji ini
+- ひらがなは だいたい わかります|Saya mengerti sebagian besar hiragana
 - フランスごは ぜんぜん わかりません|Saya sama sekali tidak mengerti bahasa Prancis
 ## KB が あります (punya／ada acara)
 arti: Punya KB / ada KB
 fungsi: Menyatakan kepemilikan benda atau adanya acara dan urusan
 jelas: Yang dimiliki ditandai が
-catat: Untuk "punya anak atau saudara" dipakai います (Bab 11)
+catat: Untuk punya anak atau saudara dipakai います (Bab 11)
 - わたしは じてんしゃが あります|Saya punya sepeda
 - こまかい おかねが ありますか|Apakah Anda punya uang receh?
 - きょうは ようじが あります|Hari ini saya ada urusan
@@ -54,13 +54,13 @@ arti: Mengapa ...? // Karena ...
 fungsi: Menanyakan dan menjawab alasan
 jelas: Pertanyaan memakai どうして, jawabannya diakhiri から
 catat: なぜ juga berarti mengapa, sedikit lebih kaku
-- どうして にほんごを べんきょうしますか|Mengapa Anda belajar bahasa Jepang?
-- にほんで はたらきたいですから|Karena saya ingin bekerja di Jepang
+- どうして きのう パーティーへ いきませんでしたか|Mengapa kemarin Anda tidak datang ke pesta?
+- ようじが ありましたから|Karena ada urusan
 - どうして はやく かえりますか|Mengapa pulang cepat?
 - こどもの たんじょうびですから|Karena anak saya berulang tahun
 - どうして きのう やすみましたか|Mengapa kemarin tidak masuk?
 ## よく／すこし／あまり／ぜんぜん
-arti: Sering atau baik / sedikit / tidak begitu / sama sekali tidak
+arti: Sering atau dengan baik / sedikit / tidak begitu / sama sekali tidak
 fungsi: Menyatakan tingkat
 jelas: よく dan すこし untuk kalimat positif // あまり dan ぜんぜん diikuti bentuk negatif
 catat: ぜんぜん dalam bahasa baku diikuti negatif
@@ -109,7 +109,7 @@ catat: Bila daftarnya lengkap, pakai と
 - はこの なかに てがみや しゃしんが あります|Di dalam kotak ada surat, foto, dan sebagainya
 - つくえの うえに ペンや ノートなどが あります|Di atas meja ada pulpen, buku catatan, dan lain-lain
 - こうえんに おとこの こや おんなの こが います|Di taman ada anak laki-laki, anak perempuan, dan lainnya
-- かばんに さいふや かぎが あります|Di tas ada dompet, kunci, dan lainnya
+- かばんの なかに さいふや かぎが あります|Di dalam tas ada dompet, kunci, dan lainnya
 - みせで パンや たまごを かいました|Di toko saya membeli roti, telur, dan sebagainya
 ## KB1 と KB2 の あいだ
 arti: Di antara KB1 dan KB2
@@ -124,7 +124,7 @@ catat: Urutan KB1 dan KB2 boleh ditukar
 
 === 11 | いくつ ありますか | Jumlah dan lamanya
 ## KB を ひとつ／ふたつ KK
-arti: Melakukan KK terhadap sekian buah KB
+arti: Membeli, makan, atau melakukan sesuatu sebanyak satu, dua, dan seterusnya
 fungsi: Menyebut jumlah benda
 jelas: Kata bilangan diletakkan setelah partikel dan sebelum kata kerja
 catat: ひとつ sampai とお dipakai untuk benda umum // Tanyakan dengan いくつ
@@ -144,7 +144,7 @@ catat: Bacaan khusus: ひとり (1 orang), ふたり (2 orang), いっかい (1 
 - この えいがを さんかい みました|Saya sudah menonton film ini tiga kali
 - こどもが ふたり います|Saya punya dua anak
 ## KB(rentang waktu) に ～かい KK
-arti: Sekian kali dalam KB
+arti: Sekian kali dalam seminggu, sebulan, dan seterusnya
 fungsi: Menyatakan frekuensi
 jelas: Rentang waktu diberi に, lalu jumlah kali
 catat: かい bisa dikombinasikan dengan いちにち, いっしゅうかん, いっかげつ
@@ -174,7 +174,7 @@ catat: Bentuk kalimatnya tetap positif
 - クラスで おとこの がくせいは ひとりだけです|Di kelas, murid laki-lakinya hanya satu
 - ひらがなだけ わかります|Saya hanya mengerti hiragana
 ## KB1 から KB2 まで ～ かかります
-arti: Dari KB1 ke KB2 memakan waktu atau biaya sekian
+arti: Dari KB1 ke KB2 butuh waktu atau biaya sekian
 fungsi: Menyebut lama perjalanan atau ongkos
 jelas: かかります dipakai untuk waktu dan uang yang diperlukan
 catat: Tambahkan ぐらい untuk perkiraan
@@ -186,7 +186,7 @@ catat: Tambahkan ぐらい untuk perkiraan
 
 === 12 | どちらが すきですか | Masa lampau dan perbandingan
 ## KB／KS-na でした、じゃ ありませんでした
-arti: Dulu atau tadi KB/KS / bukan atau tidak
+arti: Tadi atau dulu ... / tadi atau dulu bukan, tidak ...
 fungsi: Menyatakan keadaan lampau untuk kata benda dan KS-na
 jelas: です menjadi でした // じゃ ありません menjadi じゃ ありませんでした
 catat: Jangan menambahkan でした pada KS-i
@@ -196,7 +196,7 @@ catat: Jangan menambahkan でした pada KS-i
 - しけんは かんたんでしたか|Apakah ujiannya mudah?
 - おとといは やすみじゃ ありませんでした|Kemarin lusa bukan hari libur
 ## KS-i~かったです／KS-i~くなかったです
-arti: Dulu atau tadi KS / tidak KS
+arti: Tadi atau dulu ... / tadi atau dulu tidak ...
 fungsi: Menyatakan sifat di masa lampau untuk KS-i
 jelas: Buang い, tambahkan かったです atau くなかったです
 catat: いい menjadi よかったです
@@ -206,7 +206,7 @@ catat: いい menjadi よかったです
 - パーティーは とても よかったです|Pestanya sangat bagus
 - しゅくだいは あまり むずかしくなかったです|PR-nya tidak begitu sulit
 ## KB1 は KB2 より KS です
-arti: KB1 lebih KS daripada KB2
+arti: KB1 lebih ... daripada KB2
 fungsi: Membandingkan dua hal
 jelas: より menandai pembanding
 catat: Kata sifatnya tidak berubah bentuk
@@ -216,7 +216,7 @@ catat: Kata sifatnya tidak berubah bentuk
 - この かばんは あの かばんより べんりです|Tas ini lebih praktis daripada tas itu
 - わたしは にくより さかなが すきです|Saya lebih suka ikan daripada daging
 ## KB1 と KB2 と どちらが KS ですか
-arti: Antara KB1 dan KB2, mana yang lebih KS?
+arti: Antara KB1 dan KB2, mana yang lebih ...?
 fungsi: Meminta memilih satu dari dua
 jelas: どちら dipakai untuk dua pilihan, apa pun jenisnya
 catat: Jawabannya memakai のほうが (lihat pola berikut)
@@ -226,7 +226,7 @@ catat: Jawabannya memakai のほうが (lihat pola berikut)
 - バスと でんしゃと どちらが べんりですか|Bus atau kereta, mana yang lebih praktis?
 - にほんごと えいごと どちらが むずかしいですか|Bahasa Jepang atau Inggris, mana yang lebih sulit?
 ## KB の ほうが KS です
-arti: KB yang lebih KS
+arti: KB yang lebih ...
 fungsi: Menjawab pertanyaan perbandingan
 jelas: ほう berarti pihak atau sisi
 catat: Kalau sama saja: どちらも KS です
@@ -236,8 +236,8 @@ catat: Kalau sama saja: どちらも KS です
 - でんしゃの ほうが べんりです|Kereta lebih praktis
 - どちらも おいしいです|Dua-duanya enak
 ## KB(kelompok) の なかで KB が いちばん KS です
-arti: Di antara KB, yang paling KS adalah KB
-fungsi: Menyatakan paling
+arti: Di antara kelompok itu, KB paling ...
+fungsi: Menyebut yang paling unggul dalam satu kelompok
 jelas: の なかで menyebut ruang lingkup, いちばん berarti nomor satu
 catat: Untuk pertanyaan pakai なに, だれ, どこ, いつ sesuai jenisnya
 - スポーツの なかで サッカーが いちばん おもしろいです|Di antara olahraga, sepak bola paling seru
@@ -258,7 +258,7 @@ catat: Untuk keinginan orang lain jangan langsung memakai ほしいです
 - もっと やすみが ほしいです|Saya ingin lebih banyak libur
 - いまは なにも ほしくないです|Sekarang saya tidak ingin apa pun
 ## KK(ます)たいです
-arti: Ingin KK
+arti: Ingin ...
 fungsi: Menyatakan keinginan melakukan sesuatu
 jelas: Ganti ます dengan たいです // Perubahannya seperti KS-i
 catat: Objek boleh ditandai を atau が // Untuk menawarkan sesuatu, jangan pakai ～たいですか
@@ -268,7 +268,7 @@ catat: Objek boleh ditandai を atau が // Untuk menawarkan sesuatu, jangan pak
 - つめたい ものを のみたいです|Saya ingin minum yang dingin
 - なつやすみは なにを したいですか|Liburan musim panas ingin melakukan apa?
 ## KB(tempat) へ KK(ます) に いきます
-arti: Pergi ke tempat untuk KK
+arti: Pergi ke KB untuk ...
 fungsi: Menyatakan tujuan bepergian
 jelas: Buang ます, lalu tambahkan に いきます／きます／かえります
 catat: Cocok untuk kata kerja gerak
@@ -288,7 +288,7 @@ catat: Contoh: かいもの, べんきょう, しょくじ, けんがく, りょ
 - こうじょうへ けんがくに いきます|Kami pergi meninjau pabrik
 - きょうとへ りょこうに いきました|Saya pergi berwisata ke Kyoto
 ## どこか／なにか
-arti: Ke suatu tempat / sesuatu
+arti: Suatu tempat / sesuatu
 fungsi: Menyebut hal yang belum tentu
 jelas: Kata tanya + か menjadi kata tak tentu
 catat: Partikel へ dan を setelahnya sering dihilangkan
@@ -300,17 +300,17 @@ catat: Partikel へ dan を setelahnya sering dihilangkan
 
 === 14 | まどを あけて ください | Meminta dan menawarkan
 ## KK-て ください
-arti: Tolong KK
+arti: Tolong ... / silakan ...
 fungsi: Meminta, menyuruh dengan sopan, atau mempersilakan
 jelas: Gunakan bentuk て lalu ください // Cara membentuk て bergantung kelompok kata kerja
 catat: Untuk permintaan yang lebih halus tambahkan すみませんが
-- ここに なまえを かいて ください|Tolong tulis nama di sini
+- ここに なまえを かいて ください|Tolong tulis nama Anda di sini
 - すみませんが、まどを あけて ください|Maaf, tolong buka jendelanya
 - もう いちど いって ください|Tolong katakan sekali lagi
 - ちょっと まって ください|Tolong tunggu sebentar
 - どうぞ、すわって ください|Silakan duduk
 ## KK-て います (sedang berlangsung)
-arti: Sedang KK
+arti: Sedang ...
 fungsi: Menyatakan tindakan yang sedang berlangsung
 jelas: Bentuk て + います
 catat: Arti lain (kebiasaan dan keadaan) dibahas di Bab 15
@@ -320,7 +320,7 @@ catat: Arti lain (kebiasaan dan keadaan) dibahas di Bab 15
 - シティさんは ほんを よんでいます|Siti sedang membaca buku
 - いま なにを していますか|Sekarang sedang apa?
 ## KK(ます)ましょうか
-arti: Mau saya KK?
+arti: Mau saya ...?
 fungsi: Menawarkan bantuan
 jelas: ます menjadi ましょうか
 catat: Terima: ええ、おねがいします // Tolak halus: いいえ、けっこうです
@@ -336,13 +336,13 @@ jelas: Kelompok 1: い・ち・り jadi って, み・び・に jadi んで, き
 catat: Pengecualian penting: いきます menjadi いって
 - まいにち しんぶんを よんでいます|Setiap hari saya membaca koran|よみます → よんで
 - ともだちを まっています|Saya sedang menunggu teman|まちます → まって
-- はやく おきて ください|Tolong cepat bangun|おきます → おきて
+- はやく おきて ください|Cepat bangun, ya|おきます → おきて
 - ここへ きて ください|Tolong datang ke sini|きます → きて
-- いそいで ください|Tolong cepat-cepat|いそぎます → いそいで
+- いそいで ください|Tolong agak cepat|いそぎます → いそいで
 
 === 15 | しても いいですか | Izin dan keadaan
 ## KK-ても いいですか
-arti: Boleh saya KK?
+arti: Boleh saya ...?
 fungsi: Meminta atau memberi izin
 jelas: Bentuk て + も いいです // Tambahkan か untuk bertanya
 catat: Menolak halus: すみません、ちょっと… lebih enak daripada larangan langsung
@@ -352,7 +352,7 @@ catat: Menolak halus: すみません、ちょっと… lebih enak daripada lara
 - ええ、いいですよ // かえっても いいです|Ya, boleh // Anda boleh pulang
 - でんわを かけても いいですか|Boleh saya menelepon?
 ## KK-ては いけません
-arti: Tidak boleh KK
+arti: Tidak boleh ...
 fungsi: Menyatakan larangan
 jelas: Bentuk て + は いけません
 catat: Nadanya tegas, biasanya untuk aturan // Jangan dipakai kepada atasan
@@ -362,7 +362,7 @@ catat: Nadanya tegas, biasanya untuk aturan // Jangan dipakai kepada atasan
 - しけんちゅうに はなしては いけません|Tidak boleh berbicara saat ujian
 - きけんですから、はいっては いけません|Berbahaya, jadi tidak boleh masuk
 ## KK-て います (keadaan hasil)
-arti: Dalam keadaan telah KK
+arti: Sudah menikah, tinggal, punya, tahu, dan keadaan lain
 fungsi: Menyatakan keadaan yang berlanjut
 jelas: Sebagian kata kerja dengan ています menyatakan keadaan, bukan sedang berlangsung
 catat: Contoh khas: けっこんしています, すんでいます, もっています, しっています
@@ -372,7 +372,7 @@ catat: Contoh khas: けっこんしています, すんでいます, もって�
 - たなかさんの じゅうしょを しっていますか|Anda tahu alamat Pak Tanaka?
 - いいえ、しりません|Tidak, saya tidak tahu
 ## KK-て います (pekerjaan／kebiasaan)
-arti: Biasa KK / bekerja sebagai
+arti: Bekerja atau biasa melakukan ...
 fungsi: Menyatakan pekerjaan dan kegiatan rutin
 jelas: Kegiatan yang berulang juga memakai ています
 catat: Pertanyaan おしごとは なんですか sering dijawab dengan pola ini
@@ -384,7 +384,7 @@ catat: Pertanyaan おしごとは なんですか sering dijawab dengan pola ini
 
 === 16 | そして、どうしますか | Menyambung kalimat
 ## KK1-て、KK2-て、KK3
-arti: KK1, lalu KK2, lalu KK3
+arti: ..., lalu ..., lalu ...
 fungsi: Menyebut kegiatan secara berurutan
 jelas: Semua kata kerja kecuali yang terakhir berbentuk て
 catat: Waktu (lampau atau bukan) ditentukan oleh kata kerja terakhir
@@ -394,7 +394,7 @@ catat: Waktu (lampau atau bukan) ditentukan oleh kata kerja terakhir
 - シャワーを あびて、ねます|Saya mandi lalu tidur
 - でんしゃに のって、かいしゃへ いきます|Saya naik kereta lalu ke kantor
 ## KK1-てから、KK2
-arti: Setelah KK1, baru KK2
+arti: Setelah ..., baru ...
 fungsi: Menekankan urutan
 jelas: Bentuk て + から
 catat: Jangan tertukar dengan から yang berarti "karena"
@@ -414,7 +414,7 @@ catat: Sifat yang digabung sebaiknya searah (sama-sama baik atau sama-sama buruk
 - その まちは しずかで、みどりが おおいです|Kota itu tenang dan banyak pepohonan
 - わかくて、きれいな ひとですね|Orangnya muda dan cantik, ya
 ## KB1 は KB2 が KS です
-arti: KB1, KB2-nya KS
+arti: KB1 punya KB2 yang ..., misalnya hidungnya panjang
 fungsi: Menggambarkan bagian dari sesuatu
 jelas: は menandai topik besar, が menandai bagian yang dijelaskan
 catat: Lazim untuk ciri tubuh atau tempat
@@ -424,7 +424,7 @@ catat: Lazim untuk ciri tubuh atau tempat
 - デウィさんは かみが ながいです|Dewi rambutnya panjang
 - バンドンは きこうが いいです|Bandung iklimnya enak
 ## どうやって KK-ますか
-arti: Bagaimana cara KK?
+arti: Bagaimana cara ...?
 fungsi: Menanyakan cara atau rute
 jelas: Jawabannya sering memakai rangkaian bentuk て
 catat: Untuk alat saja cukup なんで
@@ -436,7 +436,7 @@ catat: Untuk alat saja cukup なんで
 
 === 17 | むりを しないで ください | Larangan dan kewajiban
 ## KK-ないで ください
-arti: Tolong jangan KK
+arti: Tolong jangan ...
 fungsi: Melarang dengan sopan
 jelas: Bentuk ない + で ください
 catat: Kelompok 1: bunyi berakhiran i sebelum ます diganti bunyi a (かきます → かかない), khusus い menjadi わ (かいます → かわない) // Kelompok 2: ます menjadi ない // Kelompok 3: しない, こない // あります menjadi ない
@@ -446,7 +446,7 @@ catat: Kelompok 1: bunyi berakhiran i sebelum ます diganti bunyi a (かきま�
 - おそく こないで ください|Tolong jangan datang terlambat
 - むりを しないで ください|Jangan memaksakan diri
 ## KK-なければ なりません
-arti: Harus KK
+arti: Harus ...
 fungsi: Menyatakan kewajiban
 jelas: Bentuk ない: ganti い terakhir dengan ければ なりません
 catat: Dalam percakapan sering menjadi ～なきゃ atau ～ないと
@@ -456,7 +456,7 @@ catat: Dalam percakapan sering menjadi ～なきゃ atau ～ないと
 - にちようびも はたらかなければ なりません|Hari Minggu pun harus bekerja
 - レポートを ださなければ なりませんか|Apakah harus menyerahkan laporan?
 ## KK-なくても いいです
-arti: Tidak perlu KK
+arti: Tidak perlu ...
 fungsi: Menyatakan tidak ada kewajiban
 jelas: Bentuk ない: ganti い terakhir dengan くても いいです
 catat: Ini jawaban "tidak" yang tepat untuk pertanyaan ～なければ なりませんか
@@ -466,7 +466,7 @@ catat: Ini jawaban "tidak" yang tepat untuk pertanyaan ～なければ なりま
 - なまえを かかなくても いいですか|Apakah tidak perlu menulis nama?
 - いそがなくても いいです|Tidak perlu terburu-buru
 ## KB は KK
-arti: Kalau soal KB, ... (objek dijadikan topik)
+arti: Kalau KB, ... (KB jadi pokok pembicaraan)
 fungsi: Menonjolkan objek sebagai pokok pembicaraan
 jelas: Objek dipindah ke depan dan を diganti は
 catat: Tidak semua partikel hilang: では, には, とは tetap digabung
@@ -476,10 +476,10 @@ catat: Tidak semua partikel hilang: では, には, とは tetap digabung
 - ごはんは あとで たべます|Nasinya saya makan nanti
 - この くすりは よる のんで ください|Obat yang ini diminum malam hari
 ## KB(batas waktu) までに KK
-arti: KK paling lambat KB
+arti: ... paling lambat KB
 fungsi: Menyebut tenggat
 jelas: までに menunjukkan batas akhir selesainya tindakan
-catat: まで berarti terus sampai; までに berarti selesai sebelum batas
+catat: まで berarti terus berlangsung sampai batas itu // までに berarti selesai sebelum batas itu
 - かいぎは ごじまでに おわります|Rapat selesai paling lambat pukul lima
 - どようびまでに ほんを かえさなければ なりません|Buku harus dikembalikan paling lambat Sabtu
 - じゅうじまでに かえります|Saya pulang sebelum pukul sepuluh

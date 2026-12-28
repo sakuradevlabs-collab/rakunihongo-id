@@ -1,0 +1,232 @@
+=== 1
+## b1p6 | さい
+kata: わたし; なんさい; しつれいですが; おいくつ
+? Berapa umur Rama? | ラマさんは じゅうはっさいです | 18 tahun | 8 tahun | 28 tahun | じゅう (10) + はっさい (8 tahun) berarti 18 tahun
+? Kamu ingin tahu umur Dewi // Mana pertanyaan yang tepat? | | デウィさんは なんさいですか | デウィさんは だれですか | デウィさんは なんさいです | なんさい menanyakan umur, lalu か menjadikannya pertanyaan
+? Bagaimana umur 20 tahun disebut? | | はたち | にさい | じゅうにさい | Umur 20 tahun punya sebutan khusus, yaitu はたち
+? Kamu bertanya kepada orang yang lebih tua // Mana kata tanya yang lebih sopan? | しつれいですが、 ＿ ですか | おいくつ | なんさい | どなた | おいくつ adalah bentuk sopan dari なんさい // どなた menanyakan siapa
+? Mana cara menyebut umur satu tahun? | | いっさい | いちさい | ひとりさい | いち berubah menjadi いっ sebelum さい
++ Saya berumur 25 tahun | わたし-は にじゅうごさい-です | Umur ditaruh tepat sebelum です
++ Siti berumur 20 tahun | シティさん-は はたち-です | はたち sudah berarti 20 tahun, jadi tidak perlu さい
++ Berapa umur Andi? | アンディさん-は なんさい-です-か | なんさい menempati tempat umur yang ditanyakan
++ Anak ini berumur 8 tahun | この_こ-は はっさい-です | はち berubah menjadi はっ sebelum さい
++ Apakah Budi berumur 30 tahun? | ブディさん-は さんじゅっさい-です-か | Tambahkan か di akhir untuk bertanya
+=== 2
+## b2p1 | これ
+kata: これ; じしょ; それ; ざっし; あれ; なん; かさ; かぎ; カメラ; めいし; じどうしゃ; わたし
+? Apa arti kalimat ini? | あれは じどうしゃです | Yang di sana itu mobil | Ini mobil | Mobil itu di sana juga | あれ menunjuk benda yang jauh dari pembicara dan lawan bicara
+? Kamus ada di tanganmu // Bagaimana kamu menyebutnya? | ＿ は じしょです | これ | それ | あれ | Benda yang dekat dengan pembicara disebut これ
+? Temanmu sedang memegang sesuatu dan kamu ingin tahu namanya // Mana pertanyaan yang tepat? | | それは なんですか | これは なんですか | それは だれですか | Bendanya dekat lawan bicara, jadi それ // なん menanyakan benda, だれ menanyakan orang
+? Temanmu menunjuk kertas di tanganmu dan bertanya // Mana jawaban yang tepat? | それは なんですか | これは めいしです | あれは めいしです | それは めいしですか | Benda itu dekat denganmu, jadi dalam jawabanmu それ berubah menjadi これ
+? Mana kalimat yang benar? | | これは ざっしです | これ ざっしは です | ざっしは これの | これ berdiri sendiri sebagai topik dan diikuti は
++ Ini kunci | これ-は かぎ-です | Benda yang ditunjuk menjadi topik
++ Itu majalah (dekat lawan bicara) | それ-は ざっし-です | それ dipakai untuk benda di dekat lawan bicara
++ Yang di sana itu apa? | あれ-は なん-です-か | なん menempati tempat nama benda
++ Ini bukan kamus | これ-は じしょ-じゃ_ありません | Bentuk negatifnya sama seperti di Bab 1
++ Apakah itu kamera? (dekat lawan bicara) | それ-は カメラ-です-か | Kalimat berita ditambah か
+## b2p2 | この
+kata: ほん; かばん; とけい; かさ; くるま; これ; ひと; わたし; せんせい; にほん; だれ
+? Apa arti kalimat ini? | その かばんは デウィさんのです | Tas itu milik Dewi | Tas ini milik Dewi | Dewi membawa tas | その menunjuk benda di dekat lawan bicara
+? Mana yang tepat? | ＿ ほんは わたしのです | この | これ | ここ | Langsung sebelum kata benda dipakai この, bukan これ
+? Mana yang tepat? | ＿ は わたしの ほんです | これ | この | その | Sesudah bagian kosong ada は, bukan kata benda, jadi pakai これ
+? Kamu menunjuk seseorang yang jauh dari kalian berdua // Mana pertanyaan yang tepat? | | あの ひとは だれですか | この ひとは だれですか | あれ ひとは だれですか | あの dipakai untuk yang jauh dari keduanya dan harus diikuti kata benda
+? Mana yang bisa mengisi bagian kosong? | その ＿ は にほんのです | とけい | です | それ | その harus diikuti kata benda, misalnya とけい (jam)
++ Buku ini milik saya | この_ほん-は わたし-の-です | この menempel pada ほん
++ Orang itu guru (jauh dari keduanya) | あの_ひと-は せんせい-です | あの ひと menjadi topik
++ Payung itu milik siapa? (dekat lawan bicara) | その_かさ-は だれ-の-です-か | だれの menanyakan pemilik
++ Mobil ini buatan Jepang | この_くるま-は にほん-の-です | にほんの berarti buatan Jepang
++ Tas itu bukan milik saya (jauh dari keduanya) | あの_かばん-は わたし-の-じゃ_ありません | わたしの disangkal dengan じゃ ありません
+## b2p3 | そう
+kata: そう; ちがいます; それ; じしょ; ノート; これ; えんぴつ; ほん; わたし; いしゃ
+? Benda itu memang kamus // Mana jawaban yang tepat? | それは じしょですか | はい、そうです | いいえ、そうです | はい、ちがいます | はい dan そうです sama-sama membenarkan
+? Benda itu majalah, bukan buku // Mana jawaban yang tepat? | これは ほんですか | いいえ、ちがいます | はい、そうです | はい、ほんじゃ ありません | ちがいます berarti "bukan, itu keliru"
+? Dalam jawaban ini, そう menggantikan apa? | シティさんは いしゃですか // はい、そうです | いしゃ (dokter) | シティさん (Siti) | はい (ya) | そう menggantikan keterangan yang ditanyakan, jadi いしゃ tidak perlu diulang
+? Untuk pertanyaan yang mana はい、そうです cocok? | | これは ノートですか | これは なんですか | あの ひとは だれですか | そうです hanya menjawab pertanyaan ya atau tidak // Pertanyaan dengan なん dan だれ dijawab dengan nama benda atau orang
+? Apa arti jawaban ini? | いいえ、そうじゃ ありません | Bukan, bukan begitu | Ya, betul | Saya tidak tahu | じゃ ありません menyangkal そう
++ Ya, betul | はい、 そう-です | はい membuka jawaban yang membenarkan
++ Bukan, bukan begitu | いいえ、 そう-じゃ_ありません | いいえ diikuti bentuk negatif
++ Bukan, itu keliru // Itu buku catatan | いいえ、 ちがいます // それ-は ノート-です | Sangkal dulu, lalu sebutkan yang benar
++ Ya, betul // Itu punya saya | はい、 そう-です // それ-は わたし-の-です | Benarkan dulu, lalu tambahkan keterangan
++ Apakah ini pensil? // Ya, betul | これ-は えんぴつ-です-か // はい、 そう-です | Pertanyaan dan jawaban berdiri di baris masing-masing
+## b2p4 | か、か
+kata: これ; それ; コーヒー; ほん; ノート; かさ; あれ; とけい; ラジオ; ざっし; かぎ; カード; いち; こうちゃ; ひと; せんせい; がくせい; いしゃ
+? Benda itu kopi // Mana jawaban yang tepat? | これは コーヒーですか、こうちゃですか | コーヒーです | はい、コーヒーです | いいえ、こうちゃです | Pertanyaan pilihan dijawab langsung, tanpa はい atau いいえ
+? Apa yang ditanyakan? | あの ひとは せんせいですか、いしゃですか | Orang itu guru atau dokter | Siapa nama orang itu | Orang itu guru sekaligus dokter, bukan | Dua pertanyaan yang dirangkai meminta satu pilihan
+? Mana yang menanyakan "buku atau majalah"? | | ほんですか、ざっしですか | ほんですか、ざっしです | ほんと ざっしですか | Kedua pilihan sama-sama diakhiri ですか
+? Pulpen itu milik Siti // Mana jawaban yang tepat? | この ペンは アンディさんのですか、シティさんのですか | シティさんのです | はい、そうです | シティさんですか | Sebutkan pilihan yang benar, yaitu シティさんの
+? Berapa pilihan yang ditawarkan pertanyaan ini? | それは かぎですか、カードですか | Dua | Satu | Tiga | Pilihannya かぎ (kunci) dan カード (kartu)
++ Itu kopi atau teh hitam? (dekat lawan bicara) | それ-は コーヒー-です-か、 こうちゃ-です-か | Pilihan yang disebut dulu mengikuti kalimat Indonesianya
++ Ini buku atau buku catatan? | これ-は ほん-です-か、 ノート-です-か | Topiknya cukup disebut sekali
++ Orang itu guru atau pelajar? (jauh) | あの_ひと-は せんせい-です-か、 がくせい-です-か | Kedua bagian memakai ですか
++ Payung ini milik Budi atau Rama? | この_かさ-は ブディさん-の-です-か、 ラマさん-の-です-か | の menunjukkan pemilik pada kedua pilihan
++ Yang di sana itu jam atau radio? | あれ-は とけい-です-か、 ラジオ-です-か | あれ dipakai untuk benda yang jauh
+## b2p5 | の
+kata: これ; くるま; ほん; それ; にほんご; じしょ; あれ; ざっし; コンピューター; なん; えいご; カメラ; りょうり; わたし
+? Apa arti kalimat ini? | これは くるまの ざっしです | Ini majalah tentang mobil | Ini mobil dan majalah | Majalah ini ada di mobil | くるま menjelaskan isi ざっし
+? Kamu ingin tahu isi sebuah buku // Mana pertanyaan yang tepat? | | それは なんの ほんですか | それは だれの ほんですか | それは なんですか | なんの menanyakan isi atau jenis // だれの menanyakan pemilik
+? Mana jawaban yang tepat? | それは なんの じしょですか | えいごの じしょです | わたしの じしょです | はい、じしょです | Pertanyaannya tentang jenis kamus, bukan pemiliknya
+? Mana yang berarti "kamus bahasa Jepang"? | | にほんごの じしょ | じしょの にほんご | にほんごは じしょ | Penjelas disebut dulu, baru bendanya
+? Bagian mana yang menjelaskan isi bukunya? | わたしの コンピューターの ほん | コンピューターの | わたしの | ほん | わたしの menyebut pemilik, コンピューターの menyebut isi
++ Ini buku tentang mobil | これ-は くるま-の_ほん-です | くるま menjelaskan ほん
++ Itu kamus bahasa Inggris (dekat lawan bicara) | それ-は えいご-の_じしょ-です | Bahasanya disebut dulu
++ Itu majalah tentang apa? (jauh) | あれ-は なん-の_ざっし-です-か | なんの ditaruh tepat sebelum benda yang ditanyakan
++ Apakah ini buku komputer? | これ-は コンピューター-の_ほん-です-か | Kalimat berita ditambah か
++ Itu bukan majalah kamera (dekat lawan bicara) | それ-は カメラ-の_ざっし-じゃ_ありません | Yang disangkal adalah seluruh frasa カメラの ざっし
+## b2p6 | の
+kata: これ; かぎ; かばん; じしょ; それ; かさ; カメラ; わたし; だれ; あなた
+? Apa arti kalimat ini? | この かぎは ラマさんのです | Kunci ini punya Rama | Rama mencari kunci | Ini Rama dan kuncinya | ラマさんの berarti punya Rama, dan かぎ tidak perlu diulang
+? Kata apa yang dihilangkan sesudah の? | あの かさは わたしのです | かさ | わたし | あの | Lengkapnya わたしの かさ // かさ sudah disebut di depan, jadi cukup の
+? Mana pertanyaan untuk mencari pemilik tas? | | この かばんは だれのですか | この かばんは なんですか | この かばんは だれですか | だれの menanyakan pemilik
+? Payung itu bukan punyamu // Mana jawaban yang tepat? | この かさは あなたのですか | いいえ、わたしのじゃ ありません | はい、わたしのじゃ ありません | いいえ、わたしじゃ ありません | Yang disangkal adalah kepemilikan, jadi の tetap dipakai
+? Mana kalimat yang benar untuk "Ini punya saya"? | | これは わたしのです | これは わたしです | この わたしのです | わたしの berarti punya saya // わたしです hanya berarti saya
++ Ini punya saya | これ-は わたし-の-です | の diikuti です tanpa nama benda
++ Kunci itu punya Siti (dekat lawan bicara) | その_かぎ-は シティさん-の-です | Pemilik + の + です
++ Tas ini punya siapa? | この_かばん-は だれ-の-です-か | だれ + の menanyakan pemilik
++ Payung itu bukan punya saya (jauh) | あの_かさ-は わたし-の-じゃ_ありません | の tetap ada dalam kalimat negatif
++ Apakah kamera ini punya Dewi? | この_カメラ-は デウィさん-の-です-か | Tambahkan か untuk bertanya
+=== 3
+## b3p1 | ここ
+kata: ここ; きょうしつ; そこ; じむしょ; あそこ; しょくどう; どこ; かいぎしつ; うけつけ; トイレ
+? Apa arti kalimat ini? | あそこは しょくどうです | Di sana kantin | Di sini kantin | Kantinnya di mana | あそこ menunjuk tempat yang jauh dari keduanya
+? Kamu berdiri di ruang kelas dan memberi tahu temanmu di telepon // Mana kata yang tepat? | ＿ は きょうしつです | ここ | そこ | あそこ | Tempat pembicara berada disebut ここ
+? Kamu tersesat dan ingin tahu sedang berada di mana // Mana pertanyaan yang tepat? | | ここは どこですか | ここは なんですか | どこは ここですか | どこ menanyakan tempat dan berada di posisi jawaban
+? Apa bedanya そこ dengan それ? | | そこ untuk tempat, それ untuk benda | そこ untuk orang, それ untuk tempat | Tidak ada bedanya | Akhiran こ dipakai untuk tempat, れ untuk benda
+? Temanmu berdiri di dekat pintu sebuah ruangan // Kamu menyebut ruangan di dekatnya sebagai apa? | ＿ は じむしょです | そこ | ここ | あれ | Tempat di dekat lawan bicara disebut そこ
++ Ini resepsionis (tempat) | ここ-は うけつけ-です | Tempat yang ditunjuk menjadi topik
++ Di sana ruang rapat | あそこ-は かいぎしつ-です | あそこ dipakai untuk tempat yang jauh
++ Ini di mana? | ここ-は どこ-です-か | どこ menempati tempat jawaban
++ Di situ bukan toilet | そこ-は トイレ-じゃ_ありません | Bentuk negatifnya じゃ ありません
++ Apakah di sana kantor? | あそこ-は じむしょ-です-か | Kalimat berita ditambah か
+## b3p2 | どこ
+kata: トイレ; あそこ; エレベーター; そこ; でんわ; どこ; じむしょ; うけつけ; きょうしつ; しょくどう; かいだん; ここ; すみません; かいぎしつ
+? Apa arti kalimat ini? | エレベーターは そこです | Liftnya di situ | Di situ tidak ada lift | Liftnya di lantai satu | そこ berarti di situ, dekat lawan bicara
+? Kamu mencari toilet // Mana pertanyaan yang tepat? | すみません // ＿ | トイレは どこですか | トイレは なんですか | どこは トイレですか | Yang dicari disebut dulu, lalu どこですか
+? Pak Tanaka ada di mana? | たなかさんは かいぎしつです | Di ruang rapat | Di kantor | Di kantin | かいぎしつ berarti ruang rapat
+? Mana jawaban yang tepat? | うけつけは どこですか | いっかいです | はい、うけつけです | あれです | どこ menanyakan tempat, dan lantai juga termasuk tempat
+? Mana kalimat yang benar? | | でんわは あそこです | あそこの でんわは です | でんわは あれです か | Benda + は + tempat + です
++ Toiletnya di sana | トイレ-は あそこ-です | Yang dicari menjadi topik
++ Telepon ada di mana? | でんわ-は どこ-です-か | どこ ditaruh sebelum ですか
++ Siti ada di ruang kelas | シティさん-は きょうしつ-です | Pola ini juga dipakai untuk letak orang
++ Kantinnya di lantai dua | しょくどう-は にかい-です | にかい berarti lantai dua
++ Tangganya bukan di sini | かいだん-は ここ-じゃ_ありません | Yang disangkal adalah tempatnya
+## b3p3 | こちら
+kata: エレベーター; こちら; うけつけ; そちら; かいだん; あちら; おてあらい; どちら; おくに; インドネシア
+? Kamu bekerja di resepsionis dan tamu bertanya letak lift // Mana jawaban yang paling sopan? | | エレベーターは あちらです | エレベーターは あれです | エレベーターは だれです | あちら adalah bentuk sopan dari あそこ
+? Apa arti pertanyaan ini? | おくには どちらですか | Anda berasal dari negara mana? | Negara mana yang Anda suka? | Anda sekarang di mana? | おくに berarti negara Anda // どちら adalah どこ yang lebih sopan
+? Apa bentuk sopan dari ここ? | | こちら | そちら | どちら | ここ dan こちら sama-sama menunjuk tempat di dekat pembicara
+? Mana jawaban yang tepat? | おくには どちらですか | インドネシアです | あちらです | がくせいです | Yang ditanyakan negara asal, jadi sebutkan nama negaranya
+? Kamu bertanya letak kamar kecil kepada petugas hotel // Mana pertanyaan yang paling sopan? | | おてあらいは どちらですか | おてあらいは なんですか | おてあらいは だれのですか | どちら menanyakan tempat atau arah dengan halus
++ Liftnya di sebelah sini (sopan) | エレベーター-は こちら-です | こちら menggantikan ここ
++ Toiletnya di sebelah mana? (sopan) | おてあらい-は どちら-です-か | どちら menggantikan どこ
++ Resepsionisnya di sebelah sana (sopan) | うけつけ-は あちら-です | あちら menggantikan あそこ
++ Anda berasal dari negara mana? | おくに-は どちら-です-か | Ini pertanyaan yang lazim saat berkenalan
++ Tangganya di sebelah situ (sopan) | かいだん-は そちら-です | そちら menunjuk ke dekat lawan bicara
+## b3p4 | の
+kata: イタリア; くつ; スイス; どこ; ワイン; これ; くるま; それ; コーヒー; とけい; あれ; コンピューター; カメラ; にほん; インドネシア; アメリカ; ドイツ
+? Apa arti kalimat ini? | これは イタリアの くつです | Ini sepatu buatan Italia | Ini sepatu orang Italia | Sepatu ini ada di Italia | Negara + の + barang menunjukkan asal barangnya
+? Kamu ingin tahu negara pembuat sebuah jam // Mana pertanyaan yang tepat? | | これは どこの とけいですか | これは だれの とけいですか | とけいは どこですか | どこの menanyakan asal barang // どこですか menanyakan letaknya
+? Mana jawaban yang tepat? | それは どこの カメラですか | にほんの カメラです | わたしの カメラです | カメラの にほんです | Yang ditanyakan asalnya, jadi sebutkan negara pembuatnya
+? Nama barang sudah disebut // Bagaimana kalimat ini bisa dipendekkan? | この くるまは にほんの くるまです | この くるまは にほんのです | この くるまは にほんです | この くるまの にほんです | Barang yang sudah jelas cukup diwakili の
+? Mana yang berarti "kopi Indonesia"? | | インドネシアの コーヒー | コーヒーの インドネシア | インドネシアは コーヒー | Asal disebut dulu, baru barangnya
++ Ini mobil buatan Jepang | これ-は にほん-の_くるま-です | Negara menjelaskan barang
++ Itu sepatu dari mana? (dekat lawan bicara) | それ-は どこ-の_くつ-です-か | どこの ditaruh sebelum nama barang
++ Jam ini buatan Swiss | この_とけい-は スイス-の-です | とけい sudah disebut, jadi cukup の
++ Itu komputer buatan Amerika (jauh) | あれ-は アメリカ-の_コンピューター-です | あれ menunjuk benda yang jauh
++ Kamera ini bukan buatan Jerman | この_カメラ-は ドイツ-の-じゃ_ありません | の tetap dipakai dalam kalimat negatif
+## b3p5 | いくら
+kata: いくら; ネクタイ; くつ; ワイン; これ; とけい; かばん; コーヒー; それ; かさ
+? Kamu di toko dan ingin tahu harga sebuah dasi // Mana pertanyaan yang tepat? | | この ネクタイは いくらですか | この ネクタイは なんですか | この ネクタイは どこですか | いくら menanyakan harga
+? Berapa harganya? | この くつは さんぜんえんです | 3.000 yen | 300 yen | 30.000 yen | さんぜん berarti tiga ribu
+? Bagaimana angka 600 dibaca? | | ろっぴゃく | ろくひゃく | ろくせん | ろく dan ひゃく menyatu menjadi ろっぴゃく
+? Mana jawaban yang tepat? | それは いくらですか | はっせんえんです | はちじです | やっつです | Harga dijawab dengan えん // はちじ berarti pukul delapan
+? Mana yang lebih mahal? | この かさは せんえんです // その かさは いちまんえんです | その かさ | この かさ | あの かさ | いちまん (sepuluh ribu) lebih besar daripada せん (seribu)
++ Berapa harga ini? | これ-は いくら-です-か | Barangnya menjadi topik
++ Tas itu 5.000 yen (dekat lawan bicara) | その_かばん-は ごせんえん-です | Angka langsung diikuti えん
++ Berapa harga anggur ini? | この_ワイン-は いくら-です-か | この menempel pada ワイン
++ Jam itu 30.000 yen (jauh) | あの_とけい-は さんまんえん-です | さんまん berarti tiga puluh ribu
++ Kopi ini 300 yen | この_コーヒー-は さんびゃくえん-です | ひゃく berubah menjadi びゃく sesudah さん
+=== 4
+## b4p1 | じ
+kata: いま; なんじ; ロンドン; ごぜん; ごご; にじ; ジャカルタ
+? Pukul berapa sekarang? | いま しちじはんです | Pukul setengah delapan | Pukul setengah tujuh | Pukul tujuh tepat | はん berarti lewat 30 menit, jadi 7.30
+? Bagaimana pukul empat dibaca? | | よじ | よんじ | しじ | Untuk jam, angka empat dibaca よ
+? Mana pertanyaan untuk "Sekarang pukul berapa?" | | いま なんじですか | いま なんさいですか | いま いくらですか | なんじ menanyakan jam
+? Pukul berapa sekarang? | いま くじ じゅっぷんです | 9.10 | 10.09 | 9.30 | くじ berarti pukul sembilan, じゅっぷん berarti sepuluh menit
+? Di London sekarang siang atau pagi? | ロンドンは いま ごぜん はちじです | Pagi | Siang | Malam | ごぜん dipakai sebelum pukul 12 siang
++ Sekarang pukul sembilan | いま くじ-です | Angka sembilan dibaca く sebelum じ
++ Sekarang pukul berapa? | いま なんじ-です-か | いま di depan, tanpa partikel
++ Sekarang pukul enam lewat sepuluh | いま ろくじ_じゅっぷん-です | Jam disebut dulu, baru menit
++ Di Jakarta sekarang pukul satu siang | ジャカルタ-は いま ごご_いちじ-です | ごご disebut sebelum jamnya
++ Sekarang pukul setengah lima | いま よじはん-です | Setengah lima dalam bahasa Jepang adalah "pukul empat setengah"
+## b4p2 | ます
+kata: まいあさ; おきます; あした; はたらきます; まいばん; べんきょうします; にちようび; やすみます; ごご; どようび; ひる; ねます; きょう; らいしゅう; わたし
+? Apa arti kalimat ini? | あした はたらきません | Besok saya tidak bekerja | Kemarin saya tidak bekerja | Besok saya bekerja | あした berarti besok dan ません berarti tidak
+? Kamu punya kebiasaan bangun pukul enam // Mana kalimat yang tepat? | まいあさ ろくじに ＿ | おきます | おきません | ねます | おきます berarti bangun // Kebiasaan memakai ます
+? Mana bentuk negatif dari やすみます? | | やすみません | やすみました | やすみじゃ ありません | Kata kerja disangkal dengan ません // じゃ ありません untuk kata benda
+? Kalimat ini membicarakan kapan? | らいしゅう はたらきます | Masa depan | Masa lalu | Saat ini saja | らいしゅう berarti minggu depan // Bentuk ます juga dipakai untuk rencana
+? Hari ini kamu akan belajar // Mana jawaban yang tepat? | きょう べんきょうしますか | はい、べんきょうします | はい、そうです | いいえ、べんきょうします | Pertanyaan kata kerja dijawab dengan kata kerjanya, bukan そうです
++ Saya belajar setiap malam | わたし-は まいばん べんきょうします | まいばん tidak memakai に
++ Siti tidak bekerja hari Minggu | シティさん-は にちようび はたらきません | ません di akhir kalimat
++ Besok Andi libur | アンディさん-は あした やすみます | Bentuk ます juga menyatakan rencana
++ Apakah kamu bekerja hari Sabtu? | どようび はたらきます-か | Pertanyaan dibuat dengan か
++ Saya tidak tidur siang hari | わたし-は ひる ねません | ひる menyebut waktunya
+## b4p3 | ました
+kata: きのう; べんきょうします; けさ; おきます; ばん; ねます; おととい; はたらきます; やすみます; しけん; おわります; なんじ; せんしゅう; わたし
+? Apa arti kalimat ini? | きのうの ばん べんきょうしました | Tadi malam saya belajar | Nanti malam saya belajar | Tadi malam saya tidak belajar | きのうの ばん berarti kemarin malam dan ました menandai masa lampau
+? Mana yang tepat? | おととい ＿ | はたらきました | はたらきます | はたらきましょう | おととい (dua hari yang lalu) sudah lewat, jadi memakai ました
+? Mana bentuk lampau dari ねません? | | ねませんでした | ねました | ねませんました | ません ditambah でした
+? Tadi pagi kamu bangun pukul lima // Mana jawaban yang tepat? | けさ なんじに おきましたか | ごじに おきました | ごじに おきます | はい、おきました | Pertanyaannya lampau, jadi jawabannya juga lampau
+? Kemarin Budi bekerja atau tidak? | ブディさんは きのう はたらきませんでした | Tidak bekerja | Bekerja | Tidak disebutkan | ませんでした berarti tidak melakukan pada masa lampau
++ Kemarin saya bekerja | わたし-は きのう はたらきました | きのう berpasangan dengan ました
++ Tadi pagi saya tidak belajar | わたし-は けさ べんきょうしませんでした | ません + でした
++ Apakah kemarin kamu libur? | きのう やすみました-か | ました + か untuk bertanya
++ Kemarin malam Dewi tidak tidur | デウィさん-は きのう-の_ばん ねませんでした | きのうの ばん menyatu sebagai keterangan waktu
++ Ujiannya sudah selesai | しけん-は おわりました | おわりました berarti sudah selesai
+## b4p4 | に
+kata: おきます; ねます; げつようび; べんきょうします; どようび; はたらきます; なんじ; かいぎ; おわります; けさ; あした; わたし
+? Partikel mana yang tepat? | しちじ ＿ おきます | に | は | の | Jam ditandai に
+? Mana kalimat yang benar? | | あした はたらきます | あしたに はたらきます | あしたの はたらきます | あした tidak memakai に
+? Apa arti kalimat ini? | じゅういちじに ねます | Saya tidur pukul sebelas | Saya bangun pukul sebelas | Saya tidur sebelas jam | に menunjuk titik waktunya
+? Kamu ingin tahu jam bangun temanmu // Mana pertanyaan yang tepat? | | なんじに おきますか | なんじ おきます | なんじは おきますか | なんじ juga ditandai に
+? Keterangan waktu mana yang memakai に? | | くじ (pukul sembilan) | まいにち (setiap hari) | きょう (hari ini) | に dipakai untuk waktu yang berupa angka
++ Saya bangun pukul enam | わたし-は ろくじ-に おきます | Jam + に + kata kerja
++ Kamu tidur pukul berapa? | なんじ-に ねます-か | なんじ + に
++ Rapat selesai pukul tiga | かいぎ-は さんじ-に おわります | おわります berarti selesai
++ Andi belajar hari Senin | アンディさん-は げつようび-に べんきょうします | Nama hari boleh memakai に
++ Tadi pagi saya bangun pukul setengah enam | わたし-は けさ ごじはん-に おきました | けさ tanpa に, jamnya dengan に
+## b4p5 | から
+kata: はたらきます; ぎんこう; ひるやすみ; げつようび; きんようび; べんきょうします; しけん; なんじ; ゆうびんきょく; やすみます; どようび; にちようび; かいぎ; きのう; ばん; わたし
+? Bank buka pukul berapa sampai berapa? | ぎんこうは くじから さんじまでです | 9.00 sampai 15.00 | 3.00 sampai 9.00 | 9.00 sampai 13.00 | から menandai awal dan まで menandai akhir
+? Mana yang tepat? | げつようび ＿ きんようびまで はたらきます | から | に | と | Awal rentang ditandai から
+? Pukul berapa istirahat siang dimulai? | ひるやすみは じゅうにじからです | Pukul 12.00 | Pukul 2.00 | Tidak disebutkan | から bisa dipakai sendiri untuk menyebut awal
+? Kamu ingin tahu ujian berakhir pukul berapa // Mana pertanyaan yang tepat? | | しけんは なんじまでですか | しけんは なんじからですか | しけんは なんですか | まで menanyakan batas akhirnya
+? Apa arti kalimat ini? | きのう はちじまで はたらきました | Kemarin saya bekerja sampai pukul delapan | Kemarin saya mulai bekerja pukul delapan | Kemarin saya bekerja delapan jam | はちじまで berarti sampai pukul delapan
++ Saya bekerja dari pukul sembilan sampai lima | わたし-は くじ-から_ごじ-まで はたらきます | Awal dulu, baru akhir
++ Kantor pos buka sampai pukul lima | ゆうびんきょく-は ごじ-まで-です | まで langsung diikuti です
++ Istirahatnya dari Sabtu sampai Minggu | やすみ-は どようび-から_にちようび-まで-です | Hari juga bisa diberi から dan まで
++ Rapatnya mulai pukul berapa? | かいぎ-は なんじ-から-です-か | から menanyakan waktu mulai
++ Tadi malam saya belajar sampai pukul sebelas | わたし-は きのう-の_ばん じゅういちじ-まで べんきょうしました | まで dipakai tanpa から karena awalnya tidak disebut
+## b4p6 | と
+kata: ぎんこう; やすみます; どようび; にちようび; しけん; すいようび; もくようび; かいぎ; ごぜん; ごご; きんようび; かようび; ともだち; これ; じしょ; ノート; かぎ; カード
+? Apa arti kalimat ini? | これは ほんと ノートです | Ini buku dan buku catatan | Ini buku atau buku catatan | Ini buku catatan milik saya | と menggabungkan dua kata benda
+? Mana yang tepat? | やすみは どようび ＿ にちようびです | と | も | に | Dua hari libur digabung dengan と
+? Mana kalimat yang benar? | | アンディさんと シティさんは がくせいです | アンディさんは シティさんは とがくせいです | アンディさん シティさんとは がくせいです | と ditaruh di antara dua kata benda, lalu は sesudahnya
+? Mana yang TIDAK bisa disambung dengan と? | | Dua kalimat | Dua nama orang | Dua benda | と hanya menyambung kata benda
+? Kapan ujiannya? | しけんは かようびと もくようびです | Selasa dan Kamis | Selasa sampai Kamis | Selasa atau Kamis | と berarti dan // "Sampai" memakai から … まで
++ Ini kunci dan kartu | これ-は かぎ-と_カード-です | と ditaruh setelah benda pertama
++ Libur bank hari Sabtu dan Minggu | ぎんこう-の_やすみ-は どようび-と_にちようび-です | ぎんこうの やすみ menjadi topik
++ Siti dan Dewi pegawai bank | シティさん-と_デウィさん-は ぎんこういん-です | は ditaruh setelah nama yang terakhir
++ Rapatnya hari Rabu dan Jumat | かいぎ-は すいようび-と_きんようび-です | Dua hari digabung dengan と
++ Itu kamus dan majalah (dekat lawan bicara) | それ-は じしょ-と_ざっし-です | です cukup satu kali di akhir
+## b4p7 | ね
+kata: まいにち; はたらきます; たいへんですね; やすみます; あした; いま; ばんごう; しけん; げつようび; かようび; かいぎ; いいですね; でんわ; それ; がくせい
+? Temanmu bercerita bahwa ia bekerja sampai malam // Mana tanggapan yang menunjukkan simpati? | まいにち じゅうじまで はたらきます | たいへんですね | はい、そうです | はじめまして | たいへんですね berarti "berat, ya"
+? Apa fungsi ね di kalimat ini? | かいぎは あしたですね | Memastikan | Melarang | Menolak ajakan | Pembicara ingin memastikan bahwa rapatnya memang besok
+? Di mana ね diletakkan? | | Di akhir kalimat | Di awal kalimat | Setelah topik | ね selalu menutup kalimat
+? Kamu ingin memastikan nomor telepon yang baru disebutkan // Mana kalimat yang tepat? | | さんよんごの いちにさんですね | さんよんごの いちにさんは | なんばんは ですね | Ulangi nomornya, lalu tutup dengan ですね
+? Kapan ね cocok dipakai? | | Saat lawan bicara juga tahu atau merasakan hal itu | Saat memberi tahu hal yang sama sekali baru | Saat memperkenalkan diri pertama kali | ね mencari persetujuan atas hal yang sama-sama diketahui
++ Besok libur, kan? | あした-は やすみ-です-ね | ね menutup kalimat
++ Sekarang pukul empat, ya? | いま よじ-です-ね | ですね memastikan jamnya
++ Ujiannya hari Senin, kan? | しけん-は げつようび-です-ね | Hari disebut sebelum ですね
++ Budi libur hari Selasa, kan? | ブディさん-の_やすみ-は かようび-です-ね | ブディさんの やすみ menjadi topik
++ Andi mahasiswa, ya? | アンディさん-は がくせい-です-ね | Pembicara mengira begitu dan ingin memastikan

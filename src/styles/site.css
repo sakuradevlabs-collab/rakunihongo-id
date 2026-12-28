@@ -182,6 +182,7 @@ main p { max-width: 68ch; }
 .row:hover .row-text { background: var(--surface-sunken); }
 .row:focus-visible { outline-offset: -4px; }
 .cell { display: grid; place-items: center; min-height: 76px; border-right: 1.5px solid var(--border); font: 700 1.75rem/1 var(--font-jp-heading); background: linear-gradient(var(--guide), var(--guide)) center / 1px 84% no-repeat, linear-gradient(var(--guide), var(--guide)) center / 84% 1px no-repeat; }
+.cell.long { padding: 0 4px; font-size: 0.9375rem; line-height: 1.3; text-align: center; word-break: keep-all; overflow-wrap: anywhere; }
 .cell[lang="ja"] { font-family: var(--font-jp-heading); }
 .row.selesai .cell { background-color: var(--primary-soft); color: var(--on-primary-soft); }
 .row-text { display: grid; align-content: center; gap: 2px; padding: var(--space-3) var(--space-4); }

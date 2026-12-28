@@ -1,0 +1,207 @@
+=== 11
+## b11p1 | つ
+kata: りんご; よっつ; ふたつ; いつつ; コーヒー; ひとつ; みかん; いくつ; みっつ; むっつ; とお; ケーキ; うえ; かいます; たまご; パン; たべます; いす
+? Berapa jeruk yang dibeli? | みかんを よっつ かいました | Empat | Delapan | Tiga | よっつ berarti empat buah // やっつ berarti delapan buah
+? Mana kalimat yang benar? | | りんごを ふたつ ください | りんごを ふたつを ください | ふたつ りんごが ください | Jumlah ditaruh setelah を dan tidak diberi partikel lagi
+? Kamu memesan satu kopi dan dua kue // Mana yang tepat? | コーヒーを ひとつと、ケーキを ＿ ください | ふたつ | ふたり | にかい | Pesanan dihitung dengan ひとつ, ふたつ
+? Kamu ingin tahu jumlah telur // Mana pertanyaan yang tepat? | | たまごが いくつ ありますか | たまごが いくら ありますか | たまごが いつ ありますか | いくつ menanyakan jumlah // いくら menanyakan harga
+? Bagaimana mengatakan "sepuluh buah"? | | とお | じゅうつ | ここのつ | Sepuluh buah dibaca とお tanpa つ
++ Minta tiga apel | りんご-を みっつ ください | Benda + を + jumlah + ください
++ Di atas meja ada lima telur | つくえ-の_うえ-に たまご-が いつつ あります | Jumlah ditaruh sebelum kata kerja
++ Saya makan dua roti | わたし-は パン-を ふたつ たべました | ふたつ tanpa partikel
++ Ada berapa kursi? | いす-が いくつ あります-か | いくつ menempati tempat jumlah
++ Saya membeli enam jeruk | わたし-は みかん-を むっつ かいました | むっつ berarti enam buah
+## b11p2 | まい
+kata: ふたり; ふうとう; りゅうがくせい; きって; こうえん; こども; かぞく; きっぷ; パソコン; シャツ; みます; かいます; えいが; じむしょ; きょうしつ; くるま; わたし
+? Berapa orang mahasiswa asing di kelas? | きょうしつに りゅうがくせいが よにん います | Empat orang | Delapan orang | Tujuh orang | Empat orang dibaca よにん
+? Kata bantu mana untuk perangko? | きってを ご＿ ください | まい | だい | にん | まい untuk benda tipis seperti perangko, kertas, dan kemeja
+? Kata bantu mana untuk mobil? | くるまが に＿ あります | だい | まい | かい | だい untuk mesin dan kendaraan
+? Bagaimana mengatakan "dua orang"? | | ふたり | ににん | ふたつ | Satu dan dua orang punya bacaan khusus, yaitu ひとり dan ふたり
+? Mana jawaban yang tepat? | シャツを なんまい かいましたか | さんまい かいました | さんだい かいました | さんにん かいました | Pertanyaan dengan なんまい dijawab dengan まい
++ Saya membeli dua lembar tiket | わたし-は きっぷ-を にまい かいました | Tiket dihitung dengan まい
++ Di kantor ada enam komputer | じむしょ-に パソコン-が ろくだい あります | Mesin dihitung dengan だい
++ Di taman ada tiga anak | こうえん-に こども-が さんにん います | Orang dihitung dengan にん
++ Minta satu lembar amplop | ふうとう-を いちまい ください | Amplop termasuk benda tipis
++ Keluargamu ada berapa orang? | ごかぞく-は なんにん-です-か | ごかぞく berarti keluarga lawan bicara
+## b11p3 | に
+kata: コーヒー; テニス; サッカー; はは; かけます; ごはん; たべます; みます; のみます; かえります; いきます; えいが; べんきょうします; としょかん; でんわ; インドネシア; わたし
+? Berapa kali Dewi bermain tenis? | デウィさんは いっしゅうかんに にかい テニスを します | Dua kali seminggu | Sekali dalam dua minggu | Dua kali sebulan | いっしゅうかんに にかい berarti dua kali dalam seminggu
+? Partikel mana yang tepat? | いちにち ＿ さんかい たべます | に | で | を | Jangka waktu yang menjadi patokan ditandai に
+? Mana pertanyaan yang tepat untuk menanyakan frekuensi? | | いっかげつに なんかい えいがを みますか | いっかげつに いくら えいがを みますか | いっかげつを なんまい えいがを みますか | なんかい berarti berapa kali
+? Mana yang lebih sering? | | いちにちに いっかい | いっしゅうかんに いっかい | いちねんに いっかい | Sekali sehari paling sering
+? Mana kalimat yang benar? | | いちねんに いっかい くにへ かえります | いっかいに いちねん くにへ かえります | いちねん いっかいに くにへ かえります | Jangka waktu + に, lalu jumlah kali
++ Saya menelepon ibu dua kali seminggu | わたし-は いっしゅうかん-に_にかい はは-に でんわ-を かけます | Frekuensi disebut sebelum kegiatannya
++ Budi bermain sepak bola sekali seminggu | ブディさん-は いっしゅうかん-に_いっかい サッカー-を します | いっかい berarti satu kali
++ Saya minum kopi tiga kali sehari | わたし-は いちにち-に_さんかい コーヒー-を のみます | いちにちに berarti dalam sehari
++ Berapa kali sebulan kamu pergi ke perpustakaan? | いっかげつ-に_なんかい としょかん-へ いきます-か | なんかい menanyakan frekuensi
++ Andi pulang kampung sekali setahun | アンディさん-は いちねん-に_いっかい くに-へ かえります | くに di sini berarti kampung halaman atau negara asal
+## b11p4 | じかん
+kata: やすみます; どのくらい; かかります; ゆうべ; はんとし; まいにち; はたらきます; べんきょうします; ねます; にほんご; わたし; にほん
+? Berapa lama Rama belajar? | ラマさんは まいにち にじかん べんきょうします | Dua jam | Pukul dua | Dua hari | にじかん lamanya, にじ jamnya
+? Mana kalimat yang benar? | | いっしゅうかん やすみます | いっしゅうかんに やすみます | いっしゅうかんを やすみます | Lama waktu tidak memakai partikel
+? Mana jawaban yang tepat? | どのくらい にほんごを べんきょうしましたか | はんとし べんきょうしました | はんとしに べんきょうしました | がっこうで べんきょうしました | どのくらい menanyakan lamanya
+? Apa arti さんかげつ? | にほんに さんかげつ います | Tiga bulan | Bulan Maret | Tiga minggu | さんかげつ menyatakan lama, さんがつ berarti bulan Maret
+? Mana yang berarti "delapan jam"? | | はちじかん | はちじ | ようか | Tambahan かん mengubah jam menjadi lama waktu
++ Saya bekerja delapan jam sehari | わたし-は いちにち-に はちじかん はたらきます | Patokan waktunya memakai に, lamanya tidak
++ Siti belajar bahasa Jepang selama satu tahun | シティさん-は いちねん にほんご-を べんきょうしました | いちねん berarti satu tahun
++ Saya libur seminggu | わたし-は いっしゅうかん やすみます | Lama waktu tanpa partikel
++ Kamu tinggal di Jepang berapa lama? | どのくらい にほん-に います-か | どのくらい berarti berapa lama
++ Tadi malam saya tidur enam jam | ゆうべ ろくじかん ねました | ゆうべ di depan, lalu lamanya
+## b11p5 | だけ
+kata: やすみます; ひとつ; クラス; ひとり; りんご; ひらがな; わかります; たくさん; すこし; おかね; みず; のみます; かいます; にちようび; じむしょ; きょうしつ; がくせい; わたし
+? Apa arti kalimat ini? | やすみは にちようびだけです | Liburnya hanya hari Minggu | Liburnya juga hari Minggu | Hari Minggu tidak libur | だけ berarti hanya
+? Mana yang tepat? // Di kelas tidak ada orang lain selain Siti | きょうしつに シティさん ＿ います | だけ | も | や | Hanya Siti yang ada
+? Di mana だけ diletakkan? | | Setelah kata yang dibatasi | Sebelum kata yang dibatasi | Di akhir kalimat | だけ menempel di belakang kata yang dibatasi
+? Kata kerja setelah だけ berbentuk apa? | みずだけ ＿ | のみます | のみましたか | のみませんか | だけ dipakai dengan kalimat positif biasa
+? Mana jawaban yang tepat? | おかねが たくさん ありますか | いいえ、すこしだけ あります | いいえ、すこしだけ ありません | はい、すこしだけ ありません | すこしだけ あります berarti ada sedikit saja
++ Saya hanya minum air | わたし-は みず-だけ のみます | Benda + だけ
++ Di kantor hanya ada satu orang | じむしょ-に ひとり-だけ います | Jumlah + だけ
++ Budi hanya libur hari Minggu | ブディさん-の_やすみ-は にちようび-だけ-です | だけ sebelum です
++ Saya hanya membeli satu apel | わたし-は りんご-を ひとつ-だけ かいました | ひとつ + だけ
++ Hanya Dewi yang datang | デウィさん-だけ きました | だけ menempel pada nama orangnya
+## b11p6 | かかります
+kata: かかります; ふなびん; どのくらい; くうこう; しんかんせん; えき; がっこう; あるいて; バス; ひこうき; でんしゃ; うち; かいしゃ; いくら; インドネシア
+? Berapa lama perjalanannya? | うちから かいしゃまで でんしゃで いちじかん かかります | Satu jam | Pukul satu | Satu hari | かかります menyatakan waktu yang diperlukan
+? Kamu ingin tahu lamanya perjalanan // Mana pertanyaan yang tepat? | | くうこうまで どのくらい かかりますか | くうこうまで いつ かかりますか | くうこうまで どこ かかりますか | どのくらい menanyakan lama atau besarnya biaya
+? Kata かかります juga bisa dipakai untuk apa? | ひこうきで ごまんえん かかります | Biaya | Jarak | Jumlah orang | ごまんえん berarti lima puluh ribu yen
+? Mana kalimat yang benar? | | バスで さんじゅっぷん かかります | バスで さんじゅっぷんに かかります | バスで さんじゅっぷんを かかります | Lama waktu tidak memakai partikel
+? Partikel mana yang tepat? | おおさかまで しんかんせん ＿ にじかんはん かかります | で | を | へ | Kendaraannya ditandai で
++ Dari rumah ke stasiun memakan waktu sepuluh menit | うち-から えき-まで じゅっぷん かかります | から untuk awal, まで untuk akhir
++ Naik pesawat perlu tujuh jam | ひこうき-で しちじかん かかります | Kendaraan + で
++ Sampai ke sekolah berapa lama? | がっこう-まで どのくらい かかります-か | どのくらい tanpa partikel
++ Naik mobil perlu dua jam | くるま-で にじかん かかります | Lamanya tepat sebelum かかります
++ Dari Tokyo ke Osaka biayanya berapa? | とうきょう-から おおさか-まで いくら かかります-か | いくら menanyakan biaya
+=== 12
+## b12p1 | でした
+kata: あめ; まつり; かんたん; やすみます; にぎやか; ひま; きれい; まち; しずか; せんしゅう; きょねん; きのう; しけん; おととい; へや; わたし; がくせい
+? Mana yang tepat? | きのうは あめ ＿ | でした | です | かったです | Kemarin sudah lewat, dan あめ kata benda
+? Apa arti kalimat ini? | おまつりは にぎやかでした | Festivalnya ramai | Festivalnya tidak ramai | Festivalnya akan ramai | でした menandai keadaan yang sudah lewat
+? Mana bentuk lampau negatif dari ひまです? | | ひまじゃ ありませんでした | ひまくなかったです | ひまでしたじゃ ありません | KS-na memakai じゃ ありませんでした
+? Mana jawaban yang tepat? | おとといは やすみでしたか | いいえ、やすみじゃ ありませんでした | いいえ、やすみじゃ ありません | いいえ、やすみくなかったです | Pertanyaannya lampau, jadi jawabannya juga lampau
+? Mana kalimat yang benar? | | シティさんは きょねん がくせいでした | シティさんは らいねん がくせいでした | シティさんは きょねん がくせいです | きょねん (tahun lalu) berpasangan dengan でした
++ Kemarin hujan | きのう-は あめ-でした | KB + でした
++ Kamarnya bersih | へや-は きれい-でした | KS-na + でした
++ Kemarin bukan hari libur | きのう-は やすみ-じゃ_ありませんでした | KB + じゃ ありませんでした
++ Kota itu dulu tenang | あの_まち-は しずか-でした | しずか termasuk KS-na
++ Kemarin saya tidak senggang | わたし-は きのう ひま-じゃ_ありませんでした | ひま + じゃ ありませんでした
+## b12p2 | かった
+kata: パーティー; てんき; りょこう; りょうり; さむい; たのしい; おもしろい; とても; いい; あまり; むずかしい; あつい; おいしい; どう; いそがしい; しゅくだい; せんしゅう; きのう
+? Mana bentuk lampau dari さむいです? | | さむかったです | さむいでした | さむくでした | い diganti かったです
+? Apa arti kalimat ini? | しけんは むずかしくなかったです | Ujiannya tidak sulit | Ujiannya sulit | Ujiannya tidak akan sulit | くなかったです adalah bentuk lampau negatif
+? Mana bentuk lampau dari いいです? | | よかったです | いかったです | いいでした | いい berubah menjadi よかったです
+? Mana jawaban yang tepat? | りょこうは たのしかったですか | はい、とても たのしかったです | はい、とても たのしいでした | はい、とても たのしくなかったです | はい berarti setuju, jadi memakai bentuk positif
+? Mana kalimat yang benar? | | せんしゅうは いそがしかったです | せんしゅうは いそがしいでした | せんしゅうは いそがしです | せんしゅう (minggu lalu) memakai bentuk lampau
++ Kemarin panas | きのう-は あつ-かった-です | あつい tanpa い, lalu かったです
++ Filmnya menarik | えいが-は おもしろ-かった-です | おもしろい tanpa い
++ Masakannya tidak enak | りょうり-は おいし-くなかった-です | おいしい tanpa い, lalu くなかったです
++ Cuacanya bagus | てんき-は よ-かった-です | いい menjadi よかった
++ Bagaimana perjalanannya? Menyenangkan | りょこう-は どう-でした-か // たのし-かった-です | どうでしたか menanyakan kesan yang sudah lewat
+## b12p3 | より
+kata: はやい; あたたかい; かるい; うえ; すき; りょうり; じょうず; おおきい; ふゆ; さむい; べんり; やすい; にぎやか; にく; さかな; ひこうき; でんしゃ; ことし
+? Mana yang lebih besar? | おおさかは きょうとより おおきいです | Osaka | Kyoto | Sama besar | Yang disebut sebelum は lebih besar // より menandai pembandingnya
+? Mana yang tepat? // Kereta lebih cepat daripada bus | でんしゃは バス ＿ はやいです | より | ほう | まで | Pembanding ditandai より
+? Apa arti kalimat ini? | きょうは きのうより さむいです | Hari ini lebih dingin daripada kemarin | Kemarin lebih dingin daripada hari ini | Hari ini sama dinginnya dengan kemarin | きのうより berarti dibandingkan kemarin
+? Budi 25 tahun dan Rama 20 tahun // Mana kalimat yang benar? | | ブディさんは ラマさんより としが うえです | ラマさんは ブディさんより としが うえです | ブディさんより ラマさんは としが うえです | としが うえ berarti lebih tua
+? Apa beda kata sifat setelah より? | この かばんは その かばんより かるいです | Tidak berubah bentuk | Harus diberi もっと | Berubah menjadi かるく | Dalam bahasa Jepang kata sifatnya tetap
++ Pesawat lebih cepat daripada Shinkansen | ひこうき-は しんかんせん-より はやい-です | Pembanding + より
++ Tas ini lebih murah daripada tas itu (dekat lawan bicara) | この_かばん-は その_かばん-より やすい-です | Kata sifat tidak berubah
++ Hari ini lebih hangat daripada kemarin | きょう-は きのう-より あたたかい-です | あたたかい berarti hangat
++ Tokyo lebih ramai daripada Kyoto | とうきょう-は きょうと-より にぎやか-です | KS-na langsung diikuti です
++ Siti lebih pandai memasak daripada saya | シティさん-は わたし-より りょうり-が_じょうず-です | りょうりが じょうず tetap memakai が
+## b12p4 | どちら
+kata: はやい; どちらも; コーヒー; こうちゃ; サッカー; やきゅう; すき; ひらがな; かたかな; おもしろい; はる; あき; べんり; むずかしい; おいしい; いそがしい; なつ; ふゆ
+? Kamu ingin tahu mana yang lebih disukai temanmu di antara dua minuman // Mana pertanyaan yang tepat? | | こうちゃと コーヒーと どちらが すきですか | こうちゃと コーヒーと どれが すきですか | こうちゃや コーヒーが なんですか | どちら untuk dua pilihan
+? Keduanya sama-sama kamu suka // Mana jawaban yang tepat? | さかなと にくと どちらが すきですか | どちらも すきです | どちらが すきです | どちらも すきじゃ ありません | どちらも berarti dua-duanya
+? Mana yang tepat? | バスと ちかてつ ＿ どちらが はやいですか | と | や | は | Kedua pilihan masing-masing diikuti と
+? Apa yang ditanyakan? | なつと ふゆと どちらが すきですか | Pilihan antara musim panas dan musim dingin | Musim apa sekarang | Musim yang paling lama | なつ berarti musim panas, ふゆ musim dingin
+? どちら juga dipakai untuk membandingkan apa? | ブディさんと ラマさんと どちらが せが たかいですか | Orang, tempat, dan benda | Hanya benda | Hanya tempat | Untuk perbandingan, どちら bisa dipakai bagi apa saja
++ Lebih suka teh atau kopi? | おちゃ-と_コーヒー-と どちら-が すき-です-か | Pilihan 1 と, pilihan 2 と
++ Lebih cepat bus atau kereta? | バス-と_でんしゃ-と どちら-が はやい-です-か | どちら diikuti が
++ Dua-duanya enak | どちら-も おいしい-です | どちら + も
++ Lebih sibuk hari ini atau besok? | きょう-と_あした-と どちら-が いそがしい-です-か | Waktu pun bisa dibandingkan
++ Lebih sulit hiragana atau katakana? | ひらがな-と_かたかな-と どちら-が むずかしい-です-か | Pertanyaan tetap diakhiri ですか
+## b12p5 | ほう
+kata: どちらも; かるい; うみ; はやい; わかい; サッカー; すき; おもしろい; あき; べんり; おいしい; たかい; さむい; やま; おちゃ; でんしゃ; ちかてつ; バス
+? Mana jawaban yang tepat? | うみと やまと どちらが すきですか | やまの ほうが すきです | やまより すきです | はい、やまが すきです | Pilihan dijawab dengan の ほうが
+? Apa arti kalimat ini? | くるまの ほうが べんりです | Mobil lebih praktis | Mobil kurang praktis | Mobil paling praktis | の ほうが menunjuk yang lebih unggul di antara dua
+? Mana yang tepat? | デウィさん ＿ ほうが わかいです | の | は | と | KB + の + ほうが
+? Berapa pilihan yang dibandingkan dengan ほうが? | | Dua | Tiga atau lebih | Satu | Untuk tiga atau lebih dipakai いちばん
+? Kalimat mana yang artinya sama? | バスと でんしゃと、でんしゃの ほうが はやいです | でんしゃは バスより はやいです | バスは でんしゃより はやいです | バスの ほうが はやいです | Kereta lebih cepat dalam kedua kalimat
++ Saya lebih suka teh | おちゃ-の_ほう-が すき-です | KB + の ほうが
++ Rama lebih tinggi | ラマさん-の_ほう-が せ-が_たかい-です | せが たかい berarti tinggi badannya
++ Hari ini lebih dingin | きょう-の_ほう-が さむい-です | Waktu + の ほうが
++ Kereta bawah tanah lebih praktis | ちかてつ-の_ほう-が べんり-です | KS-na + です
++ Yang ini lebih ringan | こちら-の_ほう-が かるい-です | こちら menunjuk pilihan di dekat pembicara
+## b12p6 | いちばん
+kata: いちばん; せかい; わかい; すし; クラス; みかん; なか; スポーツ; サッカー; すき; りょうり; うた; じょうず; おもしろい; たかい; あつい; にぎやか; さむい
+? Apa arti kalimat ini? | くだもので みかんが いちばん すきです | Di antara buah, saya paling suka jeruk | Saya lebih suka jeruk daripada apel | Saya suka semua buah | いちばん berarti paling
+? Partikel mana yang tepat? | クラス ＿ シティさんが いちばん せが たかいです | で | に | を | Kelompok yang dibandingkan ditandai で
+? Kamu ingin tahu orang yang paling muda di keluarga // Mana pertanyaan yang tepat? | | かぞくで だれが いちばん わかいですか | かぞくで どちらが いちばん わかいですか | かぞくで どこが いちばん わかいですか | Untuk orang dipakai だれ
+? Mana pertanyaan yang tepat untuk waktu? | | いちねんで いつが いちばん さむいですか | いちねんで だれが いちばん さむいですか | いちねんで どこが いちばん さむいですか | Untuk waktu dipakai いつ
+? Mana jawaban yang tepat? | スポーツで なにが いちばん おもしろいですか | サッカーが いちばん おもしろいです | サッカーの ほうが おもしろいです | はい、おもしろいです | Pertanyaan dengan いちばん dijawab dengan いちばん
++ Di Jepang, Gunung Fuji paling tinggi | にほん-で ふじさん-が いちばん たかい-です | いちばん tepat sebelum kata sifat
++ Di antara masakan Jepang, saya paling suka sushi | にほんりょうり-で すし-が いちばん すき-です | Kelompok + で
++ Siapa yang paling pandai menyanyi di kelas? | クラス-で だれ-が いちばん うた-が_じょうず-です-か | Kata tanya sebagai subjek diberi が
++ Bulan Agustus paling panas | はちがつ-が いちばん あつい-です | いちばん + あつい
++ Di dunia, kota mana yang paling ramai? | せかい-で どこ-が いちばん にぎやか-です-か | Untuk tempat dipakai どこ
+=== 13
+## b13p1 | ほしい
+kata: ほしい; もっと; いちばん; やすみます; じかん; あたらしい; おおきい; パソコン; なに; ともだち; たんじょうび; いま; うち; くつ; カメラ; くるま; とけい; わたし
+? Partikel mana yang tepat? | わたしは あたらしい くつ ＿ ほしいです | が | を | に | Benda yang diinginkan ditandai が
+? Apa arti kalimat ini? | いま なにも ほしくないです | Sekarang saya tidak ingin apa-apa | Sekarang saya ingin sesuatu | Apa yang kamu inginkan sekarang? | なにも + bentuk negatif
+? Mana bentuk negatif dari ほしいです? | | ほしくないです | ほしいじゃ ありません | ほしいくないです | ほしい berubah seperti KS-i
+? Mana jawaban yang tepat? | たんじょうびに なにが ほしいですか | とけいが ほしいです | とけいを ほしいです | はい、ほしいです | Pertanyaan なにが dijawab dengan benda + が
+? ほしい dipakai untuk apa? | | Menginginkan benda atau orang | Ingin melakukan kegiatan | Menginginkan izin | Untuk kegiatan dipakai たい
++ Saya ingin kamera baru | わたし-は あたらしい_カメラ-が ほしい-です | Benda + が ほしい
++ Sekarang kamu paling ingin apa? | いま なに-が いちばん ほしい-です-か | いちばん sebelum ほしい
++ Saya ingin waktu | わたし-は じかん-が ほしい-です | Waktu pun bisa menjadi hal yang diinginkan
++ Saya tidak ingin mobil | わたし-は くるま-が ほし-くない-です | ほしい tanpa い, lalu くない
++ Saya ingin teman orang Jepang | わたし-は にほんじん-の_ともだち-が ほしい-です | にほんじんの ともだち menjadi satu frasa
+## b13p2 | たい
+kata: どこか; すし; やすみます; コーヒー; もの; つめたい; なつ; たべます; なに; のみます; かいます; あいます; いきます; ひとりで; らいねん; きょう; にちようび; どこ
+? Mana bentuk たい dari のみます? | | のみたいです | のみますたいです | のむたいです | ます diganti たいです
+? Apa arti kalimat ini? | らいねん にほんへ いきたいです | Tahun depan saya ingin pergi ke Jepang | Tahun depan saya pasti pergi ke Jepang | Tahun lalu saya ingin ke Jepang | たい menyatakan keinginan
+? Mana bentuk negatif dari たべたいです? | | たべたくないです | たべたいじゃ ありません | たべませんたいです | たい berubah seperti KS-i
+? Kamu lelah dan tidak ingin keluar // Mana jawaban yang tepat? | どこかへ いきたいですか | いいえ、どこへも いきたくないです | いいえ、どこかへ いきたいです | はい、どこへも いきたくないです | どこへも + bentuk negatif
+? Kamu ingin bertanya sopan kepada atasan tentang minuman // Mana yang lebih baik? | | コーヒーは いかがですか | コーヒーが のみたいですか | コーヒーが ほしいですか | たいですか dan ほしいですか terasa terlalu langsung untuk atasan
++ Saya ingin makan sushi | わたし-は すし-が たべたい-です | Objeknya boleh memakai が atau を
++ Hari Minggu saya ingin istirahat | わたし-は にちようび-に やすみたい-です | やすみます menjadi やすみたい
++ Kamu ingin membeli apa? | なに-を かいたい-です-か | かいます menjadi かいたい
++ Saya tidak ingin pergi sendirian | わたし-は ひとりで いき-たくない-です | たい menjadi たくない
++ Saya ingin bertemu Siti | わたし-は シティさん-に あいたい-です | あいます memakai に, jadi に tetap
+## b13p3 | に
+kata: あそびます; としょかん; むかえます; さくら; レストラン; かります; かいます; ひるごはん; たべます; なに; たまご; あいます; いきます; ふね; かえります; ともだち; えき; スーパー
+? Untuk apa Dewi pergi ke supermarket? | デウィさんは スーパーへ たまごを かいに いきます | Membeli telur | Menjual telur | Makan telur | Tujuan kegiatannya たまごを かいに
+? Mana yang tepat? | ともだちに ＿ いきます | あいに | あいますに | あうに | Bentuk ます tanpa ます + に
+? Mana kalimat yang benar? | | レストランへ ひるごはんを たべに いきます | レストランへ ひるごはんを たべますに いきます | レストランを ひるごはんに たべ いきます | Tempat + へ, lalu kegiatan + に いきます
+? Mana jawaban yang tepat? | にほんへ なにを しに きましたか | にほんごを べんきょうしに きました | ひこうきで きました | せんげつ きました | なにを しに menanyakan tujuan datang
+? Kata kerja apa yang biasa dipakai setelah に pada pola ini? | | いきます、きます、かえります | たべます、のみます | あります、います | Polanya dipakai dengan kata kerja perpindahan
++ Saya pergi ke Kyoto untuk melihat bunga sakura | わたし-は きょうと-へ さくら-を_み-に いきます | みます menjadi み + に
++ Rama pulang untuk makan siang | ラマさん-は うち-へ ひるごはん-を_たべ-に かえります | たべます menjadi たべ + に
++ Saya pergi ke perpustakaan untuk meminjam buku | わたし-は としょかん-へ ほん-を_かり-に いきます | かります menjadi かり + に
++ Kamu datang ke sini untuk apa? | ここ-へ なに-を_し-に きました-か | します menjadi し + に
++ Andi pergi ke stasiun untuk menjemput teman | アンディさん-は えき-へ ともだち-を_むかえ-に いきます | むかえます menjadi むかえ + に
+## b13p4 | に
+kata: つり; さんぽします; かいものします; こうじょう; うみ; こうえん; りょこう; レストラン; かいます; いっしょに; スーパー; いきます; らいげつ; にちようび; かいぎ; デパート; にほん; わたし
+? Untuk apa Budi pergi ke Tokyo? | ブディさんは とうきょうへ かいぎに いきます | Rapat | Belanja | Jalan-jalan | かいぎ (rapat) langsung diikuti に
+? Mana yang tepat? | デパートへ かいもの ＿ いきます | に | を | で | Kata benda kegiatan + に いきます
+? Kalimat mana yang artinya sama? | こうえんへ さんぽに いきます | こうえんへ さんぽしに いきます | こうえんで さんぽしました | こうえんから さんぽに きます | さんぽに dan さんぽしに sama-sama berarti untuk berjalan-jalan
+? Kata mana yang bisa mengisi pola ini? | うみへ ＿ に いきます | つり | うみ | さかな | つり (memancing) adalah nama kegiatan
+? Apa arti kalimat ini? | いっしょに しょくじに いきませんか | Mau pergi makan bersama? | Sudah makan bersama? | Kita tidak pergi makan bersama | しょくじ berarti makan sebagai kegiatan, dan ませんか mengajak
++ Saya pergi ke Osaka untuk berbelanja | わたし-は おおさか-へ かいもの-に いきます | かいもの + に
++ Hari Minggu saya pergi memancing | わたし-は にちようび-に つり-に いきます | つり + に いきます
++ Dewi pergi ke Jepang untuk belajar (kuliah) | デウィさん-は にほん-へ りゅうがく-に いきます | りゅうがく berarti belajar di luar negeri
++ Mau jalan-jalan ke taman? | こうえん-へ さんぽ-に いきません-か | ませんか untuk mengajak
++ Bulan depan saya pergi berwisata ke Kyoto | わたし-は らいげつ きょうと-へ りょこう-に いきます | らいげつ tanpa に
+## b13p5 | か
+kata: どこか; なにか; のど; おなか; すきます; やすみます; はこ; なか; もの; ふゆ; つめたい; なつ; のみます; たべます; かいます; いきます; にちようび; どこ
+? Mana yang berarti "ke suatu tempat"? | | どこかへ | どこへも | どこへ | どこか berarti suatu tempat
+? Temanmu mengajak minum sesuatu // Mana kalimat yang tepat? | のどが かわきましたね // ＿ のみませんか | なにか | なにも | なにが | なにか berarti sesuatu, dan jenisnya belum ditentukan
+? Mana jawaban yang tepat? | なつやすみに どこか いきましたか | はい、きょうとへ いきました | はい、どこへも いきました | きょうとは どこですか | Pertanyaan dengan どこか dijawab はい atau いいえ dulu
+? Apa beda kedua pertanyaan ini? // なにを たべましたか // なにか たべましたか | | Yang pertama menanyakan makanannya, yang kedua menanyakan sudah makan sesuatu atau belum | Yang pertama lebih sopan | Tidak ada bedanya | なにか dijawab dengan はい atau いいえ
+? Kamu di rumah saja saat liburan // Mana jawaban yang tepat? | やすみに どこかへ いきましたか | いいえ、どこへも いきませんでした | いいえ、どこかへ いきました | はい、どこへも いきません | どこへも dengan bentuk negatif berarti tidak ke mana pun
++ Mau makan sesuatu? | なにか たべません-か | なにか di depan kata kerja
++ Hari Minggu kamu pergi ke suatu tempat? | にちようび-に どこか-へ いきました-か | どこか + へ
++ Saya ingin minum sesuatu yang dingin | なにか つめたい_もの-が のみたい-です | つめたい もの berarti sesuatu yang dingin
++ Musim panas saya ingin pergi ke suatu tempat | わたし-は なつ どこか-へ いきたい-です | どこか untuk tempat yang belum ditentukan
++ Kamu sudah membeli sesuatu? | なにか かいました-か | Jawabannya はい atau いいえ

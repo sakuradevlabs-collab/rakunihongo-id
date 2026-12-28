@@ -1,0 +1,219 @@
+=== 5
+## b5p1 | へ
+kata: がっこう; いきます; ともだち; かえります; らいねん; あした; きのう; としょかん; ぎんこう; うち; どこ; わたし; にほん; インドネシア
+? Partikel mana yang tepat? | わたしは としょかん ＿ いきます | へ | と | の | Tempat tujuan ditandai へ
+? Sebagai partikel, へ dibaca seperti apa? | うちへ かえります | え | へ | は | へ dibaca え saat menjadi partikel
+? Apa arti kalimat ini? | ともだちが インドネシアへ きました | Teman saya datang ke Indonesia | Teman saya pulang ke Indonesia | Teman saya pergi dari Indonesia | きました adalah bentuk lampau dari きます (datang)
+? Kamu selesai bekerja dan menuju rumahmu sendiri // Kata kerja mana yang tepat? | ごじに うちへ ＿ | かえります | いきます | きます | かえります dipakai untuk pulang ke rumah atau negara asal
+? Mana jawaban yang tepat? | あした どこへ いきますか | ぎんこうへ いきます | はい、いきます | ぎんこうに やすみます | どこへ menanyakan tujuan, jadi jawab dengan nama tempat
++ Besok saya pergi ke Tokyo | わたし-は あした とうきょう-へ いきます | Tujuan + へ tepat sebelum kata kerja
++ Siti pulang pukul enam | シティさん-は ろくじ-に うち-へ かえります | Jam memakai に, tujuan memakai へ
++ Kemarin Andi datang ke sekolah | アンディさん-は きのう がっこう-へ きました | きのう berpasangan dengan きました
++ Kamu mau pergi ke mana? | どこ-へ いきます-か | どこ + へ
++ Tahun depan saya pulang ke Indonesia | わたし-は らいねん インドネシア-へ かえります | らいねん tidak memakai に
+## b5p2 | も
+kata: いきます; なに; たべます; きのう; けさ; にちようび; どようび; あした; どこ; だれ; わたし
+? Apa arti kalimat ini? | あした どこへも いきません | Besok saya tidak pergi ke mana pun | Besok saya pergi ke mana saja | Besok saya mau pergi ke mana? | どこへも dengan bentuk negatif berarti tidak ke mana pun
+? Mana yang tepat? | けさ なにも ＿ | たべませんでした | たべました | たべます | なにも diikuti bentuk negatif, dan けさ sudah lewat
+? Mana cara yang benar untuk "tidak ada siapa pun yang datang"? | | だれも きませんでした | だれが きませんでした | だれも きました | だれ + も + bentuk negatif
+? Kamu di rumah saja sepanjang hari Minggu // Mana jawaban yang tepat? | にちようび どこへ いきましたか | どこへも いきませんでした | どこへ いきませんでした | どこへも いきました | どこへも berpasangan dengan bentuk negatif lampau
+? Partikel apa yang hilang ketika なに bertemu も? | なにを たべますか // なにも たべません | を | へ | に | を hilang, sedangkan へ pada どこへも tetap ada
++ Kemarin saya tidak pergi ke mana pun | わたし-は きのう どこ-へ-も いきませんでした | へ ada sebelum も
++ Tadi pagi Budi tidak makan apa pun | ブディさん-は けさ なに-も たべませんでした | なに + も tanpa を
++ Tidak ada siapa pun yang datang | だれ-も きませんでした | だれも menjadi subjek
++ Hari Sabtu saya tidak ke mana-mana | わたし-は どようび どこ-へ-も いきません | Rencana memakai ません
++ Besok saya tidak melakukan apa pun | わたし-は あした なに-も しません | します menjadi しません
+## b5p3 | で
+kata: バス; いきます; でんしゃ; がっこう; ひこうき; かえります; タクシー; えき; あるいて; しんかんせん; ちかてつ; じてんしゃ; うち; かいしゃ; なん; インドネシア; わたし
+? Naik apa Dewi ke kantor? | デウィさんは ちかてつで かいしゃへ いきます | Kereta bawah tanah | Bus | Taksi | ちかてつ berarti kereta bawah tanah
+? Partikel mana yang tepat? | じてんしゃ ＿ がっこうへ いきます | で | を | に | Alat transportasi ditandai で
+? Mana cara yang benar untuk "berjalan kaki ke stasiun"? | | あるいて えきへ いきます | あるいてで えきへ いきます | あるきで えきを いきます | あるいて dipakai tanpa で
+? Kamu ingin tahu kendaraan yang dipakai temanmu // Mana pertanyaan yang tepat? | | なんで きょうとへ いきますか | なにを きょうとへ いきますか | どこで きょうとへ いきますか | なんで berarti naik apa
+? Mana jawaban yang tepat? | なんで きましたか | タクシーで きました | えきへ きました | ともだちと きました | Yang ditanyakan kendaraannya
++ Saya ke kantor naik bus | わたし-は バス-で かいしゃ-へ いきます | Kendaraan memakai で, tujuan memakai へ
++ Andi pulang naik taksi | アンディさん-は タクシー-で かえりました | かえりました bentuk lampau dari かえります
++ Kamu ke Osaka naik apa? | なん-で おおさか-へ いきます-か | なん + で menanyakan kendaraan
++ Saya pulang dengan berjalan kaki | わたし-は あるいて うち-へ かえります | あるいて tidak memakai で
++ Siti pergi ke Kyoto naik Shinkansen | シティさん-は しんかんせん-で きょうと-へ いきます | しんかんせん + で
+## b5p4 | と
+kata: ともだち; がっこう; いきます; かぞく; かれ; かえります; ひとりで; でんしゃ; えき; きのう; としょかん; びじゅつかん; うち; にほん; だれ; わたし
+? Dengan siapa Rama pergi? | ラマさんは かぞくと びじゅつかんへ いきました | Keluarganya | Temannya | Sendirian | と setelah かぞく berarti bersama keluarga
+? Partikel mana yang tepat? | ともだち ＿ えきへ いきます | と | で | へ | Orang yang menemani ditandai と
+? Mana cara yang benar untuk "pergi sendirian"? | | ひとりで いきます | ひとりと いきます | ひとりを いきます | ひとりで adalah bentuk yang tetap
+? Kamu ingin tahu siapa yang menemani temanmu // Mana pertanyaan yang tepat? | | だれと いきますか | だれが いきますか | だれの いきますか | だれと berarti dengan siapa // だれが berarti siapa yang pergi
+? Apa fungsi と di kalimat ini? | デウィさんと がっこうへ いきます | Menyebut teman seperjalanan | Menggabungkan dua tempat | Menyebut kendaraan | と setelah nama orang dan diikuti kata kerja berarti bersama
++ Saya pergi ke Jepang bersama keluarga | わたし-は かぞく-と にほん-へ いきます | Orang + と
++ Kamu pulang dengan siapa? | だれ-と かえります-か | だれ + と
++ Andi datang ke Tokyo sendirian | アンディさん-は ひとりで とうきょう-へ きました | ひとりで tanpa と
++ Kemarin saya ke perpustakaan bersama teman | わたし-は きのう ともだち-と としょかん-へ いきました | Tujuan tetap ditandai へ
++ Siti pulang bersama Budi naik kereta | シティさん-は ブディさん-と でんしゃ-で かえります | と untuk orang, で untuk kendaraan
+## b5p5 | いつ
+kata: いつ; いきます; かえります; たんじょうび; せんげつ; らいしゅう; しけん; かいぎ; なんじ; にほん; インドネシア
+? Mana kalimat yang benar? | | いつ かえりますか | いつに かえりますか | いつへ かえりますか | いつ tidak memakai に
+? Mana jawaban yang tepat? | いつ にほんへ きましたか | せんげつ きました | とうきょうへ きました | ひこうきで きました | いつ menanyakan waktu, dan せんげつ berarti bulan lalu
+? Kamu ingin tahu jam kedatangan yang tepat // Mana pertanyaan yang lebih cocok? | | なんじに きますか | いつに きますか | なんで きますか | Untuk jam dipakai なんじに
+? Apa arti pertanyaan ini? | たんじょうびは いつですか | Kapan ulang tahunmu? | Berapa umurmu? | Di mana kamu lahir? | いつ juga bisa langsung diikuti ですか
+? Mana pertanyaan yang cocok untuk jawaban ini? | らいしゅう いきます | いつ いきますか | どこへ いきますか | だれと いきますか | らいしゅう (minggu depan) menjawab いつ
++ Kapan kamu pergi ke Jepang? | いつ にほん-へ いきます-か | いつ di depan tanpa partikel
++ Ujiannya kapan? | しけん-は いつ-です-か | いつ langsung diikuti ですか
++ Kapan Dewi pulang? | デウィさん-は いつ かえります-か | Orangnya menjadi topik
++ Kapan kamu datang ke Tokyo? (sudah datang) | いつ とうきょう-へ きました-か | Sudah terjadi, jadi きました
++ Rapatnya kapan? | かいぎ-は いつ-です-か | Topik + いつ + ですか
+## b5p6 | よ
+kata: でんしゃ; いきます; バス; もう; あした; やすみます; ぎんこう; おわります; トイレ; そこ; あそこ
+? Temanmu tidak tahu bahwa besok libur // Mana kalimat yang tepat untuk memberi tahu? | | あしたは やすみですよ | あしたは やすみですか | あしたは やすみじゃ ありませんか | よ menandai informasi baru bagi lawan bicara
+? Apa bedanya よ dan ね? | | よ memberi tahu, ね meminta persetujuan | よ bertanya, ね menjawab | Tidak ada bedanya | よ untuk hal yang belum diketahui, ね untuk hal yang sama-sama diketahui
+? Temanmu hampir naik bus yang salah // Mana kalimat yang membantu? | | この バスは おおさかへ いきませんよ | この バスは おおさかへ いきますね | おおさかは どこですか | よ memberi tahu bahwa bus itu tidak ke Osaka
+? Di mana よ diletakkan? | | Di akhir kalimat | Setelah topik | Di awal kalimat | Sama seperti ね, よ menutup kalimat
+? Mana jawaban yang tepat? | この でんしゃは こうべへ いきますか | いいえ、いきませんよ // つぎの でんしゃですよ | はい、いきませんよ | いいえ、いきますよ | いいえ berpasangan dengan bentuk negatif
++ Kereta ini ke Kyoto, lho | この_でんしゃ-は きょうと-へ いきます-よ | よ di akhir, setelah kata kerja
++ Bus berikutnya pukul sepuluh, lho | つぎ-の_バス-は じゅうじ-です-よ | つぎの berarti berikutnya
++ Toiletnya di sana, lho | トイレ-は あそこ-です-よ | です + よ
++ Bank sudah tutup, lho (sudah selesai) | ぎんこう-は もう おわりました-よ | もう berarti sudah
++ Besok bukan hari libur, lho | あした-は やすみ-じゃ_ありません-よ | よ juga dipakai pada kalimat negatif
+## b5p7 | にち
+kata: たんじょうび; なんがつ; なんにち; みっか; はつか; ようか; いつか; とおか; ついたち; しけん; やすみます; きょう; わたし
+? Tanggal berapa ulang tahunnya? | たんじょうびは しがつ みっかです | 3 April | 4 Maret | 3 Mei | しがつ berarti April dan みっか tanggal 3
+? Bagaimana tanggal 1 dibaca? | | ついたち | いちにち | ひとつ | Tanggal 1 punya bacaan khusus // いちにち berarti satu hari
+? Bagaimana bulan September dibaca? | | くがつ | きゅうがつ | ここのがつ | Untuk bulan, angka sembilan dibaca く
+? Kamu ingin tahu tanggal ulang tahun temanmu // Mana pertanyaan yang tepat? | | たんじょうびは なんがつ なんにちですか | たんじょうびは なんじですか | たんじょうびは なんようびですか | なんがつ なんにち menanyakan bulan dan tanggal
+? Mana yang disebut lebih dulu dalam bahasa Jepang? | | Bulan | Tanggal | Hari | Urutannya bulan lalu tanggal, kebalikan dari bahasa Indonesia
++ Ulang tahun saya 5 Mei | わたし-の_たんじょうび-は ごがつ_いつか-です | Bulan disebut dulu, baru tanggal
++ Hari ini tanggal berapa bulan apa? | きょう-は なんがつ_なんにち-です-か | なんがつ dulu, lalu なんにち
++ Ujiannya 20 Juli | しけん-は しちがつ_はつか-です | はつか adalah bacaan khusus tanggal 20
++ Liburnya mulai 1 Agustus | やすみ-は はちがつ_ついたち-から-です | から menandai awal
++ Ulang tahun Siti tanggal 10 Oktober | シティさん-の_たんじょうび-は じゅうがつ_とおか-です | とおか berarti tanggal 10
+=== 6
+## b6p1 | を
+kata: ごはん; たべます; みず; のみます; よみます; てがみ; かきます; みます; おちゃ; にく; パン; きのう; えいが; まいあさ; けさ; ほん; しんぶん; コーヒー
+? Partikel mana yang tepat? | わたしは パン ＿ たべます | を | へ | と | Yang dimakan ditandai を
+? Apa arti kalimat ini? | けさ しんぶんを よみました | Tadi pagi saya membaca koran | Tadi pagi saya membeli koran | Setiap pagi saya membaca koran | よみました adalah bentuk lampau dari よみます
+? Kata kerja mana yang cocok? | コーヒーを ＿ | のみます | たべます | よみます | Minuman dipasangkan dengan のみます
+? Bagaimana を dibaca? | みずを のみます | お | わ | え | を dibaca sama seperti お
+? Mana kalimat yang benar? | | デウィさんは えいがを みます | デウィさんを えいがは みます | えいがは デウィさんを みます | Pelaku ditandai は, yang ditonton ditandai を
++ Saya minum teh | わたし-は おちゃ-を のみます | Objek + を + kata kerja
++ Setiap pagi Budi membaca koran | ブディさん-は まいあさ しんぶん-を よみます | まいあさ tanpa partikel
++ Kemarin saya menulis surat | わたし-は きのう てがみ-を かきました | かきました bentuk lampau dari かきます
++ Siti tidak makan daging | シティさん-は にく-を たべません | Bentuk negatifnya たべません
++ Apakah kamu minum kopi? | コーヒー-を のみます-か | Kalimat berita ditambah か
+## b6p2 | します
+kata: サッカー; テニス; しゅくだい; かいぎ; まいあさ; にちようび; きのう; ばん; あした; まいにち; どようび; まいばん; べんきょうします; そう; わたし
+? Apa arti kalimat ini? | どようびに サッカーを します | Hari Sabtu saya bermain sepak bola | Hari Sabtu saya menonton sepak bola | Hari Sabtu saya membeli bola | サッカーを します berarti bermain sepak bola
+? Mana yang tepat? | まいばん しゅくだいを ＿ | します | たべます | いきます | Mengerjakan PR memakai します
+? Mana jawaban yang tepat? | きのう テニスを しましたか | いいえ、しませんでした | いいえ、しますでした | はい、テニスです | Pertanyaannya lampau, jadi negatifnya しませんでした
+? Kata します pada kalimat ini berarti apa? | あした かいぎを します | Mengadakan | Membeli | Membaca | Dengan かいぎ (rapat), します berarti mengadakan
+? Mana yang berarti "belajar"? | | べんきょうします | テニスを します | はたらきます | Sebagian kata kegiatan langsung menyatu dengan します
++ Hari Minggu saya bermain tenis | わたし-は にちようび-に テニス-を します | Olahraga + を します
++ Andi mengerjakan PR tadi malam | アンディさん-は きのう-の_ばん しゅくだい-を しました | しました bentuk lampau dari します
++ Besok kami mengadakan rapat | あした かいぎ-を します | かいぎ + を します
++ Saya tidak bermain sepak bola | わたし-は サッカー-を しません | します menjadi しません
++ Apakah Rama bermain tenis setiap hari? | ラマさん-は まいにち テニス-を します-か | Kalimat berita ditambah か
+## b6p3 | なに
+kata: なに; たべます; のみます; よみます; かいます; みます; おちゃ; にちようび; けさ; あした; どようび; きのう; ほん
+? Mana jawaban yang tepat? | なにを のみますか | おちゃを のみます | はい、のみます | レストランで のみます | なに menanyakan bendanya
+? Kamu ingin tahu kegiatan temanmu hari Minggu // Mana pertanyaan yang tepat? | | にちようびに なにを しますか | にちようびに どこを しますか | にちようびに だれを しますか | なにを しますか berarti melakukan apa
+? Bagaimana kata tanya "apa" dibaca di kalimat ini? | ＿ を たべますか | なに | なん | なの | Sebelum を dibaca なに // Sebelum です dibaca なん
+? Mana pertanyaan untuk jawaban ini? | ほんを かいました | なにを かいましたか | どこで かいましたか | いつ かいましたか | ほん (buku) menjawab なに
+? Hari Sabtu kamu di rumah dan tidak ada kegiatan // Mana jawaban yang tepat? | どようびに なにを しましたか | なにも しませんでした | なにを しませんでした | なにも しました | なにも berpasangan dengan bentuk negatif
++ Kamu makan apa? | なに-を たべます-か | なに + を
++ Tadi pagi kamu minum apa? | けさ なに-を のみました-か | けさ berpasangan dengan bentuk lampau
++ Besok Dewi mau membeli apa? | デウィさん-は あした なに-を かいます-か | なに menempati tempat objek
++ Apa kegiatanmu hari Sabtu? | どようび-に なに-を します-か | なにを します berarti melakukan apa
++ Kemarin kamu menonton apa? | きのう なに-を みました-か | みました bentuk lampau dari みます
+## b6p4 | で
+kata: かいます; ひるごはん; たべます; みます; のみます; よみます; あいます; えき; いきます; ともだち; としょかん; べんきょうします; きのう; えいが; しょくどう; うち; どこ; しんぶん
+? Partikel mana yang tepat? | としょかん ＿ ほんを よみます | で | へ | を | Tempat kegiatan ditandai で
+? Partikel mana yang tepat? | としょかん ＿ いきます | へ | で | を | いきます menyatakan perpindahan, jadi tujuannya ditandai へ
+? Di mana Siti makan siang? | シティさんは しょくどうで ひるごはんを たべます | Di kantin | Di rumah | Di restoran | しょくどう berarti kantin
+? Kamu ingin tahu tempat temanmu membeli kamera // Mana pertanyaan yang tepat? | | どこで その カメラを かいましたか | どこへ その カメラを かいましたか | どこの その カメラを かいましたか | Membeli adalah kegiatan, jadi tempatnya memakai で
+? Apa arti で di kalimat ini? | えきで ともだちに あいます | Di (tempat kegiatan) | Dengan (alat) | Dari (asal) | Kegiatan bertemu berlangsung di stasiun
++ Saya belajar di rumah | わたし-は うち-で べんきょうします | Tempat + で + kegiatan
++ Budi membeli koran di stasiun | ブディさん-は えき-で しんぶん-を かいます | で untuk tempat, を untuk benda
++ Kamu makan siang di mana? | どこ-で ひるごはん-を たべます-か | どこ + で
++ Kemarin saya menonton film di Tokyo | わたし-は きのう とうきょう-で えいが-を みました | Menonton adalah kegiatan, jadi pakai で
++ Dewi minum kopi di kantin | デウィさん-は しょくどう-で コーヒー-を のみます | Pelaku は, tempat で, objek を
+## b6p5 | ませんか
+kata: いっしょに; おちゃ; のみます; ひるごはん; たべます; みます; テニス; いいですね; ちょっと; いきます; えいが; にちようび; あした; しょくどう; すみません; コーヒー
+? Apa maksud kalimat ini? | いっしょに おちゃを のみませんか | Mengajak minum teh bersama | Menyatakan tidak minum teh | Menanyakan apakah lawan bicara tidak suka teh | ませんか dengan いっしょに adalah ajakan
+? Kamu diajak dan setuju // Mana jawaban yang tepat? | いっしょに えいがを みませんか | ええ、いいですね | いいえ、みません | はい、みませんでした | ええ、いいですね menerima ajakan dengan ramah
+? Kamu diajak tetapi tidak bisa // Mana penolakan yang halus? | にちようびに テニスを しませんか | すみません、にちようびは ちょっと… | いいえ、しません | テニスは なんですか | ちょっと… menolak tanpa berkata "tidak" secara langsung
+? Mana ajakan yang benar dari たべます? | | たべませんか | たべましたか | たべますでしたか | ます diganti ませんか
+? Mana yang tepat untuk mengajak ke Kyoto? | | いっしょに きょうとへ いきませんか | いっしょに きょうとへ いきません | きょうとへ いきませんでしたか | Tanpa か, kalimatnya hanya menyatakan tidak pergi
++ Mau makan siang bersama? | いっしょに ひるごはん-を たべません-か | ません + か menjadi ajakan
++ Mau ke Osaka bersama? | いっしょに おおさか-へ いきません-か | Tujuan + へ
++ Mau minum kopi bersama di kantin? | いっしょに しょくどう-で コーヒー-を のみません-か | Tempat kegiatan ditandai で
++ Besok mau main tenis bersama? | あした いっしょに テニス-を しません-か | します menjadi しませんか
++ Ya, ide bagus | ええ、 いい-です-ね | Jawaban ramah untuk menerima ajakan
+## b6p6 | ましょう
+kata: ちょっと; あいます; いっしょに; たべます; みます; つかれました; かえります; いきます; えき; やすみます; にちようび; えいが; レストラン
+? Apa arti kalimat ini? | ごじに あいましょう | Ayo bertemu pukul lima | Kita bertemu pukul lima kemarin | Apakah kita bertemu pukul lima? | ましょう menyatakan ajakan yang sudah pasti
+? Temanmu mengajak dan kamu setuju // Mana jawaban yang tepat? | いっしょに いきませんか | ええ、いきましょう | ええ、いきませんか | いいえ、いきましょう | ましょう menerima ajakan
+? Mana bentuk ajakan dari やすみます? | | やすみましょう | やすみませんしょう | やすみますしょう | ます diganti ましょう
+? Kapan ましょう lebih cocok daripada ませんか? | | Saat lawan bicara sudah setuju | Saat pertama kali mengajak atasan | Saat menolak ajakan | ませんか lebih halus karena masih memberi pilihan
+? Mana yang tepat? | ちょっと つかれましたね // ＿ | やすみましょう | やすみませんでした | はたらきました | Lawan bicara tampak lelah, jadi ajakan beristirahat paling cocok
++ Ayo istirahat sebentar | ちょっと やすみましょう | ちょっと di depan kata kerja
++ Ayo pulang bersama | いっしょに かえりましょう | かえります menjadi かえりましょう
++ Ayo makan di restoran | レストラン-で たべましょう | Tempat kegiatan ditandai で
++ Ayo bertemu di stasiun pukul tujuh | しちじ-に えき-で あいましょう | Jam に, tempat で
++ Ayo menonton film hari Minggu | にちようび-に えいが-を みましょう | みます menjadi みましょう
+=== 7
+## b7p1 | で
+kata: はし; パソコン; はさみ; かみ; きります; スプーン; たべます; かきます; レポート; てがみ; にく; ごはん; にほんご; えんぴつ; なん; えいご; ボールペン; わたし
+? Apa arti で di kalimat ini? | はさみで かみを きります | Dengan (alat) | Di (tempat) | Naik (kendaraan) | はさみ (gunting) adalah alat untuk memotong
+? Mana yang tepat? | はし ＿ ごはんを たべます | で | を | に | Alat makan ditandai で
+? Kamu ingin tahu alat yang dipakai // Mana pertanyaan yang tepat? | | なんで たべますか | なにを たべますか | どこで たべますか | なんで menanyakan alat atau cara
+? Bagaimana mengatakan "menulis dalam bahasa Jepang"? | | にほんごで かきます | にほんごを で かきます | にほんごへ かきます | Bahasa dianggap sarana, jadi ditandai で
+? Mana jawaban yang tepat? | なんで てがみを かきましたか | ボールペンで かきました | うちで かきました | ともだちに かきました | Yang ditanyakan alatnya
++ Saya menulis dengan pensil | わたし-は えんぴつ-で かきます | Alat + で
++ Andi makan dengan sendok | アンディさん-は スプーン-で たべます | スプーン + で
++ Siti menulis laporan dengan komputer | シティさん-は パソコン-で レポート-を かきます | で untuk alat, を untuk hasil tulisannya
++ Kamu memotong daging dengan apa? | なん-で にく-を きります-か | なん + で
++ Saya menulis surat dalam bahasa Inggris | わたし-は えいご-で てがみ-を かきました | Bahasa + で
+## b7p2 | ごで
+kata: はな; さくら; りんご; にほんご; なん; えいご; これ; それ; あれ; ノート; かさ; インドネシア
+? Kamu belum tahu sebutan benda di tanganmu dalam bahasa Jepang // Mana pertanyaan yang tepat? | | これは にほんごで なんですか | これは にほんごの なんですか | これは だれの にほんごですか | Bahasa + で なんですか menanyakan sebutannya
+? Mana jawaban yang tepat? | 「さくら」は インドネシアごで なんですか | 「ブンガ サクラ」です | はい、さくらです | にほんごです | Jawabannya kata dalam bahasa yang ditanyakan
+? Partikel mana yang tepat? | 「ありがとう」は えいご ＿ なんですか | で | を | と | Bahasa yang dipakai ditandai で
+? Apa yang ditanyakan? | 「ノート」は インドネシアごで なんですか | Arti kata ノート dalam bahasa Indonesia | Harga buku catatan di Indonesia | Pemilik buku catatan | インドネシアごで berarti dalam bahasa Indonesia
+? Apa guna tanda 「 」 di kalimat ini? | 「かさ」は えいごで なんですか | Menandai kata yang sedang dibahas | Menandai pertanyaan | Menandai nama orang | Fungsinya sama seperti tanda kutip
++ Ini disebut apa dalam bahasa Jepang? | これ-は にほんご-で なん-です-か | Bahasa + で, lalu なんですか
++ Apa bahasa Inggrisnya "はな"? | 「はな」-は えいご-で なん-です-か | Kata yang ditanyakan menjadi topik
++ Itu disebut apa dalam bahasa Indonesia? (dekat lawan bicara) | それ-は インドネシアご-で なん-です-か | それ menunjuk benda di dekat lawan bicara
++ Apa bahasa Jepangnya "サンキュー"? | 「サンキュー」-は にほんご-で なん-です-か | にほんごで berarti dalam bahasa Jepang
++ Yang di sana itu disebut apa dalam bahasa Jepang? | あれ-は にほんご-で なん-です-か | あれ menunjuk benda yang jauh
+## b7p3 | に
+kata: はな; あげます; かします; おしえます; おくります; はは; かけます; プレゼント; ちち; おかね; てがみ; ともだち; じてんしゃ; でんわ; じしょ; にほんご; えいご; かさ
+? Siapa yang menerima bunga? | わたしは シティさんに はなを あげました | Siti | Saya | Tidak disebutkan | Penerima ditandai に
+? Partikel mana yang tepat? | ともだち ＿ じしょを かします | に | を | へは | Orang yang dipinjami ditandai に, bendanya ditandai を
+? Apa arti kalimat ini? | たなかさんは がくせいに にほんごを おしえます | Pak Tanaka mengajarkan bahasa Jepang kepada murid | Murid mengajarkan bahasa Jepang kepada Pak Tanaka | Pak Tanaka belajar bahasa Jepang dari murid | おしえます berarti mengajarkan, dan yang diajar ditandai に
+? Kata kerja mana yang tepat? // Kamu meminjamkan payungmu kepada Budi | わたしは ブディさんに かさを ＿ | かします | かります | もらいます | かします berarti meminjamkan // かります berarti meminjam
+? Kamu ingin tahu penerima hadiah // Mana pertanyaan yang tepat? | | だれに プレゼントを あげましたか | だれが プレゼントを あげましたか | なにを あげましたか | だれに menanyakan penerimanya
++ Saya memberi Dewi hadiah | わたし-は デウィさん-に プレゼント-を あげました | Penerima に, benda を
++ Saya menelepon teman | わたし-は ともだち-に でんわ-を かけます | でんわを かけます berarti menelepon
++ Bu Yamada mengajarkan bahasa Inggris kepada Rama | やまださん-は ラマさん-に えいご-を おしえます | Yang diajar ditandai に
++ Saya mengirim uang kepada ayah | わたし-は ちち-に おかね-を おくりました | ちち berarti ayah saya
++ Kepada siapa kamu meminjamkan sepeda? | だれ-に じてんしゃ-を かしました-か | だれ + に
+## b7p4 | から
+kata: もらいます; かります; ならいます; おかね; はな; きっぷ; プレゼント; ちち; はは; りょうり; ともだち; じてんしゃ; いま; かいしゃ; ほん; にほんご; とけい; くるま
+? Dari siapa saya mendapat jam? | わたしは ちちに とけいを もらいました | Ayah saya | Teman saya | Toko jam | Pada もらいます, に menandai pemberi
+? Mana yang berarti "meminjam buku dari Andi"? | | アンディさんに ほんを かります | アンディさんに ほんを かします | アンディさんの ほんを あげます | かります berarti meminjam dari orang lain
+? Sumbernya sebuah kantor, bukan orang // Partikel mana yang tepat? | かいしゃ ＿ おかねを かりました | から | に | を | Untuk lembaga dipakai から
+? Kalimat mana yang peristiwanya sama? | わたしは シティさんに ほんを もらいました | シティさんの ほんは いま わたしのです | わたしは シティさんに ほんを あげました | シティさんは わたしに ほんを かりました | Bukunya berpindah dari Siti kepada saya
+? Kata kerja mana yang tepat? // Kamu belajar memasak dari ibumu | ははに りょうりを ＿ | ならいます | おしえます | かします | ならいます berarti belajar dari seseorang // おしえます berarti mengajar
++ Saya menerima bunga dari Siti | わたし-は シティさん-に はな-を もらいました | Pemberi + に + もらいます
++ Budi meminjam mobil dari teman | ブディさん-は ともだち-に くるま-を かりました | かりました bentuk lampau dari かります
++ Saya belajar bahasa Jepang dari Pak Tanaka | わたし-は たなかさん-に にほんご-を ならいます | Guru ditandai に
++ Dari siapa kamu mendapat tiket itu? | だれ-に その_きっぷ-を もらいました-か | だれ + に
++ Dewi menerima hadiah dari perusahaan | デウィさん-は かいしゃ-から プレゼント-を もらいました | Lembaga ditandai から
+## b7p5 | もう
+kata: もう; まだ; にもつ; おくります; ひるごはん; たべます; しゅくだい; ばんごはん; てがみ; かえります; おわります
+? Apa arti kalimat ini? | もう しゅくだいを しましたか | Sudah mengerjakan PR? | Belum mengerjakan PR? | Kapan mengerjakan PR? | もう dengan bentuk lampau berarti sudah
+? Kamu belum makan siang // Mana jawaban yang tepat? | もう ひるごはんを たべましたか | いいえ、まだです | いいえ、たべませんでした | はい、まだです | "Belum" dijawab dengan まだです
+? Kamu sudah mengirim suratnya // Mana jawaban yang tepat? | もう てがみを おくりましたか | はい、もう おくりました | いいえ、おくりました | はい、おくりません | はい diikuti bentuk lampau
+? Mana yang tepat? | もう くじですね // デウィさんは ＿ かえりました | もう | まだ | いつ | Dewi sudah pulang, jadi もう
+? Apa beda まだです dan たべませんでした? | | まだです berarti belum, jadi masih mungkin dilakukan nanti | まだです berarti tidak pernah | Tidak ada bedanya | たべませんでした menyatakan tidak makan, tanpa rencana makan nanti
++ Sudah makan malam? | もう ばんごはん-を たべました-か | もう di depan objek
++ Belum | いいえ、 まだ-です | Jawaban singkat untuk "belum"
++ Ya, sudah selesai | はい、 もう おわりました | もう + bentuk lampau
++ Siti sudah pulang | シティさん-は もう かえりました | もう ditaruh sebelum kata kerja
++ Apakah barangnya sudah dikirim? | もう にもつ-を おくりました-か | Objek tetap ditandai を

@@ -1,6 +1,7 @@
 import { expect, test } from 'vitest';
 import { answer, DAY, daysToNext, due, enroll } from '../src/domain/schedule.js';
-import { current, firstTryCorrect, isDone, isOrdered, scramble, startRound, submit } from '../src/domain/round.js';
+import { current, firstTryCorrect, isAccepted, isDone, isOrdered, scramble, startRound, submit } from '../src/domain/round.js';
+import { parseArrange } from '../src/data/lessons/parseLatihan.js';
 import { countAnswer, dayKey, freshProgress, nextPattern, parseProgress, patternStatus, resumeStep, setStep } from '../src/domain/progress.js';
 import { markParticles, tokenizeFormula } from '../src/domain/text.js';
 import { createLocalRepository } from '../src/services/progress/localRepository.js';
@@ -88,4 +89,23 @@ test('penyimpanan yang diblokir dilaporkan lewat save', async () => {
 test('partikel ditandai dan rumus dipecah', () => {
   expect(markParticles('わたしは はい。', ['は'])).toEqual([['わたし', false], ['は', true], [' はい。', false]]);
   expect(tokenizeFormula('KB1 は KS-na です').filter(t => t.kind).map(t => t.text)).toEqual(['KB1', 'KS-na']);
+});
+
+test('susun kalimat menerima urutan frasa lain yang tetap benar', () => {
+  const item = parseArrange('わたし-は あした とうきょう-へ いきます');
+  expect(item.answer).toBe('わたしは あした とうきょうへ いきます');
+  const ok = s => isAccepted(s.split(' '), item);
+  expect(ok('わたし は あした とうきょう へ いきます')).toBe(true);
+  expect(ok('あした わたし は とうきょう へ いきます')).toBe(true);
+  expect(ok('とうきょう へ あした わたし は いきます')).toBe(true);
+  expect(ok('いきます わたし は あした とうきょう へ')).toBe(false);
+  expect(ok('わたし へ あした とうきょう は いきます')).toBe(false);
+});
+
+test('urutan antarbagian kalimat dan frasa bertanda _ tidak bisa ditukar', () => {
+  const item = parseArrange('あめ-が ふったら、 タクシー-で いって_ください');
+  const ok = s => isAccepted(s.split(' '), item);
+  expect(ok('あめ が ふったら、 タクシー で いって ください')).toBe(true);
+  expect(ok('タクシー で あめ が ふったら、 いって ください')).toBe(false);
+  expect(ok('あめ が ふったら、 いって タクシー で ください')).toBe(false);
 });

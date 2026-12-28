@@ -20,10 +20,9 @@ npm run build    # hasil siap terbit di dist/
 
 ## Menambah bab
 
-1. Salin bentuk `src/data/lessons/bab1.js`. Id pola harus sama dengan id di `patterns`, misalnya `b2p1`.
+1. Tulis polanya di `src/data/patterns`, lalu soalnya di `src/data/lessons/latihan-*.txt`. Format soal dijelaskan di atas `parseLatihan.js`, format percakapan di `parsePercakapan.js`.
 2. Tambahkan kata baru ke `src/data/vocabulary.txt` di bawah babnya. Format dan kode jenis kata ada di `parseVocabulary.js`.
-3. Daftarkan bab di `src/data/lessons/index.js`.
-4. Jalankan `npm test`. Tes menolak jumlah contoh atau soal yang kurang, kanji atau romaji di contoh, dan susunan kata yang tidak cocok dengan jawabannya.
+3. Jalankan `npm test`. Tes menolak jumlah contoh atau soal yang kurang, kanji atau romaji di contoh, dan susunan kata yang tidak cocok dengan jawabannya.
 
 ## Menambah akun nanti
 

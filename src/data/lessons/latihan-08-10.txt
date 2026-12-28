@@ -1,0 +1,267 @@
+=== 8
+## b8p1 | な
+kata: まち; しずか; しんせつ; きれい; レストラン; ゆうめい; べんり; にぎやか; ひま; げんき; こうえん; はな; ちかてつ; あした; にほん
+? Apa arti kalimat ini? | この こうえんは しずかです | Taman ini tenang | Taman ini ramai | Taman itu tenang | しずか berarti tenang
+? Mana kalimat yang benar? | | あの レストランは ゆうめいです | あの レストランは ゆうめいなです | あの レストランは ゆうめいのです | Sebelum です, な tidak dipakai
+? Mana yang termasuk KS-na walaupun berakhiran い? | | きれい | おいしい | たかい | きれい, ゆうめい, dan きらい termasuk KS-na
+? Kamu ingin mengatakan bahwa Pak Tanaka baik hati // Mana yang tepat? | たなかさんは ＿ です | しんせつ | べんり | にぎやか | しんせつ dipakai untuk orang yang baik hati // べんり untuk hal yang praktis
+? Mana jawaban yang tepat? | シティさんは げんきですか | はい、げんきです | はい、げんきなです | はい、げんきいです | げんき langsung diikuti です
++ Bunga ini cantik | この_はな-は きれい-です | KB + は + KS-na + です
++ Kota itu ramai (jauh) | あの_まち-は にぎやか-です | にぎやか berarti ramai
++ Kereta bawah tanah Tokyo praktis | とうきょう-の_ちかてつ-は べんり-です | とうきょうの menjelaskan ちかてつ
++ Apakah kamu senggang besok? | あした ひま-です-か | ひま + ですか
++ Budi orangnya baik hati | ブディさん-は しんせつ-です | しんせつ tanpa な
+## b8p2 | い
+kata: おもしろい; たかい; あつい; おいしい; ちいさい; むずかしい; つめたい; さむい; りょうり; せまい; みず; きょう; へや; ほん; にほんご; かばん; わたし
+? Apa arti kalimat ini? | この かばんは たかいです | Tas ini mahal | Tas ini murah | Tas ini besar | たかい berarti mahal untuk barang dan tinggi untuk gunung atau bangunan
+? Cuaca hari ini dingin // Mana yang tepat? | きょうは ＿ です | さむい | つめたい | しずか | さむい untuk cuaca, つめたい untuk benda atau minuman
+? Mana kalimat yang benar? | | この ほんは おもしろいです | この ほんは おもしろです | この ほんは おもしろいなです | い tidak dibuang dan tidak ditambah な
+? Mana lawan kata dari おおきい? | | ちいさい | あたらしい | ひくい | おおきい berarti besar, ちいさい berarti kecil
+? Bagaimana kamu menanggapi makanan yang enak? | | おいしいですね | いそがしいですね | あたらしいですか | おいしい berarti enak, dan ね mencari persetujuan
++ Gunung Fuji tinggi | ふじさん-は たかい-です | KS-i + です
++ Kamarku kecil | わたし-の_へや-は ちいさい-です | わたしの へや menjadi topik
++ Hari ini panas, ya | きょう-は あつい-です-ね | ね meminta persetujuan
++ Apakah bahasa Jepang sulit? | にほんご-は むずかしい-です-か | むずかしい + ですか
++ Air ini dingin | この_みず-は つめたい-です | Untuk benda dipakai つめたい
+## b8p3 | じゃ
+kata: まち; しずか; きれい; べんり; ひま; ゆうめい; レストラン; にぎやか; こうえん; みせ; きょう; へや; じしょ; わたし
+? Apa arti kalimat ini? | あの みせは ゆうめいじゃ ありません | Toko itu tidak terkenal | Toko itu terkenal | Itu bukan toko | Yang disangkal adalah sifat ゆうめい
+? Mana bentuk negatif dari きれいです? | | きれいじゃ ありません | きれくないです | きれいくないです | きれい termasuk KS-na, jadi memakai じゃ ありません
+? Mana jawaban yang tepat? | きょう ひまですか | いいえ、ひまじゃ ありません | いいえ、ひまくないです | いいえ、ひまです | ひま termasuk KS-na
+? Mana bentuk yang lebih resmi? | | しずかでは ありません | しずかじゃ ありません | しずかです | では ありません dipakai dalam tulisan resmi
+? Kota ini sepi atau ramai? | この まちは にぎやかじゃ ありません | Tidak ramai | Ramai | Tidak disebutkan | にぎやか (ramai) disangkal
++ Kota ini tidak tenang | この_まち-は しずか-じゃ_ありません | KS-na + じゃ ありません
++ Hari ini saya tidak senggang | わたし-は きょう ひま-じゃ_ありません | ひま + じゃ ありません
++ Kamus ini tidak praktis | この_じしょ-は べんり-じゃ_ありません | べんり + じゃ ありません
++ Kamar Andi tidak bersih | アンディさん-の_へや-は きれい-じゃ_ありません | きれい juga berarti bersih
++ Restoran itu tidak terkenal (jauh) | あの_レストラン-は ゆうめい-じゃ_ありません | ゆうめい + じゃ ありません
+## b8p4 | くない
+kata: さむい; むずかしい; たかい; いい; いそがしい; あつい; おおきい; おもしろい; きょう; くつ; ほん; かばん; コンピューター; にほんご; カメラ; わたし
+? Mana bentuk negatif dari さむいです? | | さむくないです | さむいじゃ ありません | さむいくないです | い dibuang, lalu ditambah くないです
+? Mana bentuk negatif dari いいです? | | よくないです | いくないです | いいくないです | いい berubah menjadi よくないです
+? Apa arti kalimat ini? | この くつは たかくないです | Sepatu ini tidak mahal | Sepatu ini mahal | Sepatu ini tidak bagus | たかい (mahal) menjadi たかくない (tidak mahal)
+? Mana jawaban yang tepat? | その ほんは おもしろいですか | いいえ、おもしろくないです | いいえ、おもしろいじゃ ありません | いいえ、おもしろいです | KS-i tidak disangkal dengan じゃ ありません
+? Kata mana yang memakai くないです? | | あつい | しずか | ひま | あつい termasuk KS-i // しずか dan ひま termasuk KS-na
++ Hari ini tidak panas | きょう-は あつ-くない-です | あつい tanpa い, lalu くないです
++ Tas ini tidak besar | この_かばん-は おおき-くない-です | おおきい tanpa い
++ Bahasa Jepang tidak sulit | にほんご-は むずかし-くない-です | むずかしい tanpa い
++ Kamera itu tidak bagus (dekat lawan bicara) | その_カメラ-は よ-くない-です | いい menjadi よくない
++ Hari ini saya tidak sibuk | わたし-は きょう いそがし-くない-です | いそがしい tanpa い
+## b8p5 | な
+kata: きれい; まち; しんせつ; おもしろい; たかい; やま; あたらしい; しろい; にぎやか; ゆうめい; レストラン; おおきい; つめたい; かいます; のみます; ひと; いきます; きょう
+? Mana yang tepat? | きょうとは きれい ＿ まちです | な | の | い | KS-na memakai な sebelum kata benda
+? Mana kalimat yang benar? | | これは おもしろい ほんです | これは おもしろいの ほんです | これは おもしろな ほんです | KS-i langsung menempel pada kata benda
+? Apa arti kalimat ini? | たなかさんは ゆうめいな いしゃです | Pak Tanaka dokter yang terkenal | Pak Tanaka terkenal dengan dokternya | Dokter Pak Tanaka terkenal | ゆうめいな menerangkan いしゃ
+? Mana yang berarti "rumah yang besar"? | | おおきい うち | うち おおきい | おおきいな うち | Kata sifat ada di depan kata benda, kebalikan dari bahasa Indonesia
+? Mana yang tepat? | ＿ コーヒーを のみます | つめたい | つめたいな | つめたいの | つめたい termasuk KS-i, jadi langsung menempel
++ Budi orang yang baik hati | ブディさん-は しんせつ-な_ひと-です | しんせつな menerangkan ひと
++ Ini kamus baru | これ-は あたらしい_じしょ-です | あたらしい langsung menempel
++ Saya membeli sepatu putih | わたし-は しろい_くつ-を かいました | Frasa しろい くつ ditandai を
++ Bandung kota yang ramai | バンドン-は にぎやか-な_まち-です | にぎやかな menerangkan まち
++ Kemarin saya pergi ke restoran terkenal | わたし-は きのう ゆうめい-な_レストラン-へ いきました | Seluruh frasa menjadi tujuan
+## b8p6 | とても
+kata: とても; おいしい; おもしろい; まち; あまり; にぎやか; あつい; いい; おおきい; しんせつ; しずか; さむい; たかい; りょうり; きょう; えいが; へや; にほんご
+? Mana yang tepat? | この りょうりは ＿ おいしいです | とても | あまり | どんな | Kalimatnya positif, jadi memakai とても
+? Mana yang tepat? | この まちは ＿ しずかじゃ ありません | あまり | とても | どう | Kalimatnya negatif, jadi memakai あまり
+? Apa arti kalimat ini? | きょうは あまり さむくないです | Hari ini tidak begitu dingin | Hari ini sangat dingin | Hari ini sama sekali tidak dingin | あまり + negatif berarti tidak begitu
+? Mana kalimat yang benar? | | この えいがは あまり おもしろくないです | この えいがは あまり おもしろいです | この えいがは とても おもしろくです | あまり harus diikuti bentuk negatif
+? Mana yang menyatakan sifat paling kuat? | | とても たかいです | たかいです | あまり たかくないです | とても berarti sangat
++ Kota ini sangat ramai | この_まち-は とても_にぎやか-です | とても di depan kata sifat
++ Kopi ini tidak begitu enak | この_コーヒー-は あまり_おいし-くない-です | あまり + くないです
++ Bahasa Jepang sangat menarik | にほんご-は とても_おもしろい-です | とても + KS-i
++ Kamar Siti tidak begitu besar | シティさん-の_へや-は あまり_おおき-くない-です | おおきい menjadi おおきくない
++ Bu Yamada sangat baik hati | やまださん-は とても_しんせつ-です | とても + KS-na
+## b8p7 | どう
+kata: せいかつ; どう; しごと; あたらしい; りょう; たべもの; おいしい; たかい; けっこうです; もう; おちゃ; カメラ; にほんご; コーヒー; にほん
+? Kamu ingin tahu kesan temanmu tentang pekerjaannya // Mana pertanyaan yang tepat? | | しごとは どうですか | しごとは どこですか | しごとは いつですか | どう menanyakan keadaan atau kesan
+? Mana jawaban yang tepat? | にほんの たべものは どうですか | おいしいですが、たかいです | はい、たべます | レストランです | Jawabannya berupa kesan, biasanya kata sifat
+? Apa maksud kalimat ini? | コーヒーは いかがですか | Menawarkan kopi | Menanyakan harga kopi | Menanyakan asal kopi | いかがですか juga dipakai untuk menawarkan dengan sopan
+? Apa bentuk sopan dari どうですか? | | いかがですか | どちらですか | どなたですか | いかが adalah bentuk sopan dari どう
+? Kamu ditawari minuman lagi dan sudah cukup // Mana jawaban yang tepat? | もう いっぱい いかがですか | いいえ、けっこうです | はい、どうですか | いいえ、いかがです | けっこうです berarti "tidak usah, terima kasih"
++ Bagaimana kehidupan di Jepang? | にほん-の_せいかつ-は どう-です-か | Topik + は どうですか
++ Mau teh? (sopan) | おちゃ-は いかが-です-か | いかが dipakai untuk menawarkan
++ Bagaimana pekerjaan barumu? | あたらしい_しごと-は どう-です-か | あたらしい menerangkan しごと
++ Bagaimana belajar bahasa Jepangnya? | にほんご-の_べんきょう-は どう-です-か | にほんごの menjelaskan べんきょう
++ Bagaimana asrama Budi? | ブディさん-の_りょう-は どう-です-か | りょう berarti asrama
+## b8p8 | どんな
+kata: まち; やま; りょう; にぎやか; しんせつ; ひと; がっこう; えいが; きょう; それ; ほん; あなた
+? Mana jawaban yang tepat? | バンドンは どんな まちですか | にぎやかな まちです | はい、まちです | インドネシアです | どんな meminta gambaran, jadi jawab dengan kata sifat + kata benda
+? Mana kalimat yang benar? | | どんな ひとですか | どんな ですか ひと | どんなの ひとですか | どんな langsung diikuti kata benda
+? Apa yang ditanyakan? | それは どんな えいがですか | Seperti apa filmnya | Di mana filmnya | Berapa harga tiketnya | どんな berarti yang seperti apa
+? Mana pertanyaan yang cocok untuk jawaban ini? | しんせつな ひとです | たなかさんは どんな ひとですか | たなかさんは だれですか | たなかさんは どこですか | Jawabannya menggambarkan sifat orang
+? Apa beda どう dan どんな? | | どんな harus diikuti kata benda | どう harus diikuti kata benda | Tidak ada bedanya | どう langsung diikuti ですか, どんな diikuti kata benda
++ Kyoto kota yang seperti apa? | きょうと-は どんな_まち-です-か | どんな + まち
++ Rama orang yang seperti apa? | ラマさん-は どんな_ひと-です-か | どんな + ひと
++ Gunung Fuji gunung yang seperti apa? | ふじさん-は どんな_やま-です-か | どんな + やま
++ Itu buku yang seperti apa? (dekat lawan bicara) | それ-は どんな_ほん-です-か | どんな + ほん
++ Asramanya asrama yang seperti apa? | りょう-は どんな_りょう-です-か | りょう berarti asrama
+## b8p9 | が
+kata: たべもの; おいしい; たかい; きれい; むずかしい; おもしろい; しごと; いそがしい; たのしい; ふるい; べんり; まち; ちいさい; ゆうめい; あまり; レストラン; そして; せまい
+? Apa arti kalimat ini? | この へやは せまいですが、きれいです | Kamar ini sempit, tetapi bersih | Kamar ini sempit dan kotor | Kamar ini bersih karena sempit | が menghubungkan dua hal yang berlawanan
+? Mana lanjutan yang masuk akal? | この レストランは おいしいですが、＿ | たかいです | ゆうめいです | いいです | が diikuti hal yang berlawanan dengan おいしい (enak)
+? Di mana が diletakkan? | | Di akhir kalimat pertama | Di awal kalimat kedua | Di akhir kalimat kedua | が menutup kalimat pertama, lalu diikuti koma
+? Mana yang menyambung dua kalimat yang searah, bukan berlawanan? | | そして | が | でも | そして berarti lalu atau dan
+? Mana kalimat yang benar? | | にほんごは むずかしいですが、おもしろいです | にほんごは むずかしいが です、おもしろいです | が にほんごは むずかしい、おもしろいです | が ditaruh setelah です
++ Bahasa Jepang sulit, tetapi menarik | にほんご-は むずかしい-です-が、 おもしろい-です | Hal yang berat dulu, lalu kebalikannya
++ Mobil ini tua, tetapi bagus | この_くるま-は ふるい-です-が、 いい-です | Topik cukup disebut sekali
++ Pekerjaan saya banyak, tetapi menyenangkan | しごと-は いそがしい-です-が、 たのしい-です | いそがしい untuk kesibukan pekerjaan
++ Kota ini kecil, tetapi terkenal | この_まち-は ちいさい-です-が、 ゆうめい-です | KS-i dan KS-na bisa digabung dengan が
++ Tas ini mahal, tetapi tidak begitu praktis | この_かばん-は たかい-です-が、 あまり_べんり-じゃ_ありません | Kalimat kedua boleh negatif
+## b8p10 | どれ
+kata: くろい; あかい; どれ; くつ; かさ; ほん; かばん; くるま; かぎ; あなた; わたし; にほん
+? Ada lima payung dan kamu mencari milik Andi // Mana pertanyaan yang tepat? | | アンディさんの かさは どれですか | アンディさんの かさは だれですか | アンディさんの かさは なんですか | どれ menanyakan satu dari tiga atau lebih
+? Mana jawaban yang tepat? | デウィさんの かばんは どれですか | あの あかい かばんです | はい、デウィさんの かばんです | かばんは デウィさんです | どれ dijawab dengan menunjuk salah satu
+? Mana kalimat yang benar? | | あなたの ほんは どれですか | どれ ほんは あなたのですか | あなたの どれは ほんですか | どれ berdiri sendiri, tidak diikuti kata benda
+? Kapan どれ dipakai? | | Pilihannya tiga atau lebih | Pilihannya tepat dua | Tidak ada pilihan | Untuk dua pilihan dipakai どちら
+? Mana yang tepat bila kata tanya menjadi subjek? | どれ ＿ にほんの くるまですか | が | は | を | Kata tanya yang menjadi subjek diberi が
++ Sepatu Siti yang mana? | シティさん-の_くつ-は どれ-です-か | Benda yang dicari menjadi topik
++ Payungmu yang mana? | あなた-の_かさ-は どれ-です-か | どれ + ですか
++ Yang mana mobil Jepang? | どれ-が にほん-の_くるま-です-か | どれ sebagai subjek diberi が
++ Tas Budi yang hitam itu (dekat lawan bicara) | ブディさん-の_かばん-は その_くろい_かばん-です | Tunjuk dengan その, lalu sebutkan warnanya
++ Kuncinya yang mana? | かぎ-は どれ-です-か | Benda + は どれですか
+=== 9
+## b9p1 | が
+kata: りょうり; すき; スポーツ; きらい; おんがく; サッカー; あまり; さかな; おちゃ; やさい; コーヒー; わたし; にほん
+? Partikel mana yang tepat? | わたしは おんがく ＿ すきです | が | を | に | Yang disukai ditandai が, bukan を
+? Apa arti kalimat ini? | ラマさんは やさいが きらいです | Rama tidak suka sayur | Rama suka sayur | Rama tidak makan sayur | きらい berarti tidak suka
+? Mana cara yang lebih halus untuk mengatakan tidak suka? | | あまり すきじゃ ありません | きらいです | とても きらいです | あまり すきじゃ ありません berarti "tidak begitu suka"
+? Mana jawaban yang tepat? | どんな スポーツが すきですか | サッカーが すきです | はい、すきです | スポーツを します | Yang ditanyakan jenis olahraganya
+? Mana bentuk negatif dari すきです? | | すきじゃ ありません | すくないです | すきくないです | すき termasuk KS-na
++ Saya suka musik Jepang | わたし-は にほん-の_おんがく-が すき-です | Yang disukai + が
++ Budi tidak suka ikan | ブディさん-は さかな-が きらい-です | きらい + です
++ Masakan apa yang kamu suka? | どんな_りょうり-が すき-です-か | どんな menerangkan りょうり
++ Saya tidak begitu suka kopi | わたし-は コーヒー-が あまり_すき-じゃ_ありません | あまり + bentuk negatif
++ Dewi suka teh | デウィさん-は おちゃ-が すき-です | おちゃ + が
+## b9p2 | が
+kata: うた; じょうず; りょうり; ダンス; へた; サッカー; テニス; あまり; まだ; にほんご; えいご; わたし
+? Apa arti kalimat ini? | デウィさんは うたが じょうずです | Dewi pandai menyanyi | Dewi suka lagu | Dewi tidak pandai menyanyi | じょうず berarti pandai
+? Kamu dipuji pandai berbahasa Jepang // Mana jawaban yang rendah hati? | にほんごが じょうずですね | いいえ、まだまだです | はい、じょうずです | いいえ、きらいです | まだまだです berarti "masih harus banyak belajar"
+? Partikel mana yang tepat? | アンディさんは テニス ＿ へたです | が | を | で | Keterampilan yang dinilai ditandai が
+? Kata mana yang sebaiknya tidak dipakai untuk memuji diri sendiri? | | じょうず | とくい | すき | じょうず untuk diri sendiri terkesan sombong
+? Mana kalimat yang benar? | | わたしは ダンスが へたです | わたしは ダンスを へたです | わたしは へたが ダンスです | Keterampilan + が + へたです
++ Siti pandai memasak | シティさん-は りょうり-が_じょうず-です | りょうり + が
++ Saya tidak pandai menari | わたし-は ダンス-が へた-です | へた berarti tidak pandai
++ Pak Tanaka pandai berbahasa Inggris | たなかさん-は えいご-が じょうず-です | Bahasa + が
++ Saya tidak begitu pandai menggambar | わたし-は え-が あまり_じょうず-じゃ_ありません | あまり + bentuk negatif
++ Rama pandai bermain sepak bola, ya | ラマさん-は サッカー-が_じょうず-です-ね | ね membuat pujian terdengar hangat
+## b9p3 | が
+kata: すこし; わかります; かんじ; ひらがな; だいたい; ぜんぜん; かたかな; よみかた; もんだい; いい; フランス; にほんご; えいご; わたし
+? Apa arti kalimat ini? | シティさんは かんじが よく わかります | Siti mengerti kanji dengan baik | Siti tidak mengerti kanji | Siti suka kanji | よく わかります berarti mengerti dengan baik
+? Partikel mana yang tepat? | わたしは えいご ＿ わかります | が | を | へ | Yang dimengerti ditandai が
+? Mana yang menyatakan pemahaman paling sedikit? | | ぜんぜん わかりません | すこし わかります | だいたい わかります | ぜんぜん berarti sama sekali tidak
+? Temanmu bertanya dan kamu mengerti sebagian besar // Mana jawaban yang tepat? | ひらがなが わかりますか | はい、だいたい わかります | いいえ、だいたい わかります | はい、ぜんぜん わかりません | だいたい berarti sebagian besar
+? Mana yang tepat? | かたかなが すこし ＿ | わかります | わかりません | わかりましょう | すこし dipakai dalam kalimat positif
++ Saya mengerti bahasa Jepang sedikit | わたし-は にほんご-が すこし わかります | すこし di depan kata kerja
++ Apakah Andi mengerti kanji? | アンディさん-は かんじ-が わかります-か | Yang dimengerti + が
++ Saya sama sekali tidak mengerti bahasa Prancis | わたし-は フランスご-が ぜんぜん わかりません | ぜんぜん + bentuk negatif
++ Dewi mengerti bahasa Inggris dengan baik | デウィさん-は えいご-が よく わかります | よく berarti dengan baik
++ Saya tidak mengerti soal ini | わたし-は この_もんだい-が わかりません | この menempel pada もんだい
+## b9p4 | が
+kata: ようじ; やくそく; じかん; コンサート; チケット; こまかい; おかね; いっしょに; みます; じてんしゃ; らいしゅう; きょう; あした; えいが; すみません; カメラ; くるま; わたし
+? Apa arti kalimat ini? | きょうは ようじが あります | Hari ini saya ada urusan | Hari ini saya senggang | Hari ini saya libur | ようじ berarti urusan
+? Temanmu mengajak pergi dan kamu sudah punya janji // Mana jawaban yang tepat? | あした いっしょに えいがを みませんか | すみません、あしたは やくそくが あります | はい、やくそくが ありません | すみません、えいがが あります | やくそくが あります berarti "ada janji"
+? Partikel mana yang tepat? | わたしは くるま ＿ あります | が | を | で | Benda yang dimiliki ditandai が
+? Mana bentuk negatif dari あります? | | ありません | あるじゃ ありません | ありませんです | あります menjadi ありません
+? Mana yang TIDAK memakai あります? | | Punya kakak perempuan | Punya sepeda | Punya waktu | Untuk orang dipakai います
++ Saya punya kamera Jepang | わたし-は にほん-の_カメラ-が あります | Benda + が あります
++ Besok saya tidak punya waktu | わたし-は あした じかん-が ありません | じかん berarti waktu
++ Apakah kamu punya uang receh? | こまかい_おかね-が あります-か | こまかい おかね berarti uang kecil
++ Hari ini Budi ada janji | ブディさん-は きょう やくそく-が あります | やくそく berarti janji
++ Apakah kamu punya tiket konser? | コンサート-の_チケット-が あります-か | コンサートの menjelaskan チケット
+## b9p5 | から
+kata: じかん; ようじ; すき; まど; あけます; おそい; さきに; あつい; さむい; いい; いそがしい; おかね; しつれいします; なに; かいます; おちゃ; のみます; みます
+? Apa alasan saya naik taksi? | じかんが ありませんから、タクシーで いきます | Tidak ada waktu | Tidak ada uang | Taksinya murah | Alasan ada sebelum から
+? Mana urutan yang benar untuk "Saya tidak pergi karena sibuk"? | | いそがしいですから、いきません | いきませんから、いそがしいです | からいそがしいです、いきません | Alasan + から, lalu akibatnya
+? Mana lanjutan yang masuk akal? | あしたは やすみですから、＿ | こんばん えいがを みます | あした はたらきます | きょうは やすみじゃ ありませんか | Karena besok libur, malam ini bisa menonton film
+? Partikel apa yang menandai alasan? | あついです ＿、まどを あけます | から | が | と | から setelah alasan // が menandai pertentangan
+? Apa arti kalimat ini? | おかねが ありませんから、かいません | Karena tidak punya uang, saya tidak membeli | Saya tidak membeli, tetapi punya uang | Karena tidak membeli, saya punya uang | Akibat disebut sesudah koma
++ Karena ada urusan, saya pulang | ようじ-が あります-から、 かえります | Alasan + から
++ Karena besok ujian, saya belajar | あした-は しけん-です-から、 べんきょうします | です + から
++ Karena dingin, saya minum teh | さむい-です-から、 おちゃ-を のみます | KS-i + です + から
++ Karena suka film, saya sering menonton | えいが-が すき-です-から、 よく みます | よく berarti sering
++ Karena tidak punya waktu, saya tidak membaca koran | じかん-が ありません-から、 しんぶん-を よみません | Kedua bagian boleh negatif
+## b9p6 | どうして
+kata: どうして; ようじ; はやく; こども; パーティー; びょうき; おかね; かいます; おさけ; のみます; いきます; かえります; たんじょうび; がっこう; きのう; やすみます; あした; しけん
+? Mana jawaban yang tepat? | どうして きのう やすみましたか | びょうきでしたから | きのう やすみました | はい、やすみました | Alasan dijawab dengan から di akhir
+? Kamu ingin tahu alasan temanmu pulang cepat // Mana pertanyaan yang tepat? | | どうして はやく かえりますか | いつ はやく かえりますか | どこへ はやく かえりますか | どうして menanyakan alasan
+? Mana pertanyaan yang cocok untuk jawaban ini? | おかねが ありませんから | どうして かいませんか | なにを かいますか | どこで かいますか | Jawaban dengan から menjawab どうして
+? Apa yang ditanyakan? | どうして おさけを のみませんか | Alasan tidak minum minuman beralkohol | Jenis minumannya | Tempat minumnya | どうして + ませんか menanyakan alasan tidak melakukan sesuatu
+? Di mana から diletakkan saat menjawab? | | Di akhir alasan | Di awal alasan | Sebelum どうして | Akibatnya sudah jelas dari pertanyaan, jadi cukup alasan + から
++ Mengapa kamu tidak pergi? | どうして いきません-か | どうして di awal
++ Karena besok ada ujian | あした しけん-が あります-から | Jawaban diakhiri から
++ Mengapa Siti pulang cepat? | シティさん-は どうして はやく かえります-か | Orangnya menjadi topik
++ Karena anak saya berulang tahun | こども-の_たんじょうび-です-から | Kata benda + ですから
++ Mengapa kemarin Budi tidak datang ke sekolah? | ブディさん-は どうして きのう がっこう-へ きませんでした-か | Kejadian yang lewat memakai ませんでした
+## b9p7 | あまり
+kata: わかります; すこし; サッカー; ぜんぜん; かたかな; じかん; たくさん; テニス; よく@22; いい; あまり; おかね; おさけ; のみます; ビール; よみます; みます; えいが
+? Mana yang tepat? | わたしは おさけを ＿ のみません | あまり | とても | すこし | Kalimatnya negatif, jadi あまり // とても dan すこし untuk kalimat positif
+? Urutkan dari yang paling paham // Mana yang benar? | | よく、すこし、ぜんぜん | ぜんぜん、すこし、よく | すこし、よく、ぜんぜん | よく paling tinggi, ぜんぜん berarti sama sekali tidak
+? Mana kalimat yang benar? | | ぜんぜん わかりません | ぜんぜん わかります | すこし わかりません | ぜんぜん berpasangan dengan bentuk negatif
+? Apa arti kalimat ini? | シティさんは よく えいがを みます | Siti sering menonton film | Siti jarang menonton film | Siti sama sekali tidak menonton film | よく di depan kegiatan berarti sering
+? Kamu jarang bermain tenis // Mana jawaban yang tepat? | テニスを しますか | いいえ、あまり しません | はい、よく します | いいえ、あまり します | あまり + bentuk negatif berarti jarang atau tidak begitu
++ Saya sama sekali tidak minum bir | わたし-は ビール-を ぜんぜん のみません | ぜんぜん di depan kata kerja
++ Dewi sering membaca buku | デウィさん-は よく ほん-を よみます | よく berarti sering
++ Uangnya ada sedikit | おかね-が すこし あります | すこし + あります
++ Rama jarang bermain sepak bola | ラマさん-は サッカー-を あまり しません | あまり + しません
++ Ada banyak waktu | じかん-が たくさん あります | たくさん berarti banyak
+=== 10
+## b10p1 | に
+kata: うえ; ねこ; こうえん; き; なか; ちかく; いぬ; おおきい; にわ; なに; がっこう; ぎんこう; きょうしつ; あそこ; へや; でんわ; つくえ; ほん
+? Mana yang tepat? | こうえんに いぬが ＿ | います | あります | します | Hewan memakai います
+? Mana yang tepat? | つくえの うえに かぎが ＿ | あります | います | いきます | Benda mati memakai あります
+? Apa arti kalimat ini? | きょうしつに せんせいが います | Di kelas ada guru | Guru pergi ke kelas | Kelasnya milik guru | に menandai tempat, が menandai yang ada
+? Kamu melihat seseorang di sana dan ingin tahu siapa // Mana pertanyaan yang tepat? | | あそこに だれが いますか | あそこに なにが ありますか | あそこは だれですか | Untuk orang dipakai だれ dan います
+? Pohon memakai あります atau います? | にわに おおきい きが ＿ | あります | います | おります | Tumbuhan memakai あります
++ Di kamar ada kucing | へや-に ねこ-が います | Tempat + に, lalu yang ada + が
++ Di atas meja ada telepon | つくえ-の_うえ-に でんわ-が あります | つくえの うえ menjadi tempat
++ Di sana ada siapa? | あそこ-に だれ-が います-か | だれ + が
++ Di dalam tas ada apa? | かばん-の_なか-に なに-が あります-か | なに + が
++ Di dekat sekolah tidak ada bank | がっこう-の_ちかく-に ぎんこう-が ありません | あります menjadi ありません
+## b10p2 | に
+kata: でんち; はこ; なか; ねこ; ベッド; した; いぬ; テーブル; にわ; えき; ぎんこう; ゆうびんきょく; としょかん; いま; かいぎしつ; どこ; じむしょ; しょくどう
+? Di mana Andi? | アンディさんは しょくどうに います | Di kantin | Di kantor | Di kelas | しょくどう berarti kantin
+? Mana jawaban yang tepat? | ゆうびんきょくは どこに ありますか | えきの まえに あります | えきの まえで います | はい、あります | Bangunan memakai あります, dan letaknya ditandai に
+? Mana bentuk pendek dari kalimat ini? | ねこは にわに います | ねこは にわです | ねこが にわを です | にわは ねこです | KB は KB(tempat) です juga menyebut letak
+? Mana yang tepat? | デウィさんは いま じむしょに ＿ | います | あります | きましょう | Orang memakai います
+? Apa beda kedua kalimat ini? | はこに ねこが います // ねこは はこに います | Yang kedua membicarakan kucing yang sudah diketahui | Yang kedua berarti kucingnya tidak ada | Yang pertama pertanyaan | Topik dengan は sudah dikenal pendengar, sedangkan が memperkenalkan hal baru
++ Bank ada di depan stasiun | ぎんこう-は えき-の_まえ-に あります | Benda + は, tempat + に
++ Siti ada di perpustakaan | シティさん-は としょかん-に います | Orang memakai います
++ Kamusnya ada di mana? | じしょ-は どこ-に あります-か | どこ + に
++ Anjingnya ada di bawah meja | いぬ-は テーブル-の_した-に います | した berarti bawah
++ Pak Tanaka tidak ada di kantor | たなかさん-は じむしょ-に いません | います menjadi いません
+## b10p3 | の
+kata: うえ; れいぞうこ; なか; ドア; うしろ; となり; ちかく; コンビニ; はこ; でんち; ねこ; そと; した; まえ; ひだり; こども; はな; たまご
+? Di mana bukunya? | ほんは いすの したに あります | Di bawah kursi | Di atas kursi | Di belakang kursi | した berarti bawah
+? Mana cara yang benar untuk "di depan stasiun"? | | えきの まえ | まえの えき | えき まえの | Benda acuan + の + kata posisi
+? Mana lawan kata dari みぎ? | | ひだり | うしろ | そと | みぎ berarti kanan, ひだり berarti kiri
+? Mana yang tepat? // Telur berada di dalam kulkas | たまごは れいぞうこの ＿ に あります | なか | うえ | となり | なか berarti dalam
+? Di mana toko bunga? | びょういんの となりに はなやが あります | Di sebelah rumah sakit | Di dalam rumah sakit | Di belakang rumah sakit | となり berarti sebelah
++ Di atas kursi ada tas | いす-の_うえ-に かばん-が あります | Benda acuan + の + うえ
++ Di belakang pintu ada anak | ドア-の_うしろ-に こども-が います | うしろ berarti belakang
++ Minimarketnya ada di sebelah bank | コンビニ-は ぎんこう-の_となり-に あります | となり berarti sebelah
++ Di dalam kotak ada baterai | はこ-の_なか-に でんち-が あります | なか berarti dalam
++ Kucingnya ada di luar rumah | ねこ-は うち-の_そと-に います | そと berarti luar
+## b10p4 | や
+kata: はこ; なか; うえ; こうえん; いぬ; ねこ; ちかく; さいふ; てがみ; しゃしん; みせ; たまご; かいます; よみます; えき; ぎんこう; つくえ; ノート
+? Apa maksud や di kalimat ini? | はこの なかに てがみや しゃしんが あります | Ada benda lain selain surat dan foto | Isinya hanya surat dan foto | Isinya surat atau foto | や menyebut beberapa contoh saja
+? Isi tas hanya dompet dan kunci // Mana yang tepat? | かばんに さいふ ＿ かぎが あります | と | や | も | Daftarnya lengkap, jadi memakai と
+? Kata apa yang sering menutup daftar dengan や? | ペンや ノート ＿ が あります | など | だけ | まで | など berarti dan lain-lain
+? Mana kalimat yang benar? | | パンや たまごを かいました | パンを や たまごを かいました | パン たまごや を かいました | や di antara benda, partikel を setelah benda terakhir
+? Budi membeli roti, telur, dan beberapa barang lain // Mana yang tepat? | | パンや たまごなどを かいました | パンと たまごを かいました | パンだけ かいました | や … など menandakan masih ada yang lain
++ Di meja ada pulpen, buku catatan, dan lain-lain | つくえ-に ボールペン-や_ノート-など-が あります | など di akhir daftar
++ Saya membeli roti, telur, dan sebagainya | わたし-は パン-や_たまご-を かいました | を setelah benda terakhir
++ Di taman ada anjing, kucing, dan lainnya | こうえん-に いぬ-や_ねこ-が います | Hewan memakai います
++ Di dekat stasiun ada bank, toko buku, dan lain-lain | えき-の_ちかく-に ぎんこう-や_ほんや-など-が あります | ほんや berarti toko buku
++ Siti membaca koran, majalah, dan sebagainya | シティさん-は しんぶん-や_ざっし-を よみます | や menyambung contoh
+## b10p5 | あいだ
+kata: あいだ; こうえん; ベッド; ねこ; はこ; たな; ほんだな; はる; あき; なつ; レストラン; あかい; しろい; はな; なに; えき; がっこう; ぎんこう
+? Di mana toko bukunya? | ほんやは ぎんこうと はなやの あいだに あります | Di antara bank dan toko bunga | Di sebelah kiri bank | Di dalam bank | あいだ berarti di antara
+? Mana yang tepat? | えき ＿ がっこうの あいだに こうえんが あります | と | や | に | Dua batas digabung dengan と
+? Siapa yang berada di tengah? | シティさんは アンディさんと ブディさんの あいだに います | Siti | Andi | Budi | Siti berada di antara dua orang yang disebut
+? Mana susunan yang benar? | | えきと ぎんこうの あいだ | えきの あいだと ぎんこう | あいだの えきと ぎんこう | の menghubungkan kedua batas dengan あいだ
+? Kursi ada di antara TV dan rak // Mana pertanyaan yang jawabannya いす? | | テレビと たなの あいだに なにが ありますか | テレビと たなの あいだに だれが いますか | いすは どこに ありますか | なにが menanyakan bendanya
++ Di antara stasiun dan bank ada kantor pos | えき-と_ぎんこう-の_あいだ-に ゆうびんきょく-が あります | Dua batas + の あいだ
++ Dewi ada di antara Siti dan Rama | デウィさん-は シティさん-と_ラマさん-の_あいだ-に います | Orang memakai います
++ Toko bunganya ada di antara bank dan restoran | はなや-は ぎんこう-と_レストラン-の_あいだ-に あります | Topik + は, letak + に
++ Di antara tempat tidur dan meja ada apa? | ベッド-と_つくえ-の_あいだ-に なに-が あります-か | なに + が
++ Kucingnya ada di antara kotak merah dan kotak putih | ねこ-は あかい_はこ-と_しろい_はこ-の_あいだ-に います | Kata sifat menempel pada bendanya

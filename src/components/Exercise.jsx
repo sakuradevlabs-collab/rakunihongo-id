@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import { isOrdered, scramble } from '../domain/round.js';
+import { isAccepted, isOrdered, scramble } from '../domain/round.js';
 import { Lines } from './Lines.jsx';
 import { Ja, Marked } from './Japanese.jsx';
 import { Vocab } from './Vocab.jsx';
@@ -8,10 +8,11 @@ import { Vocab } from './Vocab.jsx';
 export function Exercise({ entry, left, retry, showVocab, onAnswer, onNext }) {
   const { item, type, pattern } = entry;
   const [result, setResult] = useState(null);
+  const [swapped, setSwapped] = useState(false);
   const nextButton = useRef(null);
   useEffect(() => { if (result !== null) nextButton.current.focus(); }, [result]);
 
-  const finish = correct => { setResult(correct); onAnswer(correct); };
+  const finish = (correct, otherOrder = false) => { setResult(correct); setSwapped(otherOrder); onAnswer(correct); };
   const Body = type === 'quiz' ? Quiz : Arrange;
 
   return (
@@ -22,6 +23,7 @@ export function Exercise({ entry, left, retry, showVocab, onAnswer, onNext }) {
         <div className={`feedback ${result ? 'ok' : 'no'}`} role="status">
           <h2>{result ? '✓ Benar' : '✕ Belum tepat'}</h2>
           {!result && type === 'arrange' && <p>Susunan yang benar: <strong><Marked text={item.answer} particles={pattern.mark} /></strong></p>}
+          {result && swapped && <p>Susunanmu juga benar, tetapi urutan yang lebih umum: <strong><Marked text={item.answer} particles={pattern.mark} /></strong></p>}
           <p><Lines text={item.why} /></p>
           {!result && <p className="small">Soal ini akan muncul lagi sampai terjawab benar</p>}
           <button ref={nextButton} type="button" className="btn primary" onClick={() => onNext(result)}>Lanjut</button>
@@ -83,6 +85,11 @@ function Arrange({ item, answered, onFinish }) {
     focusNext.current = `[data-chip="${i}"]`;
     setPicked(picked.filter(x => x !== i));
   };
+  const check = () => {
+    const words = picked.map(i => item.chips[i]);
+    const correct = isAccepted(words, item);
+    onFinish(correct, correct && !isOrdered(words, item.chips));
+  };
   const chip = (i, placed) => (
     <button key={i} type="button" lang="ja" className="btn chip" data-chip={i} disabled={answered}
       onClick={() => (placed ? remove : add)(i)}>
@@ -97,7 +104,7 @@ function Arrange({ item, answered, onFinish }) {
       {!answered && <div className="bank" role="group" aria-label="Potongan kata">{order.filter(i => !picked.includes(i)).map(i => chip(i, false))}</div>}
       {!answered && (
         <button type="button" className="btn primary" data-check disabled={picked.length !== item.chips.length}
-          onClick={() => onFinish(isOrdered(picked.map(i => item.chips[i]), item.chips))}>Periksa</button>
+          onClick={check}>Periksa</button>
       )}
     </div>
   );

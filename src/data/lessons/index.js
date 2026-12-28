@@ -1,18 +1,34 @@
+// Bab 1 pola 1-5 ditulis di bab1.js. Soal pola lain ada di latihan-*.txt (format di parseLatihan.js).
+// Rumus, arti, fungsi, penjelasan, contoh, dan catatan diambil dari data/patterns. STATUS: PERLU_CEK.
 import { bab1 } from './bab1.js';
-import { patternById } from '../patterns/index.js';
+import l1 from './latihan-01-04.txt?raw';
+import l2 from './latihan-05-07.txt?raw';
+import l3 from './latihan-08-10.txt?raw';
+import l4 from './latihan-11-13.txt?raw';
+import l5 from './latihan-14-17.txt?raw';
+import l6 from './latihan-18-21.txt?raw';
+import l7 from './latihan-22-25.txt?raw';
+import { parseLatihan } from './parseLatihan.js';
+import { patternById, patternChapters } from '../patterns/index.js';
 import { conversations } from '../conversations/index.js';
-import { wordByKana } from '../vocabulary.js';
+import { wordByRef } from '../vocabulary.js';
 
-const assemble = chapter => ({
-  ...chapter,
-  patterns: chapter.patterns.map(p => {
-    const { rumus, arti, fungsi, catat } = patternById[p.id];
-    return { ...p, rumus, arti, fungsi, catat, mark: p.mark ?? [p.cell], vocab: p.vocab.map(kana => wordByKana[kana]) };
-  }),
-});
+const written = Object.fromEntries([...bab1.patterns, ...[l1, l2, l3, l4, l5, l6, l7].flatMap(parseLatihan)].map(p => [p.id, p]));
 
-// Tambah bab baru di sini; halaman, ulangan, dan progres ikut otomatis.
-export const lessons = [bab1].map(assemble);
+const assemble = ({ id }) => {
+  const p = written[id];
+  if (!p) throw new Error('Pola belum punya soal: ' + id);
+  const { rumus, arti, fungsi, jelas, catat, contoh } = patternById[id];
+  return { explain: [jelas], examples: contoh, mark: [p.cell], ...p, rumus, arti, fungsi, catat, vocab: p.vocab.map(wordByRef) };
+};
+
+export const lessons = patternChapters.map(c => ({
+  number: c.no,
+  title: c.no === 1 ? bab1.title : c.title,
+  subtitle: c.theme,
+  status: 'PERLU_CEK',
+  patterns: c.patterns.map(assemble),
+}));
 export const lessonPatternIds = lessons.flatMap(l => l.patterns).map(p => p.id);
 
 export const lessonPatternById = {};

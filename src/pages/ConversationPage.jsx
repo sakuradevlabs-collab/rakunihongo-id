@@ -101,7 +101,7 @@ function Reading({ talk, me, onNext }) {
       <ol className="dialog">{talk.lines.map((l, i) => <Line key={i} line={l} me={me} talk={talk} translate={translate} />)}</ol>
       <section className="section">
         <h2>Ungkapan penting</h2>
-        <dl className="details stacked">{talk.expressions.map(([jp, text]) => <div key={jp}><Ja as="dt">{jp}</Ja><dd>{text}</dd></div>)}</dl>
+        <dl className="details stacked">{talk.expressions.map(([jp, text]) => <div key={jp}><Ja as="dt">{jp}</Ja><dd><Lines text={text} /></dd></div>)}</dl>
       </section>
       <button type="button" className="btn primary" onClick={onNext}>Mulai soal pemahaman</button>
     </>

@@ -29,7 +29,7 @@ test('setiap soal punya pembahasan, pilihan berbeda, dan id unik', () => {
 });
 
 test('potongan kata membentuk persis kalimat jawaban', () => {
-  const bare = s => s.replace(/ /g, '');
+  const bare = s => s.replace(/\s/g, '');
   for (const p of all) for (const a of p.arrange) expect(a.chips.join(''), a.id).toBe(bare(a.answer));
 });
 
@@ -62,4 +62,19 @@ test('kalimat tidak diakhiri titik', () => {
   walk([lessons, conversations, patternChapters, scripts, vocabulary]);
   // "..." berarti bagian yang diisi sendiri, jadi boleh.
   expect(texts.filter(t => /。|[^.\s]\.(?=\s|$|[)”"」])/.test(t))).toEqual([]);
+});
+
+test('semua pola Bab 1-25 punya pelajaran', () => {
+  expect(lessons.map(l => l.number)).toEqual(patternChapters.map(c => c.no));
+  expect(all.map(p => p.id)).toEqual(patternChapters.flatMap(c => c.patterns).map(p => p.id));
+});
+
+test('setiap percakapan bisa disimulasikan dari dua sisi', () => {
+  expect(new Set(conversations.map(c => c.slug)).size).toBe(conversations.length);
+  for (const c of conversations) {
+    expect(c.quiz.length, c.slug).toBe(5);
+    expect(Object.keys(c.roles).length, c.slug).toBe(2);
+    for (const role of Object.keys(c.roles)) expect(c.lines.filter(l => l.who === role).length, c.slug).toBeGreaterThan(2);
+    for (const l of c.lines) { [l.jp, ...l.wrong].forEach(kanaOnly); expect(new Set([l.jp, ...l.wrong]).size, l.jp).toBe(3); }
+  }
 });
