@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { Link, useParams } from 'react-router';
+import { scrollToTop } from '../app/smoothScroll.js';
 import { useProgress } from '../app/ProgressProvider.jsx';
 import { Exercise } from '../components/Exercise.jsx';
 import { Formula } from '../components/Japanese.jsx';
@@ -42,7 +43,7 @@ function Lesson({ pattern, lesson }) {
       if (name !== 'rangkum') return next;
       return { ...next, exercises: enroll(next.exercises, [...pattern.quiz, ...pattern.arrange].map(x => x.id), now) };
     });
-    window.scrollTo(0, 0);
+    scrollToTop();
     document.querySelector('main h1')?.focus({ preventScroll: true });
   };
 

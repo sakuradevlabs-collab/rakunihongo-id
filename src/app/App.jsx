@@ -1,6 +1,8 @@
-import { useEffect } from 'react';
+import { useEffect, useRef } from 'react';
+import { animate, MotionConfig, useReducedMotion } from 'motion/react';
 import { Link, Navigate, NavLink, Route, Routes, useLocation } from 'react-router';
 import { useProgress } from './ProgressProvider.jsx';
+import { scrollToTop, startSmoothScroll } from './smoothScroll.js';
 import { Backdrop } from '../components/Backdrop.jsx';
 import { Icon } from '../components/Icon.jsx';
 import { HomePage } from '../pages/HomePage.jsx';
@@ -45,24 +47,33 @@ const Menu = ({ items, className }) => (
 export function App() {
   const { pathname } = useLocation();
   const { saveFailed } = useProgress();
+  const still = useReducedMotion();
+  const main = useRef(null);
+  const home = pathname === '/';
+
+  useEffect(startSmoothScroll, []);
 
   useEffect(() => {
-    window.scrollTo(0, 0);
+    scrollToTop();
     document.querySelector('main h1')?.focus({ preventScroll: true });
-  }, [pathname]);
+    if (home || still) return;
+    const rise = animate(main.current, { y: [28, 0] }, { type: 'spring', duration: 0.5, bounce: 0.15 });
+    return () => rise.complete();
+  }, [pathname, home, still]);
 
   return (
+    <MotionConfig reducedMotion="user">
     <div className="shell">
       <Backdrop />
       <a className="skip" href="#isi" onClick={e => { e.preventDefault(); document.getElementById('isi').focus(); }}>Langsung ke isi</a>
-      <header className="side">
+      <header className="side" data-lenis-prevent>
         <Link to="/" className="brand">RAKUNIHONGO.ID<span>IKKI SENSEI</span></Link>
         <nav aria-label="Menu utama">
           <Menu items={MENU} className="menu-main" />
           <Menu items={EXTRA} className="menu-extra" />
         </nav>
       </header>
-      <main id="isi" tabIndex="-1">
+      <main id="isi" tabIndex="-1" ref={main} className={home ? 'home' : 'sheet'}>
         {saveFailed && <p className="note" role="status">Browser ini tidak mengizinkan penyimpanan, jadi progres hilang saat halaman ditutup.</p>}
         <Routes>
           <Route index element={<HomePage />} />
@@ -81,5 +92,6 @@ export function App() {
         </Routes>
       </main>
     </div>
+    </MotionConfig>
   );
 }

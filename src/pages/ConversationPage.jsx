@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { Link, useParams } from 'react-router';
+import { scrollToTop } from '../app/smoothScroll.js';
 import { useProgress } from '../app/ProgressProvider.jsx';
 import { Exercise } from '../components/Exercise.jsx';
 import { Ja } from '../components/Japanese.jsx';
@@ -37,7 +38,7 @@ function Conversation({ talk }) {
       const next = setStep(old, talk.id, name, now);
       return name === 'rangkum' ? { ...next, exercises: enroll(next.exercises, talk.quiz.map(q => q.id), now) } : next;
     });
-    window.scrollTo(0, 0);
+    scrollToTop();
     document.querySelector('main h1')?.focus({ preventScroll: true });
   };
   const count = () => update(old => countAnswer(old, Date.now()));

@@ -1,6 +1,6 @@
 import { Link } from 'react-router';
 import { useProgress } from '../app/ProgressProvider.jsx';
-import { KanaCells } from '../components/Japanese.jsx';
+import { HeroKana } from '../components/HeroKana.jsx';
 import { lessonPatternById, lessonPatternIds, lessons } from '../data/lessons/index.js';
 import { kanaById } from '../data/kana.js';
 import { patternChapters } from '../data/patterns/index.js';
@@ -22,8 +22,9 @@ export function HomePage() {
     <>
       <section className="hero">
         <h1 tabIndex="-1" className="hero-title">
-          <KanaCells as="span" text={lesson.title} />
+          <HeroKana text={lesson.title} />
         </h1>
+        <div className="panel">
         <p className="lead">
           {!next ? 'Semua pelajaran yang tersedia sudah selesai. Jaga ingatanmu lewat ulangan dan kartu kosakata.'
             : started ? `Kamu sedang di Bab ${lesson.number}, ${lesson.subtitle.toLowerCase()}.`
@@ -34,6 +35,7 @@ export function HomePage() {
             : <Link className="btn primary" to="/ulangan">Buka ulangan</Link>}
           {!started && <Link className="btn" to="/pelajaran/kana/hiragana">Belajar hiragana dulu</Link>}
           {started && pattern && <span className="muted">Berikutnya: {pattern.arti}</span>}
+        </div>
         </div>
       </section>
       <ul className="tasks">

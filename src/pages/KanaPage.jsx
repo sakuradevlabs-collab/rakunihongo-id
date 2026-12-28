@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { Link, useParams } from 'react-router';
+import { scrollToTop } from '../app/smoothScroll.js';
 import { useProgress } from '../app/ProgressProvider.jsx';
 import { Ja, KanaCells } from '../components/Japanese.jsx';
 import { Vocab } from '../components/Vocab.jsx';
@@ -31,7 +32,7 @@ function Kana({ script }) {
   const [turn, setTurn] = useState(0);
   const group = script.groups.find(g => g.id === groupId);
   const ready = due(progress.kana, Date.now()).filter(id => kanaById[id]?.script === script.id);
-  const begin = items => { setTurn(turn + 1); setRound(startRound(questionsFor(items))); window.scrollTo(0, 0); };
+  const begin = items => { setTurn(turn + 1); setRound(startRound(questionsFor(items))); scrollToTop(); };
 
   if (round && !isDone(round)) {
     const [id, mode] = current(round).split(':');

@@ -1,0 +1,65 @@
+<!doctype html><meta charset="utf-8"><script>
+// Menggambar lapisan pemandangan (awan, Fuji, tepi danau, sakura). Gambar asli buatan sendiri, bukan olahan foto.
+const rng = seed => () => ((seed = (seed * 1664525 + 1013904223) >>> 0) / 4294967296);
+const hash = (x, y) => { let h = (x * 374761393 + y * 668265263) | 0; h = Math.imul(h ^ (h >>> 13), 1274126177); return ((h ^ (h >>> 16)) >>> 0) / 4294967296; };
+const smooth = t => t * t * (3 - 2 * t);
+const noise = (x, y) => { const X = Math.floor(x), Y = Math.floor(y), u = smooth(x - X), v = smooth(y - Y); const a = hash(X, Y), b = hash(X + 1, Y), c = hash(X, Y + 1), d = hash(X + 1, Y + 1); return a + (b - a) * u + (c - a) * v + (a - b - c + d) * u * v; };
+const fbm = (x, y, o = 5) => { let s = 0, a = 0.5; for (; o--; a /= 2, x *= 2.03, y *= 2.03) s += a * noise(x, y); return s; };
+const mix = (a, b, t) => a.map((v, i) => v + (b[i] - v) * Math.min(1, Math.max(0, t)));
+const make = (w, h) => { const c = document.createElement('canvas'); c.width = w; c.height = h; return [c, c.getContext('2d')]; };
+const step = (a, b, x) => smooth(Math.min(1, Math.max(0, (x - a) / (b - a))));
+
+function fuji() {
+  const W = 1600, H = 560, [c, g] = make(W, H), img = g.createImageData(W, H), px = 780, py = 40;
+  const top = x => { const d = Math.abs(x - px) - 46; if (d < 0) return py + 5 * Math.sin(x * 0.09) + 4; const side = x < px ? 1.04 : 0.96; return py + 6 + 500 * Math.pow(Math.min(1, d / (740 * side)), 0.74) + (fbm(x * 0.03, 3) - 0.5) * 12 * Math.min(1, d / 90); };
+  for (let x = 0; x < W; x++) { const t = top(x); for (let y = Math.max(0, Math.floor(t)); y < H; y++) {
+    const dy = y - py + 60, ang = (x - px) / dy, r = (y - py) / (H - py);
+    const ridge = fbm(ang * 7 + 40, r * 2.2, 5), fine = fbm(ang * 26 + 9, r * 5 + 7, 4);
+    const lit = step(-0.25, 0.9, ang * 0.55 + (ridge - 0.45) * 2.6 + (fine - 0.47) * 1.3);
+    const snowline = 0.4 + (ridge - 0.47) * 0.75 + (fine - 0.47) * 0.5 + Math.abs(ang) * 0.06;
+    const s = step(0.03, -0.035, r - snowline);
+    const rock = mix([54, 74, 112], [104, 128, 164], lit), snow = mix([156, 183, 219], [255, 253, 250], lit);
+    let col = mix(rock, snow, s); col = mix(col, [150, 184, 212], step(0.45, 1, r) * 0.62);
+    const i = (y * W + x) * 4; img.data[i] = col[0]; img.data[i + 1] = col[1]; img.data[i + 2] = col[2]; img.data[i + 3] = 255 * Math.min(1, y - t + 0.4);
+  } }
+  g.putImageData(img, 0, 0); return c;
+}
+
+function clouds() {
+  const W = 2000, H = 640, [c, g] = make(W, H), R = rng(11);
+  const bank = (cx, base, w, h, n) => { const puffs = [];
+    for (let i = 0; i < n; i++) { const u = R() * 2 - 1, env = Math.pow(1 - u * u, 0.6) * (0.55 + 0.45 * noise(u * 3 + cx, 2)); const v = R(); puffs.push({ x: cx + u * w, y: base - v * h * env, r: (24 + 62 * (1 - v)) * (0.6 + R() * 0.7) }); }
+    puffs.sort((a, b) => a.y - b.y);
+    const ball = (x, y, r, c, a) => { const G = g.createRadialGradient(x, y, 0, x, y, r); G.addColorStop(0, `rgba(${c},${a})`); G.addColorStop(0.55, `rgba(${c},${a * 0.72})`); G.addColorStop(1, `rgba(${c},0)`); g.fillStyle = G; g.beginPath(); g.arc(x, y, r, 0, 7); g.fill(); };
+    for (const p of puffs) { ball(p.x, p.y, p.r, '232,241,251', 0.9); g.globalCompositeOperation = 'source-atop'; ball(p.x - p.r * 0.25, p.y + p.r * 0.45, p.r * 0.9, '138,176,218', 0.42); ball(p.x + p.r * 0.22, p.y - p.r * 0.3, p.r * 0.72, '255,255,255', 0.8); g.globalCompositeOperation = 'source-over'; } };
+  bank(330, 500, 330, 250, 230); bank(860, 560, 420, 430, 420); bank(1240, 590, 260, 250, 170); bank(1720, 610, 300, 150, 150);
+  g.globalCompositeOperation = 'destination-in'; const F = g.createLinearGradient(0, H - 150, 0, H); F.addColorStop(0, '#000'); F.addColorStop(1, 'transparent'); g.fillStyle = F; g.fillRect(0, 0, W, H);
+  const E = g.createLinearGradient(0, 0, W, 0); E.addColorStop(0, 'transparent'); E.addColorStop(0.12, '#000'); E.addColorStop(0.88, '#000'); E.addColorStop(1, 'transparent'); g.fillStyle = E; g.fillRect(0, 0, W, H); return c;
+}
+
+function shore() {
+  const W = 2200, H = 330, [c, g] = make(W, H), R = rng(5);
+  const hill = (f, dark, light, n, size) => { g.fillStyle = `rgb(${dark})`; g.beginPath(); g.moveTo(0, H - 24); for (let x = 0; x <= W; x += 6) g.lineTo(x, f(x)); g.lineTo(W, H - 24); g.fill();
+    const t = []; for (let i = 0; i < n; i++) { const x = R() * W, y0 = f(x); if (y0 > H - 34) continue; t.push([x, y0 + R() * R() * 0 + R() * (H - 34 - y0)]); } t.sort((a, b) => a[1] - b[1]);
+    for (const [x, y] of t) { const s = size * (0.7 + R() * 0.7), k = R() * 0.75 + (1 - (y - f(x)) / 220) * 0.25; const col = mix(dark, light, k).map(Math.round); g.fillStyle = `rgb(${col})`; g.beginPath(); g.moveTo(x, y - s * 1.5); g.quadraticCurveTo(x + s * 0.5, y - s * 0.3, x + s * 0.55, y + s * 0.5); g.lineTo(x - s * 0.55, y + s * 0.5); g.quadraticCurveTo(x - s * 0.5, y - s * 0.3, x, y - s * 1.5); g.fill(); g.fillStyle = 'rgba(214,232,150,.22)'; g.beginPath(); g.ellipse(x + s * 0.16, y - s * 0.3, s * 0.15, s * 0.7, 0.2, 0, 7); g.fill(); } };
+  hill(x => H - 60 - 26 * fbm(x * 0.004, 8), [92, 128, 142], [128, 166, 160], 900, 9);
+  hill(x => H - 36 - 262 * Math.pow(Math.max(0, 1 - x / 1050), 1.15) * (0.92 + 0.16 * noise(x * 0.01, 1)) - 34 * Math.max(0, (x - 1750) / 450), [26, 66, 46], [104, 148, 66], 3400, 13);
+  let x = 760; while (x < 1720) { const w = 28 + R() * 62, h = 18 + R() * 44, y = H - 30 - h, base = [[232, 222, 205], [205, 190, 172], [186, 176, 170], [240, 234, 222], [168, 128, 108]][Math.floor(R() * 5)]; g.fillStyle = `rgb(${base})`; g.fillRect(x, y, w, h); g.fillStyle = `rgba(40,50,80,.28)`; g.fillRect(x, y, w * 0.22, h); g.fillStyle = ['#4d5d70', '#7a4d45', '#3f5a55'][Math.floor(R() * 3)]; g.beginPath(); g.moveTo(x - 4, y); g.lineTo(x + w / 2, y - 7 - R() * 7); g.lineTo(x + w + 4, y); g.fill(); g.fillStyle = 'rgba(50,66,96,.62)'; for (let wy = y + 5; wy < H - 38; wy += 9) for (let wx = x + 5; wx < x + w - 6; wx += 9) g.fillRect(wx, wy, 5, 4); x += w + R() * 26; }
+  for (let i = 0; i < 150; i++) { const bx = R() * W, s = 5 + R() * 9; g.fillStyle = `rgb(${mix([40, 88, 52], [128, 160, 82], R()).map(Math.round)})`; g.beginPath(); g.ellipse(bx, H - 29, s * 1.3, s, 0, 0, 7); g.fill(); }
+  const B = g.createLinearGradient(0, H - 28, 0, H); B.addColorStop(0, '#b9a78c'); B.addColorStop(0.3, '#6d7480'); B.addColorStop(1, 'rgba(50,104,164,0)'); g.fillStyle = B; g.fillRect(0, H - 28, W, 28); return c;
+}
+
+function sakura() {
+  const W = 1500, H = 1500, [c, g] = make(W, H), R = rng(23), tips = [], limbs = [];
+  const grow = (x, y, a, len, w, d) => { const bend = (R() - 0.5) * 0.5, x2 = x + Math.cos(a + bend) * len, y2 = y + Math.sin(a + bend) * len, mx = x + Math.cos(a) * len * 0.55, my = y + Math.sin(a) * len * 0.55; limbs.push([x, y, mx, my, x2, y2, w, w * 0.68]); if (d < 4) tips.push([x2, y2, d]); if (d < 2) tips.push([mx, my, d]); if (!d) return; const n = d > 5 ? 2 : R() < 0.55 ? 3 : 2; for (let i = 0; i < n; i++) { const s = (i - (n - 1) / 2) * (0.62 + R() * 0.35) + (R() - 0.5) * 0.28; grow(x2, y2, a + s - Math.sin(a + 1.57) * 0.05, len * (0.74 + R() * 0.14), w * 0.66, d - 1); } };
+  grow(250, 1500, -1.6, 215, 54, 7); grow(300, 1500, -1.12, 240, 44, 7); grow(340, 1490, -0.66, 215, 30, 6);
+  const wood = () => { for (const [x, y, mx, my, x2, y2, w] of limbs) { g.lineCap = 'round'; g.strokeStyle = '#3b2430'; g.lineWidth = w; g.beginPath(); g.moveTo(x, y); g.quadraticCurveTo(mx, my, x2, y2); g.stroke(); if (w > 5) { g.strokeStyle = 'rgba(176,120,122,.5)'; g.lineWidth = w * 0.22; g.beginPath(); g.moveTo(x + w * 0.24, y); g.quadraticCurveTo(mx + w * 0.24, my, x2 + w * 0.2, y2); g.stroke(); } } };
+  const bloom = (x, y, r, col, a) => { g.save(); g.translate(x, y); g.rotate(R() * 7); g.globalAlpha = a; g.fillStyle = `rgb(${col.map(Math.round)})`; for (let i = 0; i < 5; i++) { g.rotate(1.2566); g.beginPath(); g.ellipse(0, -r * 0.55, r * 0.4, r * 0.56, 0, 0, 7); g.fill(); } if (r > 7) { g.fillStyle = 'rgba(190,50,98,.75)'; g.beginPath(); g.arc(0, 0, r * 0.17, 0, 7); g.fill(); } g.restore(); };
+  const gauss = () => (R() + R() + R() - 1.5) / 1.5;
+  const pass = (n, spread, size, dark, light, alpha, lift) => { for (const [tx, ty] of tips) for (let i = 0; i < n; i++) { const dx = gauss() * spread, dy = gauss() * spread * 0.72 - lift, k = 0.5 - dy / spread * 0.55 + dx / spread * 0.25 + (R() - 0.5) * 0.5 + (fbm((tx + dx) * 0.012, (ty + dy) * 0.012, 3) - 0.45) * 1.4; bloom(tx + dx, ty + dy, size * (0.65 + R() * 0.7), mix(dark, light, k), alpha); } };
+  pass(3, 44, 11, [150, 58, 104], [206, 104, 146], 0.9, -14); wood(); pass(5, 40, 9.5, [196, 84, 130], [240, 152, 182], 0.95, -2); pass(5, 36, 8.5, [226, 124, 160], [255, 206, 220], 0.96, 6); pass(2, 32, 7.5, [248, 186, 205], [255, 243, 246], 1, 12);
+  return c;
+}
+
+window.layers = { fuji, clouds, shore, sakura };
+</script>
