@@ -37,24 +37,14 @@ a { color: var(--accent-text); text-underline-offset: 3px; }
   --clay-primary: 0 7px 14px rgba(0, 0, 0, 0.45), inset 0 -5px 8px rgba(130, 40, 70, 0.4), inset 0 3px 5px rgba(255, 240, 244, 0.5);
 }
 
-/* latar: pemandangan Fuji. Ukurannya mengikuti sisi layar yang lebih panjang; cakrawala tetap di --horizon. */
-:root { --sky: linear-gradient(#2f7fd6, #5aa5ea 38%, #a9d3f3 66%, #dcecf5 72%); --water: linear-gradient(#7fb0d8, #3f7bb8 18%, #2a5c9c); --tone: none; --tone-cloud: none; --tone-tree: none; }
-[data-theme="dark"] { --sky: linear-gradient(#0d1430, #232a5c 40%, #5b4b7f 64%, #a56f8c 72%); --water: linear-gradient(#6d5a80, #2a2f5c 20%, #12183a); --tone: brightness(0.5) saturate(1.1); --tone-cloud: brightness(0.5) sepia(0.55) hue-rotate(195deg) saturate(1.7); --tone-tree: brightness(0.6) saturate(1.35) hue-rotate(-8deg); }
-.backdrop { --u: max(1vw, 1.45vh); --horizon: 26vh; position: fixed; inset: 0; z-index: -1; overflow: hidden; pointer-events: none; user-select: none; background: var(--sky); }
-.layer { position: absolute; will-change: transform; }
-.layer img { display: block; width: 100%; height: auto; }
-.layer > * { filter: var(--tone); }
-.layer-clouds > * { filter: var(--tone-cloud); }
-.layer-sakura > * { filter: var(--tone-tree); }
-.layer-clouds { width: calc(var(--u) * 112); right: calc(var(--u) * -14); bottom: calc(var(--horizon) + var(--u) * 7); }
-.layer-fuji { width: calc(var(--u) * 82); right: calc(var(--u) * -20); bottom: calc(var(--horizon) - 1vh); }
-.layer-shore { width: calc(var(--u) * 122); right: calc(var(--u) * -12); bottom: calc(var(--horizon) - var(--u) * 1.7); }
-.layer-sakura { width: calc(var(--u) * 60); left: calc(var(--scene-left, 0px) - var(--u) * 6); bottom: calc(var(--u) * -9); }
-.lake { position: absolute; inset: auto 0 0; height: var(--horizon); overflow: hidden; background: var(--water); }
-.lake img { position: absolute; top: 0; right: calc(var(--u) * -20); width: calc(var(--u) * 82); transform: scaleY(-0.72); transform-origin: top; translate: 0 calc(var(--u) * 20.6); opacity: 0.28; filter: var(--tone) blur(2px); }
-.lake::after { content: ''; position: absolute; inset: 0; background: repeating-linear-gradient(transparent 0 7px, rgba(255, 255, 255, 0.1) 8px 9px, transparent 10px 15px); mask: linear-gradient(#000, transparent 85%); }
-.moon { display: none; }
-[data-theme="dark"] .moon { display: block; position: absolute; top: 11vh; right: 12vw; width: 64px; height: 64px; border-radius: 50%; background: radial-gradient(circle at 40% 36%, #fffaf0, #f0dfc4 70%); box-shadow: 0 0 60px 18px rgba(255, 236, 205, 0.22); }
+/* latar: pagoda, Fuji, dan sakura. Malam hari memakai gambar yang sama dengan cahaya senja yang diredupkan. */
+.backdrop { position: fixed; inset: 0; z-index: -1; overflow: hidden; pointer-events: none; user-select: none; background: linear-gradient(#6f9fe0, #f3c9c4 50%, #d993b4); }
+.scene { position: absolute; inset: -2.5% -16px -4.5%; display: block; will-change: transform; }
+.scene img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 50%; }
+[data-theme="dark"] .backdrop { background: #1a1836; }
+[data-theme="dark"] .scene img { filter: brightness(0.62) saturate(0.95) hue-rotate(-12deg); }
+[data-theme="dark"] .backdrop::before { content: ''; position: absolute; inset: 0; z-index: 1; background: linear-gradient(rgba(14, 18, 58, 0.62), rgba(38, 24, 66, 0.3) 55%, rgba(16, 12, 36, 0.5)); }
+.petal { z-index: 2; }
 .petal { position: absolute; top: 0; left: 0; width: 15px; height: 12px; border-radius: 90% 10% 70% 30%; background: linear-gradient(120deg, #ffe3ea, #f0a3ba); visibility: hidden; will-change: transform; }
 .petal.burst { visibility: visible; }
 [data-theme="dark"] .petal { background: linear-gradient(120deg, #d9a3b6, #9c5872); }
@@ -67,21 +57,15 @@ a { color: var(--accent-text); text-underline-offset: 3px; }
 .side { display: flex; align-items: center; justify-content: space-between; min-height: 56px; padding: 0 var(--space-4); border-bottom: 0; }
 .menu a { color: var(--text-muted); text-decoration: none; }
 .menu a:hover { color: var(--text); }
-main { display: grid; align-content: start; gap: var(--space-5); grid-template-columns: minmax(0, 1fr); max-width: 912px; padding: var(--space-5) var(--space-4); }
-.sheet { margin: 15vh 8px 100px; border-radius: var(--round-panel); background: var(--bg); box-shadow: var(--clay-panel); }
-.home { margin-bottom: 84px; }
-.narrow { display: grid; gap: var(--space-5); grid-template-columns: minmax(0, 1fr); max-width: 680px; }
+main { display: grid; align-content: start; gap: var(--space-5); grid-template-columns: minmax(0, 1fr); width: 100%; max-width: 776px; padding: var(--space-5) var(--space-4); }
+.sheet { width: calc(100% - 16px); margin: 15vh auto 100px; border-radius: var(--round-panel); background: var(--bg); box-shadow: var(--clay-panel); }
+.home { max-width: none; margin-bottom: 84px; }
+.narrow { display: grid; gap: var(--space-5); grid-template-columns: minmax(0, 1fr); width: 100%; max-width: 680px; margin-inline: auto; }
 
 @media (max-width: 899px) {
+  .home .hero-title { justify-self: center; }
   html { scroll-padding-bottom: 96px; }
   .side { position: relative; z-index: 2; margin: 8px; padding: 0 var(--space-3) 0 var(--space-4); background: var(--surface); border-radius: var(--round-card); box-shadow: var(--clay-raised); }
-  .backdrop { --horizon: 40vh; }
-  [data-theme="dark"] .moon { top: 84px; right: 5vw; width: 44px; height: 44px; }
-  .layer-fuji { right: auto; left: calc(62% - var(--u) * 26); width: calc(var(--u) * 53); }
-  .layer-clouds { right: calc(var(--u) * -52); }
-  .layer-shore { right: calc(var(--u) * -40); }
-  .layer-sakura { width: calc(var(--u) * 48); left: calc(var(--u) * -10); bottom: -1vh; }
-  .lake img { right: auto; left: calc(62% - var(--u) * 26); width: calc(var(--u) * 53); translate: 0 calc(var(--u) * 13.3); }
   .brand { white-space: nowrap; }
   .menu a { display: grid; justify-items: center; align-content: center; gap: 2px; min-height: 60px; font-size: min(0.75rem, 3.6vw); }
   .menu a.active { color: var(--accent-text); font-weight: 700; }
@@ -94,7 +78,6 @@ main { display: grid; align-content: start; gap: var(--space-5); grid-template-c
 }
 @media (min-width: 900px) {
   .shell { display: grid; grid-template-columns: calc(var(--sidebar-width) + 16px) minmax(0, 1fr); }
-  .backdrop { --scene-left: 250px; }
   .side { position: sticky; top: 16px; height: calc(100vh - 32px); margin: 16px 0 16px 16px; display: block; padding: var(--space-5) var(--space-3); border-radius: var(--round-panel); background: var(--surface); box-shadow: var(--clay-panel); overflow-y: auto; }
   .brand { display: grid; gap: 0; padding: 0 var(--space-3) var(--space-5); font-size: 1.125rem; }
   .menu { display: grid; gap: var(--space-1); }
@@ -105,10 +88,16 @@ main { display: grid; align-content: start; gap: var(--space-5); grid-template-c
   .menu-jp { font-size: 0.75rem; font-weight: 400; }
   .menu .short { display: none; }
   main { padding: var(--space-7); }
-  main.sheet { margin: 18vh var(--space-6) var(--space-6); }
-  main.home { max-width: none; padding: var(--space-7) var(--space-6) var(--space-6); }
+  main.sheet { width: calc(100% - 2 * var(--space-6)); margin: 18vh auto var(--space-6); }
+  main.home { max-width: 1120px; margin-inline: auto; padding: var(--space-7) var(--space-6) var(--space-6); }
   .home .hero { min-height: calc(100vh - 230px); }
   .home .panel { max-width: 560px; }
+}
+
+/* Laptop lebar: lembar materi tepat di tengah layar, bukan hanya di tengah sisa ruang di samping menu. */
+@media (min-width: 1280px) {
+  .shell:has(> .sheet) { grid-template-columns: calc(var(--sidebar-width) + 16px) minmax(0, 1fr) calc(var(--sidebar-width) + 16px); }
+  main.sheet { width: calc(100% - 2 * var(--space-4)); }
 }
 
 @media (max-width: 22.5em) { .brand span { display: none; } }
@@ -273,7 +262,7 @@ summary::-webkit-details-marker { display: none; }
 @keyframes draw { from { stroke-dashoffset: 100; } }
 
 /* tahap ingatan, kartu, pilihan, grafik */
-.stages { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); max-width: 560px; border-radius: var(--round-card); background: var(--surface); box-shadow: var(--clay-raised); }
+.stages { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); border-radius: var(--round-card); background: var(--surface); box-shadow: var(--clay-raised); }
 .stages li { display: grid; gap: 2px; justify-items: center; padding: var(--space-3) 2px; text-align: center; }
 .stages li + li { border-left: 1px solid var(--border); }
 .stages strong { font-size: 1.25rem; }
@@ -298,14 +287,14 @@ summary::-webkit-details-marker { display: none; }
 .verdict.know { left: 16px; background: var(--success-soft); color: var(--success); }
 .verdict.forget { right: 16px; background: var(--warning-soft); color: var(--warning); }
 .card-meaning { font-size: 1.5rem; line-height: 1.35; font-weight: 600; overflow-wrap: anywhere; }
-.bars { display: grid; grid-template-columns: repeat(14, minmax(0, 1fr)); gap: 4px; align-items: end; max-width: 560px; }
+.bars { display: grid; grid-template-columns: repeat(14, minmax(0, 1fr)); gap: 4px; align-items: end; }
 .bars li { display: grid; justify-items: center; font-size: 0.75rem; color: var(--text-muted); }
 .bar { width: 100%; max-width: 24px; background: var(--primary); border-radius: 3px 3px 0 0; }
 .bar-count { color: var(--text); font-weight: 600; }
 .bar-day { width: 100%; text-align: center; border-top: 1px solid var(--border-strong); padding-top: 2px; }
 
 /* kana */
-.kana-grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: var(--space-2); max-width: 520px; }
+.kana-grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: var(--space-2); }
 .kana-grid.wide { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .kana-grid li { display: grid; justify-items: center; gap: 2px; padding: var(--space-2) 0; border-radius: var(--round-control); background: var(--surface); box-shadow: var(--clay-button); }
 .kana-grid [lang="ja"] { font: 500 1.75rem/1.3 var(--font-jp-body); }

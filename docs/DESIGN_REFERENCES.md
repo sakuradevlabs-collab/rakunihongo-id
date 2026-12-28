@@ -11,5 +11,5 @@ Yang diambil hanya cara menyusun dan ukurannya. Tidak ada gambar atau kode yang 
 | [Resep claymorphism, Superdesign](https://superdesign.dev/styles/claymorphism) | Bayangan berwarna, cahaya dari atas, tombol turun 2px saat ditekan, garis fokus tetap terlihat |
 | [Core tabs, Duolingo](https://blog.duolingo.com/core-tabs-redesign/) | Hiasan besar hanya di beranda; halaman belajar memakai lembar polos supaya mudah dibaca |
 
-Pustaka: GSAP (awan, kelopak, kedalaman), Motion (kartu, balok kana, lembar halaman), Lenis (gulir halus). Lisensi GSAP: https://gsap.com/standard-license
-Gambar dibuat dengan `node tools/render-scene.mjs <jalur playwright>` dari `tools/scene.html`. Warna malam dibuat dengan CSS dari gambar yang sama.
+Pustaka: GSAP (kelopak dan geseran latar), Motion (kartu, balok kana, lembar halaman), Lenis (gulir halus). Lisensi GSAP: https://gsap.com/standard-license
+Latar sekarang memakai gambar pagoda, Gunung Fuji, dan sakura dari pemilik proyek (`src/assets/scene/pagoda.webp`, potongan HP `pagoda-hp.webp`). Warna malam dibuat dengan CSS dari gambar yang sama. Latar gambar sendiri yang lama ada di riwayat git (commit 8cedeb3).

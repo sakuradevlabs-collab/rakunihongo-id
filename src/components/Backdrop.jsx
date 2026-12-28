@@ -1,23 +1,14 @@
 import { useEffect, useRef } from 'react';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
-import clouds from '../assets/scene/clouds.webp';
-import fuji from '../assets/scene/fuji.webp';
-import shore from '../assets/scene/shore.webp';
-import sakura from '../assets/scene/sakura.webp';
+import pagoda from '../assets/scene/pagoda.webp';
+import pagodaPhone from '../assets/scene/pagoda-hp.webp';
 
 gsap.registerPlugin(ScrollTrigger);
 
 const PETALS = 16;
 const CONTROLS = 'a, button, input, select, label, summary, .side, .sheet, .panel, .flash';
-// Jarak geser tiap lapisan dalam piksel: yang jauh hampir diam, yang dekat bergerak lebih banyak.
-const DEPTH = { clouds: 7, fuji: 4, shore: 9, sakura: 24 };
-
-const Layer = ({ name, src }) => (
-  <div className={`layer layer-${name}`} data-layer={name}><img src={src} alt="" draggable="false" /></div>
-);
-
-// Pemandangan di belakang halaman: langit, awan, Gunung Fuji, tepi danau, dan pohon sakura. Gambarnya dibuat dengan tools/scene.html.
+// Pemandangan di belakang halaman: pagoda, Gunung Fuji, dan sakura saat matahari terbit. Gambarnya dari pemilik proyek.
 // Hanya hiasan. Tidak menangkap klik dan diam saat pengguna meminta gerak dikurangi.
 export function Backdrop() {
   const root = useRef(null);
@@ -26,39 +17,25 @@ export function Backdrop() {
     const scene = root.current;
     const media = gsap.matchMedia(scene);
     media.add('(prefers-reduced-motion: no-preference)', () => {
-      const layers = gsap.utils.toArray('[data-layer]');
-      const images = layers.map(l => l.firstElementChild);
-
-      // Awan berjalan sangat pelan.
-      gsap.fromTo('.cloud-drift', { xPercent: -2.5 }, { xPercent: 2.5, duration: 70, ease: 'sine.inOut', yoyo: true, repeat: -1 });
-
-      // Kedalaman saat digulir.
-      gsap.timeline({ defaults: { ease: 'none' }, scrollTrigger: { start: 0, end: () => window.innerHeight, scrub: true } })
-        .to('.layer-clouds', { y: 40 }, 0)
-        .to('.layer-fuji', { y: 26 }, 0)
-        .to('.layer-sakura', { y: -56 }, 0);
-
-      // Kedalaman saat kursor bergerak.
-      const shift = images.map((img, i) => {
-        const depth = DEPTH[layers[i].dataset.layer];
-        const x = gsap.quickTo(img, 'x', { duration: 1.1, ease: 'power3.out' });
-        const y = gsap.quickTo(img, 'y', { duration: 1.1, ease: 'power3.out' });
-        return (px, py) => { x(-px * depth); y(-py * depth * 0.4); };
-      });
+      // Gambar bergeser pelan saat digulir dan saat kursor bergerak. Sisinya dilebihkan di CSS supaya tepinya tidak terlihat.
+      gsap.fromTo('.scene', { yPercent: 0 }, { yPercent: -2, ease: 'none', scrollTrigger: { start: 0, end: () => window.innerHeight, scrub: true } });
+      const x = gsap.quickTo('.scene img', 'x', { duration: 1.2, ease: 'power3.out' });
+      const y = gsap.quickTo('.scene img', 'y', { duration: 1.2, ease: 'power3.out' });
       const move = e => {
         if (e.pointerType !== 'mouse') return;
         const px = e.clientX / window.innerWidth * 2 - 1, py = e.clientY / window.innerHeight * 2 - 1;
-        shift.forEach(set => set(px, py));
+        x(-px * 12);
+        y(-py * 6);
       };
 
-      // Kelopak gugur dari pohon.
+      // Kelopak gugur.
       const { random } = gsap.utils;
       const tweens = new Set();
       const fall = (petal, first) => {
         const w = window.innerWidth, h = window.innerHeight, duration = random(11, 20);
         const line = gsap.timeline({ onComplete: () => { tweens.delete(line); fall(petal, false); } });
         tweens.add(line);
-        gsap.set(petal, { x: random(-60, w * 0.55), y: random(h * 0.2, h * 0.5), scale: random(0.55, 1.15), rotation: random(0, 360), autoAlpha: 0 });
+        gsap.set(petal, { x: random(-60, w * 0.8), y: random(-20, h * 0.45), scale: random(0.55, 1.15), rotation: random(0, 360), autoAlpha: 0 });
         line.to(petal, { y: h + 30, duration, ease: 'none' }, 0)
           .to(petal, { x: `+=${random(120, 420)}`, duration, ease: 'sine.inOut' }, 0)
           .to(petal, { rotation: `+=${random(180, 620)}`, rotationX: random(180, 540), duration, ease: 'none' }, 0)
@@ -95,12 +72,10 @@ export function Backdrop() {
 
   return (
     <div className="backdrop" aria-hidden="true" ref={root}>
-      <div className="moon" />
-      <div className="layer layer-clouds" data-layer="clouds"><div><img className="cloud-drift" src={clouds} alt="" /></div></div>
-      <Layer name="fuji" src={fuji} />
-      <div className="lake"><img src={fuji} alt="" /></div>
-      <Layer name="shore" src={shore} />
-      <Layer name="sakura" src={sakura} />
+      <picture className="scene">
+        <source media="(max-width: 899px) and (orientation: portrait)" srcSet={pagodaPhone} />
+        <img src={pagoda} alt="" draggable="false" />
+      </picture>
       {Array.from({ length: PETALS }, (_, i) => <i key={i} className="petal" />)}
     </div>
   );
