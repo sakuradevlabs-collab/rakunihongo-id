@@ -85,9 +85,9 @@ function Summary({ lesson, score, next }) {
     <section className="section summary">
       {!next && <Stamp draw label={`Hanamaru: Bab ${lesson.number} selesai`} />}
       <h2>{next ? 'Pola ini selesai' : `Bab ${lesson.number} selesai`}</h2>
-      {score.paham !== undefined && <p>Pemahaman: {score.paham} dari 5 benar pada percobaan pertama.</p>}
-      {score.susun !== undefined && <p>Susun kalimat: {score.susun} dari 5 benar pada percobaan pertama.</p>}
-      <p className="muted">10 soal pola ini akan muncul di Ulangan mulai besok.</p>
+      {score.paham !== undefined && <p>Pemahaman: {score.paham} dari 5 benar pada percobaan pertama</p>}
+      {score.susun !== undefined && <p>Susun kalimat: {score.susun} dari 5 benar pada percobaan pertama</p>}
+      <p className="muted">10 soal pola ini akan muncul di Ulangan mulai besok</p>
       <div className="actions">
         {next && <Link className="btn primary" to={`/pelajaran/${lesson.number}/${next}`}>Pola berikutnya</Link>}
         <Link className="btn" to={`/pelajaran/${lesson.number}`}>Kembali ke Bab {lesson.number}</Link>

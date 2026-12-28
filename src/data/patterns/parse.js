@@ -1,4 +1,6 @@
 // Format: "=== nomor | judul kana | tema", "## rumus", "arti:", "fungsi:", "jelas:", "catat:", "- kana | Indonesia | bentuk lain".
+// " // " memisahkan kalimat yang berurutan.
+const lines = s => s?.trim().replaceAll(' // ', '\n');
 export function parsePatterns(text) {
   const chapters = [];
   let chapter, pattern;
@@ -13,12 +15,12 @@ export function parsePatterns(text) {
       pattern = { id: `b${chapter.no}p${chapter.patterns.length + 1}`, no: chapter.no, rumus: line.slice(3), arti: '', fungsi: '', jelas: '', catat: '', contoh: [] };
       chapter.patterns.push(pattern);
     } else if (line.startsWith('- ')) {
-      const [jp, arti, ubah] = line.slice(2).split('|').map(s => s.trim());
+      const [jp, arti, ubah] = line.slice(2).split('|').map(lines);
       pattern.contoh.push({ jp, arti, ubah });
     } else {
       const m = line.match(/^(arti|fungsi|jelas|catat): (.+)$/);
       if (!m) throw new Error('Baris tidak dikenal: ' + line);
-      pattern[m[1]] = m[2];
+      pattern[m[1]] = lines(m[2]);
     }
   }
   return chapters;

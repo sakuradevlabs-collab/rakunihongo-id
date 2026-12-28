@@ -10,6 +10,7 @@ import { countAnswer, resumeStep, setStep, STEPS } from '../domain/progress.js';
 import { current, firstTryCorrect, isDone, isFirstTry, scramble, startRound, submit } from '../domain/round.js';
 import { enroll } from '../domain/schedule.js';
 import { NotFoundPage } from './NotFoundPage.jsx';
+import { Lines } from '../components/Lines.jsx';
 
 // Langkahnya sama dengan pelajaran pola, hanya 'susun' diganti simulasi.
 const STEP_NAMES = { pola: 'Dialog', paham: 'Paham', susun: 'Simulasi', rangkum: 'Rangkuman' };
@@ -67,9 +68,9 @@ function Conversation({ talk }) {
       {step === 'rangkum' && (
         <section className="section summary">
           <h2>Percakapan selesai</h2>
-          {score.paham !== undefined && <p>Pemahaman: {score.paham} dari {talk.quiz.length} benar pada percobaan pertama.</p>}
-          {score[role] !== undefined && <p>Simulasi sebagai {talk.roles[role]}: {score[role]} dari {talk.lines.filter(l => l.who === role).length} langsung tepat.</p>}
-          <p className="muted">Soal pemahaman percakapan ini akan muncul di Ulangan mulai besok.</p>
+          {score.paham !== undefined && <p>Pemahaman: {score.paham} dari {talk.quiz.length} benar pada percobaan pertama</p>}
+          {score[role] !== undefined && <p>Simulasi sebagai {talk.roles[role]}: {score[role]} dari {talk.lines.filter(l => l.who === role).length} langsung tepat</p>}
+          <p className="muted">Soal pemahaman percakapan ini akan muncul di Ulangan mulai besok</p>
           <div className="actions">
             <button type="button" className="btn primary" onClick={() => { setRole(otherRole); go('susun'); }}>Simulasi sebagai {talk.roles[otherRole]}</button>
             <button type="button" className="btn" onClick={() => go('pola')}>Baca dialog lagi</button>
@@ -85,7 +86,7 @@ const Line = ({ line, me, talk, translate }) => (
   <li className={line.who === me ? 'me' : undefined}>
     <span className="who">{talk.roles[line.who]}</span>
     <Ja>{line.jp}</Ja>
-    {translate && <span className="muted">{line.arti}</span>}
+    {translate && <span className="muted"><Lines text={line.arti} /></span>}
   </li>
 );
 
@@ -93,7 +94,7 @@ function Reading({ talk, me, onNext }) {
   const [translate, setTranslate] = useState(true);
   return (
     <>
-      <p>{talk.context}</p>
+      <p><Lines text={talk.context} /></p>
       <button type="button" className="btn fit" aria-pressed={translate} onClick={() => setTranslate(!translate)}>{translate ? 'Sembunyikan arti' : 'Tampilkan arti'}</button>
       <ol className="dialog">{talk.lines.map((l, i) => <Line key={i} line={l} me={me} talk={talk} translate={translate} />)}</ol>
       <section className="section">
@@ -129,14 +130,14 @@ function Simulation({ talk, role, onAnswer, onDone }) {
   };
   return (
     <section className="section">
-      <p>Kamu menjadi {talk.roles[role]}. Pilih ucapan yang tepat untuk setiap giliran.</p>
+      <p><Lines text={`Kamu menjadi ${talk.roles[role]}\nPilih ucapan yang tepat untuk setiap giliran`} /></p>
       <ol className="dialog">{talk.lines.slice(0, at + (correct ? 1 : 0)).map((l, i) => <Line key={i} line={l} me={role} talk={talk} translate />)}</ol>
       {finished ? <button ref={next} type="button" className="btn primary" onClick={() => onDone(good)}>Lihat rangkuman</button> : (
         <>
           {!correct && (
             <>
               <h2>Apa yang kamu ucapkan?</h2>
-              <p className="muted">Maksudnya: {line.arti}</p>
+              <p className="muted">Maksudnya: <Lines text={line.arti} /></p>
               <div className="options">
                 {orders[at].map(i => (
                   <button key={i} type="button" className={`btn option${tried.includes(i) ? ' wrong' : ''}`} disabled={tried.includes(i)} onClick={() => pick(i)}>
@@ -149,7 +150,7 @@ function Simulation({ talk, role, onAnswer, onDone }) {
           {tried.length > 0 && (
             <div ref={feedback} className={`feedback ${correct ? 'ok' : 'no'}`} role="status">
               <h2>{correct ? '✓ Tepat' : '✕ Coba pilihan lain'}</h2>
-              <p>{line.why}</p>
+              <p><Lines text={line.why} /></p>
               {correct && <button ref={next} type="button" className="btn primary" onClick={() => { setAt(nextMine(at + 1)); setTried([]); }}>Lanjut</button>}
             </div>
           )}

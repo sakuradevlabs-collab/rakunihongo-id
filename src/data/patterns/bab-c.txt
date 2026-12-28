@@ -1,485 +1,485 @@
 === 18 | しゅみは なんですか | Kemampuan dan hobi
 ## KB が できます
-arti: Bisa KB.
-fungsi: Menyatakan kemampuan atau kemungkinan.
-jelas: できます berarti bisa. Kata bendanya berupa kegiatan atau keterampilan, ditandai が.
-catat: Dalam konteks lain できます berarti "jadi dibangun", misalnya えきの まえに みせが できました.
-- わたしは りょうりが できます。|Saya bisa memasak.
-- シティさんは ちゅうごくごが できます。|Siti bisa bahasa Mandarin.
-- ブディさんは うんてんが できます。|Budi bisa menyetir.
-- わたしは すいえいが できません。|Saya tidak bisa berenang.
-- テニスが できますか。|Apakah Anda bisa bermain tenis?
+arti: Bisa KB
+fungsi: Menyatakan kemampuan atau kemungkinan
+jelas: できます berarti bisa // Kata bendanya berupa kegiatan atau keterampilan, ditandai が
+catat: Dalam konteks lain できます berarti "jadi dibangun", misalnya えきの まえに みせが できました
+- わたしは りょうりが できます|Saya bisa memasak
+- シティさんは ちゅうごくごが できます|Siti bisa bahasa Mandarin
+- ブディさんは うんてんが できます|Budi bisa menyetir
+- わたしは すいえいが できません|Saya tidak bisa berenang
+- テニスが できますか|Apakah Anda bisa bermain tenis?
 ## KK(kamus) ことが できます
-arti: Bisa KK.
-fungsi: Menyatakan kemampuan, atau sesuatu yang bisa dilakukan karena keadaan.
-jelas: こと mengubah kata kerja menjadi kata benda, lalu diikuti が できます.
-catat: Untuk fasilitas atau aturan, artinya "di sini bisa dilakukan".
-- わたしは かんじを よむ ことが できます。|Saya bisa membaca huruf kanji.
-- ピアノを ひく ことが できます。|Saya bisa bermain piano.
-- ここで きっぷを かう ことが できます。|Tiket bisa dibeli di sini.
-- カードで はらう ことが できますか。|Bisa bayar pakai kartu?
-- わたしは くるまを うんてんする ことが できません。|Saya tidak bisa mengendarai mobil.
+arti: Bisa KK
+fungsi: Menyatakan kemampuan, atau sesuatu yang bisa dilakukan karena keadaan
+jelas: こと mengubah kata kerja menjadi kata benda, lalu diikuti が できます
+catat: Untuk fasilitas atau aturan, artinya "di sini bisa dilakukan"
+- わたしは かんじを よむ ことが できます|Saya bisa membaca huruf kanji
+- ピアノを ひく ことが できます|Saya bisa bermain piano
+- ここで きっぷを かう ことが できます|Tiket bisa dibeli di sini
+- カードで はらう ことが できますか|Bisa bayar pakai kartu?
+- わたしは くるまを うんてんする ことが できません|Saya tidak bisa mengendarai mobil
 ## Kelompok kata kerja ke KK(kamus)
-arti: Cara mengubah KK-ます menjadi bentuk kamus.
-fungsi: Dasar untuk ことが できます, まえに, とき, と, dan bentuk biasa.
-jelas: Kelompok 1: bunyi berakhiran i sebelum ます diganti bunyi u (かきます → かく, のみます → のむ). Kelompok 2: ます diganti る. Kelompok 3: します menjadi する, きます menjadi くる.
-catat: Sebagian kata berakhiran る termasuk kelompok 1, misalnya かえる.
-- わたしは うたを うたう ことが すきです。|Saya suka menyanyi.|うたいます → うたう
-- にほんの しんぶんを よむ ことが できます。|Saya bisa membaca koran Jepang.|よみます → よむ
-- あさ はやく おきる ことが できません。|Saya tidak bisa bangun pagi-pagi.|おきます → おきる
-- ここに くる ことが できますか。|Apakah Anda bisa datang ke sini?|きます → くる
-- まいにち うんどうする ことは たいせつです。|Berolahraga setiap hari itu penting.|うんどうします → うんどうする
+arti: Cara mengubah KK-ます menjadi bentuk kamus
+fungsi: Dasar untuk ことが できます, まえに, とき, と, dan bentuk biasa
+jelas: Kelompok 1: bunyi berakhiran i sebelum ます diganti bunyi u (かきます → かく, のみます → のむ) // Kelompok 2: ます diganti る // Kelompok 3: します menjadi する, きます menjadi くる
+catat: Sebagian kata berakhiran る termasuk kelompok 1, misalnya かえる
+- わたしは うたを うたう ことが すきです|Saya suka menyanyi|うたいます → うたう
+- にほんの しんぶんを よむ ことが できます|Saya bisa membaca koran Jepang|よみます → よむ
+- あさ はやく おきる ことが できません|Saya tidak bisa bangun pagi-pagi|おきます → おきる
+- ここに くる ことが できますか|Apakah Anda bisa datang ke sini?|きます → くる
+- まいにち うんどうする ことは たいせつです|Berolahraga setiap hari itu penting|うんどうします → うんどうする
 ## しゅみは KB／KK(kamus) ことです
-arti: Hobi saya adalah KB atau melakukan KK.
-fungsi: Memperkenalkan hobi.
-jelas: Kata kerja harus diberi こと supaya bisa berfungsi sebagai kata benda.
-catat: Kata kerja tidak bisa langsung diikuti です; こと wajib ada.
-- わたしの しゅみは りょこうです。|Hobi saya jalan-jalan.
-- しゅみは えいがを みる ことです。|Hobi saya menonton film.
-- ちちの しゅみは さかなを つる ことです。|Hobi ayah saya memancing.
-- シティさんの しゅみは しゃしんを とる ことです。|Hobi Siti memotret.
-- あなたの しゅみは なんですか。|Apa hobi Anda?
+arti: Hobi saya adalah KB atau melakukan KK
+fungsi: Memperkenalkan hobi
+jelas: Kata kerja harus diberi こと supaya bisa berfungsi sebagai kata benda
+catat: Kata kerja tidak bisa langsung diikuti です; こと wajib ada
+- わたしの しゅみは りょこうです|Hobi saya jalan-jalan
+- しゅみは えいがを みる ことです|Hobi saya menonton film
+- ちちの しゅみは さかなを つる ことです|Hobi ayah saya memancing
+- シティさんの しゅみは しゃしんを とる ことです|Hobi Siti memotret
+- あなたの しゅみは なんですか|Apa hobi Anda?
 ## KK(kamus)／KB の まえに、KK
 arti: Sebelum KK atau KB, ...
-fungsi: Menyatakan bahwa sesuatu dilakukan lebih dulu.
-jelas: Sebelum まえに, kata kerja selalu bentuk kamus, walaupun kalimatnya lampau. Kata benda diberi の.
-catat: Keterangan lama waktu tidak memakai の, misalnya さんねん まえに (tiga tahun lalu).
-- ねる まえに、ほんを よみます。|Sebelum tidur saya membaca buku.
-- にほんへ くる まえに、ひらがなを べんきょうしました。|Sebelum datang ke Jepang saya belajar hiragana.
-- しょくじの まえに、てを あらいます。|Sebelum makan saya mencuci tangan.
-- かいぎの まえに、しりょうを コピーして ください。|Sebelum rapat, tolong fotokopi bahannya.
-- いちねん まえに、けっこんしました。|Saya menikah setahun yang lalu.
+fungsi: Menyatakan bahwa sesuatu dilakukan lebih dulu
+jelas: Sebelum まえに, kata kerja selalu bentuk kamus, walaupun kalimatnya lampau // Kata benda diberi の
+catat: Keterangan lama waktu tidak memakai の, misalnya さんねん まえに (tiga tahun lalu)
+- ねる まえに、ほんを よみます|Sebelum tidur saya membaca buku
+- にほんへ くる まえに、ひらがなを べんきょうしました|Sebelum datang ke Jepang saya belajar hiragana
+- しょくじの まえに、てを あらいます|Sebelum makan saya mencuci tangan
+- かいぎの まえに、しりょうを コピーして ください|Sebelum rapat, tolong fotokopi bahannya
+- いちねん まえに、けっこんしました|Saya menikah setahun yang lalu
 ## なかなか KK-ません
-arti: Tidak juga atau sulit sekali KK.
-fungsi: Menyatakan sesuatu tidak mudah terjadi.
-jelas: なかなか diikuti bentuk negatif.
-catat: Dalam kalimat positif なかなか berarti "cukup, lumayan".
-- バスが なかなか きません。|Busnya tidak datang-datang.
-- なかなか ねる ことが できません。|Saya sulit sekali tidur.
-- かんじを おぼえる ことが なかなか できません。|Saya sulit sekali menghafal kanji.
-- しごとが なかなか おわりません。|Pekerjaannya tidak selesai-selesai.
-- いい ほんが なかなか ありません。|Sulit menemukan buku yang bagus.
+arti: Tidak juga atau sulit sekali KK
+fungsi: Menyatakan sesuatu tidak mudah terjadi
+jelas: なかなか diikuti bentuk negatif
+catat: Dalam kalimat positif なかなか berarti "cukup, lumayan"
+- バスが なかなか きません|Busnya tidak datang-datang
+- なかなか ねる ことが できません|Saya sulit sekali tidur
+- かんじを おぼえる ことが なかなか できません|Saya sulit sekali menghafal kanji
+- しごとが なかなか おわりません|Pekerjaannya tidak selesai-selesai
+- いい ほんが なかなか ありません|Sulit menemukan buku yang bagus
 ## ぜひ KK(ます)たいです／KK-て ください
-arti: Sungguh ingin KK / silakan sekali KK.
-fungsi: Menguatkan harapan atau ajakan.
-jelas: ぜひ berarti "benar-benar", dipakai untuk keinginan dan permintaan.
-catat: Tidak dipakai dengan kalimat negatif.
-- ぜひ きょうとへ いきたいです。|Saya ingin sekali pergi ke Kyoto.
-- ぜひ うちへ あそびに きて ください。|Silakan sekali main ke rumah saya.
-- ぜひ いちど たべて ください。|Cobalah makan sekali saja.
-- ぜひ また あいたいです。|Saya ingin sekali bertemu lagi.
-- こんど ぜひ いっしょに うたいましょう。|Lain kali ayo kita menyanyi bersama.
+arti: Sungguh ingin KK / silakan sekali KK
+fungsi: Menguatkan harapan atau ajakan
+jelas: ぜひ berarti "benar-benar", dipakai untuk keinginan dan permintaan
+catat: Tidak dipakai dengan kalimat negatif
+- ぜひ きょうとへ いきたいです|Saya ingin sekali pergi ke Kyoto
+- ぜひ うちへ あそびに きて ください|Silakan sekali main ke rumah saya
+- ぜひ いちど たべて ください|Cobalah makan sekali saja
+- ぜひ また あいたいです|Saya ingin sekali bertemu lagi
+- こんど ぜひ いっしょに うたいましょう|Lain kali ayo kita menyanyi bersama
 
 === 19 | したことが あります | Pengalaman dan perubahan
 ## KK-た ことが あります
-arti: Pernah KK.
-fungsi: Menceritakan pengalaman.
-jelas: Bentuk た + ことが あります. Bentuk た dibuat seperti bentuk て.
-catat: Bukan untuk kejadian biasa baru-baru ini. "Kemarin makan nasi" cukup たべました.
-- ふじさんに のぼった ことが あります。|Saya pernah mendaki Gunung Fuji.
-- すしを たべた ことが あります。|Saya pernah makan sushi.
-- にほんへ いった ことが ありません。|Saya belum pernah ke Jepang.
-- しんかんせんに のった ことが ありますか。|Pernah naik Shinkansen?
-- いちど きものを きた ことが あります。|Saya pernah sekali memakai kimono.
+arti: Pernah KK
+fungsi: Menceritakan pengalaman
+jelas: Bentuk た + ことが あります // Bentuk た dibuat seperti bentuk て
+catat: Bukan untuk kejadian biasa baru-baru ini // "Kemarin makan nasi" cukup たべました
+- ふじさんに のぼった ことが あります|Saya pernah mendaki Gunung Fuji
+- すしを たべた ことが あります|Saya pernah makan sushi
+- にほんへ いった ことが ありません|Saya belum pernah ke Jepang
+- しんかんせんに のった ことが ありますか|Pernah naik Shinkansen?
+- いちど きものを きた ことが あります|Saya pernah sekali memakai kimono
 ## Kelompok kata kerja ke KK-た
-arti: Cara membentuk bentuk lampau biasa.
-fungsi: Dasar untuk ことが あります, たり, たら, dan bentuk biasa.
-jelas: Ambil bentuk て, lalu ganti て dengan た dan で dengan だ.
-catat: いきます menjadi いった, sejalan dengan いって.
-- きのう てがみを かいた。|Kemarin saya menulis surat.|かいて → かいた
-- さっき みずを のんだ。|Tadi saya minum air.|のんで → のんだ
-- もう ひるごはんを たべた。|Saya sudah makan siang.|たべて → たべた
-- ともだちが うちに きた。|Teman datang ke rumah.|きて → きた
-- せんしゅう テストを した。|Minggu lalu saya ikut tes.|して → した
+arti: Cara membentuk bentuk lampau biasa
+fungsi: Dasar untuk ことが あります, たり, たら, dan bentuk biasa
+jelas: Ambil bentuk て, lalu ganti て dengan た dan で dengan だ
+catat: いきます menjadi いった, sejalan dengan いって
+- きのう てがみを かいた|Kemarin saya menulis surat|かいて → かいた
+- さっき みずを のんだ|Tadi saya minum air|のんで → のんだ
+- もう ひるごはんを たべた|Saya sudah makan siang|たべて → たべた
+- ともだちが うちに きた|Teman datang ke rumah|きて → きた
+- せんしゅう テストを した|Minggu lalu saya ikut tes|して → した
 ## KK1-たり、KK2-たり します
-arti: Melakukan KK1, KK2, dan semacamnya.
-fungsi: Menyebut beberapa kegiatan sebagai contoh.
-jelas: Bentuk た + り, ditutup します. Urutan waktunya tidak penting.
-catat: Waktu ditentukan oleh します di akhir: します atau しました.
-- にちようびは せんたくしたり、そうじしたり します。|Hari Minggu saya mencuci, bersih-bersih, dan semacamnya.
-- やすみの ひは ほんを よんだり、おんがくを きいたり します。|Saat libur saya membaca, mendengarkan musik, dan sebagainya.
-- きのうは かいものしたり、えいがを みたり しました。|Kemarin saya berbelanja, menonton film, dan lain-lain.
-- パーティーで うたったり、おどったり しました。|Di pesta kami menyanyi, menari, dan sebagainya.
-- よる でんわを かけたり、メールを かいたり します。|Malam hari saya menelepon, menulis surel, dan lainnya.
+arti: Melakukan KK1, KK2, dan semacamnya
+fungsi: Menyebut beberapa kegiatan sebagai contoh
+jelas: Bentuk た + り, ditutup します // Urutan waktunya tidak penting
+catat: Waktu ditentukan oleh します di akhir: します atau しました
+- にちようびは せんたくしたり、そうじしたり します|Hari Minggu saya mencuci, bersih-bersih, dan semacamnya
+- やすみの ひは ほんを よんだり、おんがくを きいたり します|Saat libur saya membaca, mendengarkan musik, dan sebagainya
+- きのうは かいものしたり、えいがを みたり しました|Kemarin saya berbelanja, menonton film, dan lain-lain
+- パーティーで うたったり、おどったり しました|Di pesta kami menyanyi, menari, dan sebagainya
+- よる でんわを かけたり、メールを かいたり します|Malam hari saya menelepon, menulis surel, dan lainnya
 ## KS-i~く／KS-na に／KB に なります
 arti: Menjadi ...
-fungsi: Menyatakan perubahan keadaan.
-jelas: KS-i: い menjadi く. KS-na dan KB: tambahkan に. Lalu なります.
-catat: Bentuk lampaunya なりました, misalnya さむく なりました.
-- だんだん あたたかく なります。|Lama-lama menjadi hangat.
-- へやが きれいに なりました。|Kamarnya sudah jadi bersih.
-- らいねん にじゅっさいに なります。|Tahun depan saya berumur 20 tahun.
-- わたしは いしゃに なりたいです。|Saya ingin menjadi dokter.
-- もう おそく なりました。|Sudah larut.
+fungsi: Menyatakan perubahan keadaan
+jelas: KS-i: い menjadi く // KS-na dan KB: tambahkan に // Lalu なります
+catat: Bentuk lampaunya なりました, misalnya さむく なりました
+- だんだん あたたかく なります|Lama-lama menjadi hangat
+- へやが きれいに なりました|Kamarnya sudah jadi bersih
+- らいねん にじゅっさいに なります|Tahun depan saya berumur 20 tahun
+- わたしは いしゃに なりたいです|Saya ingin menjadi dokter
+- もう おそく なりました|Sudah larut
 ## いちども KK-た ことが ありません
-arti: Belum pernah KK sama sekali.
-fungsi: Menegaskan tidak adanya pengalaman.
-jelas: いちども berarti "sekali pun" dan diikuti bentuk negatif.
-catat: Untuk pengalaman berulang pakai なんども (berkali-kali) dengan bentuk positif.
-- いちども ゆきを みた ことが ありません。|Saya belum pernah sekali pun melihat salju.
-- いちども おくれた ことが ありません。|Saya tidak pernah terlambat sekali pun.
-- わたしは いちども ひこうきに のった ことが ありません。|Saya belum pernah naik pesawat sama sekali.
-- なっとうは いちども たべた ことが ありません。|Natto belum pernah saya makan.
-- とうきょうへは いちども いった ことが ありません。|Ke Tokyo saya belum pernah sama sekali.
+arti: Belum pernah KK sama sekali
+fungsi: Menegaskan tidak adanya pengalaman
+jelas: いちども berarti "sekali pun" dan diikuti bentuk negatif
+catat: Untuk pengalaman berulang pakai なんども (berkali-kali) dengan bentuk positif
+- いちども ゆきを みた ことが ありません|Saya belum pernah sekali pun melihat salju
+- いちども おくれた ことが ありません|Saya tidak pernah terlambat sekali pun
+- わたしは いちども ひこうきに のった ことが ありません|Saya belum pernah naik pesawat sama sekali
+- なっとうは いちども たべた ことが ありません|Natto belum pernah saya makan
+- とうきょうへは いちども いった ことが ありません|Ke Tokyo saya belum pernah sama sekali
 
 === 20 | ともだちと はなす | Percakapan akrab
 ## KK(kamus)／KK-ない／KK-た／KK-なかった
-arti: Melakukan / tidak / sudah / tidak (lampau), dengan gaya akrab.
-fungsi: Berbicara santai dengan teman dan keluarga, juga dipakai di dalam kalimat majemuk.
-jelas: ます menjadi bentuk kamus, ません menjadi ない, ました menjadi た, ませんでした menjadi なかった.
-catat: Jangan dipakai kepada atasan atau orang yang baru dikenal.
-- あした えいがを みる。|Besok aku mau nonton film.
-- きょうは どこへも いかない。|Hari ini aku tidak ke mana-mana.
-- けさ パンを たべた。|Tadi pagi aku makan roti.
-- きのうは べんきょうしなかった。|Kemarin aku tidak belajar.
-- まいばん にっきを かく。|Tiap malam aku menulis buku harian.
+arti: Melakukan / tidak / sudah / tidak (lampau), dengan gaya akrab
+fungsi: Berbicara santai dengan teman dan keluarga, juga dipakai di dalam kalimat majemuk
+jelas: ます menjadi bentuk kamus, ません menjadi ない, ました menjadi た, ませんでした menjadi なかった
+catat: Jangan dipakai kepada atasan atau orang yang baru dikenal
+- あした えいがを みる|Besok aku mau nonton film
+- きょうは どこへも いかない|Hari ini aku tidak ke mana-mana
+- けさ パンを たべた|Tadi pagi aku makan roti
+- きのうは べんきょうしなかった|Kemarin aku tidak belajar
+- まいばん にっきを かく|Tiap malam aku menulis buku harian
 ## KS-i（～い／～くない／～かった／～くなかった）
-arti: KS / tidak KS / tadinya KS / tadinya tidak KS.
-fungsi: Menggambarkan sesuatu dengan gaya akrab.
-jelas: Cukup buang です dari bentuk sopan.
-catat: いい berubah menjadi よくない, よかった, よくなかった.
-- この ケーキは おいしい。|Kue ini enak.
-- きょうは ぜんぜん さむくない。|Hari ini sama sekali tidak dingin.
-- りょこうは たのしかった。|Perjalanannya seru.
-- テストは むずかしくなかった。|Tesnya tidak sulit.
-- てんきは あまり よくなかった。|Cuacanya kurang bagus.
+arti: KS / tidak KS / tadinya KS / tadinya tidak KS
+fungsi: Menggambarkan sesuatu dengan gaya akrab
+jelas: Cukup buang です dari bentuk sopan
+catat: いい berubah menjadi よくない, よかった, よくなかった
+- この ケーキは おいしい|Kue ini enak
+- きょうは ぜんぜん さむくない|Hari ini sama sekali tidak dingin
+- りょこうは たのしかった|Perjalanannya seru
+- テストは むずかしくなかった|Tesnya tidak sulit
+- てんきは あまり よくなかった|Cuacanya kurang bagus
 ## KS-na／KB（～だ／～じゃない／～だった／～じゃなかった）
-arti: Adalah ... / bukan / dulu / dulu bukan.
-fungsi: Bentuk akrab untuk kalimat kata benda dan KS-na.
-jelas: です menjadi だ, でした menjadi だった.
+arti: Adalah ... / bukan / dulu / dulu bukan
+fungsi: Bentuk akrab untuk kalimat kata benda dan KS-na
+jelas: です menjadi だ, でした menjadi だった
 catat: Dalam pertanyaan akrab, だ dibuang, misalnya げんき？
-- きょうは やすみだ。|Hari ini libur.
-- わたしは がくせいじゃない。|Aku bukan pelajar.
-- きのうは ゆきだった。|Kemarin bersalju.
-- しごとは あまり かんたんじゃなかった。|Kerjaannya tidak begitu gampang.
-- ブディさんは とても しんせつだ。|Budi baik sekali.
+- きょうは やすみだ|Hari ini libur
+- わたしは がくせいじゃない|Aku bukan pelajar
+- きのうは ゆきだった|Kemarin bersalju
+- しごとは あまり かんたんじゃなかった|Kerjaannya tidak begitu gampang
+- ブディさんは とても しんせつだ|Budi baik sekali
 ## Kalimat bentuk biasa＋？
-arti: Pertanyaan santai.
-fungsi: Bertanya kepada orang yang akrab.
-jelas: Tanpa か, nada suara naik di akhir. Jawabannya うん atau ううん.
-catat: Partikel を, へ, dan は sering dihilangkan.
+arti: Pertanyaan santai
+fungsi: Bertanya kepada orang yang akrab
+jelas: Tanpa か, nada suara naik di akhir // Jawabannya うん atau ううん
+catat: Partikel を, へ, dan は sering dihilangkan
 - コーヒー、のむ？|Mau minum kopi?
-- うん、のむ。|Ya, mau.
+- うん、のむ|Ya, mau
 - その ほん、おもしろい？|Buku itu seru?
 - あした、ひま？|Besok senggang?
-- ううん、いそがしい。|Tidak, sibuk.
+- ううん、いそがしい|Tidak, sibuk
 ## KK-て（い）る／Kalimat＋けど
 arti: Sedang KK / ..., tapi ...
-fungsi: Bentuk lisan yang lazim dalam obrolan.
-jelas: い pada ている sering hilang. けど adalah versi santai dari が.
-catat: Cocok untuk lisan dan pesan singkat, bukan tulisan resmi.
+fungsi: Bentuk lisan yang lazim dalam obrolan
+jelas: い pada ている sering hilang // けど adalah versi santai dari が
+catat: Cocok untuk lisan dan pesan singkat, bukan tulisan resmi
 - いま なに してる？|Lagi ngapain?
-- テレビを みてる。|Lagi nonton TV.
-- この かばん、いいけど、たかい。|Tas ini bagus, tapi mahal.
-- いきたいけど、じかんが ない。|Ingin pergi, tapi tidak ada waktu.
+- テレビを みてる|Lagi nonton TV
+- この かばん、いいけど、たかい|Tas ini bagus, tapi mahal
+- いきたいけど、じかんが ない|Ingin pergi, tapi tidak ada waktu
 - じしょ もってる？|Punya kamus?
 
 === 21 | そう おもいます | Pendapat dan kutipan
 ## Kalimat bentuk biasa＋と おもいます
 arti: Saya kira / menurut saya ...
-fungsi: Menyampaikan pendapat atau perkiraan.
-jelas: Isi pikiran diletakkan dalam bentuk biasa, lalu と.
-catat: KB dan KS-na tetap memakai だ sebelum と.
-- あしたは あめが ふると おもいます。|Saya kira besok hujan.
-- シティさんは もう かえったと おもいます。|Saya kira Siti sudah pulang.
-- にほんは ぶっかが たかいと おもいます。|Menurut saya harga-harga di Jepang mahal.
-- かれは せんせいだと おもいます。|Saya kira dia guru.
-- この えいがは あまり おもしろくないと おもいます。|Menurut saya film ini kurang menarik.
+fungsi: Menyampaikan pendapat atau perkiraan
+jelas: Isi pikiran diletakkan dalam bentuk biasa, lalu と
+catat: KB dan KS-na tetap memakai だ sebelum と
+- あしたは あめが ふると おもいます|Saya kira besok hujan
+- シティさんは もう かえったと おもいます|Saya kira Siti sudah pulang
+- にほんは ぶっかが たかいと おもいます|Menurut saya harga-harga di Jepang mahal
+- かれは せんせいだと おもいます|Saya kira dia guru
+- この えいがは あまり おもしろくないと おもいます|Menurut saya film ini kurang menarik
 ## 「Kalimat」／bentuk biasa＋と いいます
 arti: Mengatakan bahwa ...
-fungsi: Mengutip ucapan.
-jelas: Kutipan langsung memakai 「 」, kutipan tidak langsung memakai bentuk biasa. Keduanya ditutup と.
-catat: いいました untuk ucapan yang sudah lewat, いっていました untuk menyampaikan pesan orang.
-- たべる まえに「いただきます」と いいます。|Sebelum makan orang mengucapkan "itadakimasu".
-- ねる まえに「おやすみなさい」と いいます。|Sebelum tidur orang mengucapkan selamat tidur.
-- たなかさんは「あした やすみます」と いいました。|Pak Tanaka berkata, "Besok saya libur."
-- アンディさんは らいしゅう とうきょうへ いくと いいました。|Andi bilang minggu depan akan ke Tokyo.
-- そぼは げんきだと いっていました。|Nenek bilang beliau sehat.
+fungsi: Mengutip ucapan
+jelas: Kutipan langsung memakai 「 」, kutipan tidak langsung memakai bentuk biasa // Keduanya ditutup と
+catat: いいました untuk ucapan yang sudah lewat, いっていました untuk menyampaikan pesan orang
+- たべる まえに「いただきます」と いいます|Sebelum makan orang mengucapkan "itadakimasu"
+- ねる まえに「おやすみなさい」と いいます|Sebelum tidur orang mengucapkan selamat tidur
+- たなかさんは「あした やすみます」と いいました|Pak Tanaka berkata, "Besok saya libur"
+- アンディさんは らいしゅう とうきょうへ いくと いいました|Andi bilang minggu depan akan ke Tokyo
+- そぼは げんきだと いっていました|Nenek bilang beliau sehat
 ## KK／KS-i／KS-na／KB (bentuk biasa)＋でしょう？
 arti: ..., kan?
-fungsi: Meminta persetujuan atau memastikan.
-jelas: Diucapkan dengan nada naik. KS-na dan KB tanpa だ.
-catat: Kalau berlebihan, apalagi kepada atasan, terkesan mendesak.
+fungsi: Meminta persetujuan atau memastikan
+jelas: Diucapkan dengan nada naik // KS-na dan KB tanpa だ
+catat: Kalau berlebihan, apalagi kepada atasan, terkesan mendesak
 - あしたの パーティーに いくでしょう？|Kamu ikut pesta besok, kan?
 - にほんは たべものが たかいでしょう？|Makanan di Jepang mahal, kan?
 - さっき でんわしたでしょう？|Tadi kamu menelepon, kan?
 - この へや、しずかでしょう？|Kamar ini tenang, kan?
 - かのじょは がくせいでしょう？|Dia pelajar, kan?
 ## KB(tempat) で KB(acara) が あります
-arti: Di tempat itu diadakan suatu acara.
-fungsi: Memberi tahu penyelenggaraan acara.
-jelas: Untuk acara, tempat ditandai で, bukan に.
-catat: Bandingkan: こうえんに きが あります (benda) dan こうえんで まつりが あります (acara).
-- とうきょうで サッカーの しあいが あります。|Di Tokyo ada pertandingan sepak bola.
-- がっこうで スピーチたいかいが あります。|Di sekolah ada lomba pidato.
-- こうえんで おまつりが ありました。|Di taman diadakan festival.
-- にかいの へやで かいぎが あります。|Di ruangan lantai dua ada rapat.
-- どこで コンサートが ありますか。|Konsernya diadakan di mana?
+arti: Di tempat itu diadakan suatu acara
+fungsi: Memberi tahu penyelenggaraan acara
+jelas: Untuk acara, tempat ditandai で, bukan に
+catat: Bandingkan: こうえんに きが あります (benda) dan こうえんで まつりが あります (acara)
+- とうきょうで サッカーの しあいが あります|Di Tokyo ada pertandingan sepak bola
+- がっこうで スピーチたいかいが あります|Di sekolah ada lomba pidato
+- こうえんで おまつりが ありました|Di taman diadakan festival
+- にかいの へやで かいぎが あります|Di ruangan lantai dua ada rapat
+- どこで コンサートが ありますか|Konsernya diadakan di mana?
 ## KB でも KK
-arti: KK KB atau semacamnya.
-fungsi: Menawarkan atau menyarankan dengan ringan.
-jelas: でも memberi contoh, bukan satu-satunya pilihan.
-catat: でも menggantikan を atau が.
-- おちゃでも のみませんか。|Mau minum teh atau apa?
-- えいがでも みましょう。|Ayo nonton film atau apa gitu.
-- にちようびに テニスでも しませんか。|Mau main tenis atau semacamnya hari Minggu?
-- ざっしでも よんで まって ください。|Silakan menunggu sambil membaca majalah atau apa saja.
-- ジュースでも いかがですか。|Mau jus, barangkali?
+arti: KK KB atau semacamnya
+fungsi: Menawarkan atau menyarankan dengan ringan
+jelas: でも memberi contoh, bukan satu-satunya pilihan
+catat: でも menggantikan を atau が
+- おちゃでも のみませんか|Mau minum teh atau apa?
+- えいがでも みましょう|Ayo nonton film atau apa gitu
+- にちようびに テニスでも しませんか|Mau main tenis atau semacamnya hari Minggu?
+- ざっしでも よんで まって ください|Silakan menunggu sambil membaca majalah atau apa saja
+- ジュースでも いかがですか|Mau jus, barangkali?
 ## KK-ないと（いけません）
-arti: Harus KK, nih.
-fungsi: Menyatakan kewajiban secara santai, sering untuk pamit.
-jelas: Bentuk ない + と. Kata いけません sering dihilangkan.
-catat: Dalam percakapan setara dengan ～なければ なりません.
-- もう かえらないと。|Aku harus pulang, nih.
-- そろそろ ねないと いけません。|Sudah waktunya saya tidur.
-- くすりを のまないと。|Harus minum obat, nih.
-- しゅくだいを しないと。|Aku harus mengerjakan PR.
-- あしたは はやく おきないと いけません。|Besok saya harus bangun pagi.
+arti: Harus KK, nih
+fungsi: Menyatakan kewajiban secara santai, sering untuk pamit
+jelas: Bentuk ない + と // Kata いけません sering dihilangkan
+catat: Dalam percakapan setara dengan ～なければ なりません
+- もう かえらないと|Aku harus pulang, nih
+- そろそろ ねないと いけません|Sudah waktunya saya tidur
+- くすりを のまないと|Harus minum obat, nih
+- しゅくだいを しないと|Aku harus mengerjakan PR
+- あしたは はやく おきないと いけません|Besok saya harus bangun pagi
 ## KB に ついて
-arti: Tentang KB.
-fungsi: Menyebut topik pembicaraan atau pendapat.
-jelas: Diletakkan setelah kata benda yang dibahas.
-catat: Sering dipasangkan dengan どう おもいますか.
-- にほんの きょういくに ついて どう おもいますか。|Apa pendapat Anda tentang pendidikan Jepang?
-- インドネシアの たべものに ついて はなします。|Saya akan berbicara tentang makanan Indonesia.
-- その ニュースに ついて しっていますか。|Anda tahu soal berita itu?
-- にほんの まつりに ついて しらべています。|Saya sedang mencari tahu tentang festival Jepang.
-- しごとに ついて はなしを しました。|Kami berbincang tentang pekerjaan.
+arti: Tentang KB
+fungsi: Menyebut topik pembicaraan atau pendapat
+jelas: Diletakkan setelah kata benda yang dibahas
+catat: Sering dipasangkan dengan どう おもいますか
+- にほんの きょういくに ついて どう おもいますか|Apa pendapat Anda tentang pendidikan Jepang?
+- インドネシアの たべものに ついて はなします|Saya akan berbicara tentang makanan Indonesia
+- その ニュースに ついて しっていますか|Anda tahu soal berita itu?
+- にほんの まつりに ついて しらべています|Saya sedang mencari tahu tentang festival Jepang
+- しごとに ついて はなしを しました|Kami berbincang tentang pekerjaan
 
 === 22 | どんな ひと？ | Menerangkan kata benda
 ## KK(bentuk biasa)＋KB
-arti: KB yang KK.
-fungsi: Menerangkan kata benda dengan kalimat.
-jelas: Keterangan diletakkan di depan kata benda, tanpa kata penghubung "yang".
-catat: Kata kerjanya harus bentuk biasa, tidak boleh ます.
-- これは ははが つくった ケーキです。|Ini kue yang dibuat Ibu.
-- あそこに いる ひとは たなかさんです。|Orang yang ada di sana Pak Tanaka.
-- きのう よんだ ほんは おもしろかったです。|Buku yang saya baca kemarin menarik.
-- にほんへ いく ひとは だれですか。|Siapa orang yang akan pergi ke Jepang?
-- わたしが すんでいる まちは しずかです。|Kota yang saya tinggali tenang.
+arti: KB yang KK
+fungsi: Menerangkan kata benda dengan kalimat
+jelas: Keterangan diletakkan di depan kata benda, tanpa kata penghubung "yang"
+catat: Kata kerjanya harus bentuk biasa, tidak boleh ます
+- これは ははが つくった ケーキです|Ini kue yang dibuat Ibu
+- あそこに いる ひとは たなかさんです|Orang yang ada di sana Pak Tanaka
+- きのう よんだ ほんは おもしろかったです|Buku yang saya baca kemarin menarik
+- にほんへ いく ひとは だれですか|Siapa orang yang akan pergi ke Jepang?
+- わたしが すんでいる まちは しずかです|Kota yang saya tinggali tenang
 ## KK-ている／KK-た＋KB(orang)
 arti: Orang yang memakai atau sedang ...
-fungsi: Menunjuk orang lewat pakaian atau kegiatannya.
-jelas: Untuk pakaian, ている dan た sama-sama menyatakan keadaan sedang memakai.
-catat: Kata "memakai" berbeda-beda: きる (baju), はく (celana, sepatu), かぶる (topi), かける (kacamata).
-- めがねを かけている ひとは シティさんです。|Yang berkacamata itu Siti.
-- あかい ぼうしを かぶっている こが いもうとです。|Anak yang bertopi merah itu adik saya.
-- くろい くつを はいている ひとは だれですか。|Siapa yang memakai sepatu hitam itu?
-- しろい シャツを きた ひとが アンディさんです。|Yang berkemeja putih itu Andi.
-- でんわを している おとこの ひとを しっていますか。|Anda kenal pria yang sedang menelepon itu?
+fungsi: Menunjuk orang lewat pakaian atau kegiatannya
+jelas: Untuk pakaian, ている dan た sama-sama menyatakan keadaan sedang memakai
+catat: Kata "memakai" berbeda-beda: きる (baju), はく (celana, sepatu), かぶる (topi), かける (kacamata)
+- めがねを かけている ひとは シティさんです|Yang berkacamata itu Siti
+- あかい ぼうしを かぶっている こが いもうとです|Anak yang bertopi merah itu adik saya
+- くろい くつを はいている ひとは だれですか|Siapa yang memakai sepatu hitam itu?
+- しろい シャツを きた ひとが アンディさんです|Yang berkemeja putih itu Andi
+- でんわを している おとこの ひとを しっていますか|Anda kenal pria yang sedang menelepon itu?
 ## KB1 が／の KK KB2
-arti: KB2 yang di-KK oleh KB1.
-fungsi: Menandai pelaku di dalam keterangan.
-jelas: Subjek di dalam keterangan memakai が, dan が itu boleh diganti の.
-catat: Jangan memakai は di dalam anak kalimat penerang.
-- これは ともだちの とった しゃしんです。|Ini foto yang diambil teman saya.
-- これは ちちが かいた えです。|Ini lukisan buatan Ayah.
-- かれが すんでいる アパートは えきの ちかくです。|Apartemen yang dia tinggali dekat stasiun.
-- わたしの かいた てがみを よみましたか。|Sudah membaca surat yang saya tulis?
-- シティさんが うたう うたが すきです。|Saya suka lagu yang dinyanyikan Siti.
+arti: KB2 yang di-KK oleh KB1
+fungsi: Menandai pelaku di dalam keterangan
+jelas: Subjek di dalam keterangan memakai が, dan が itu boleh diganti の
+catat: Jangan memakai は di dalam anak kalimat penerang
+- これは ともだちの とった しゃしんです|Ini foto yang diambil teman saya
+- これは ちちが かいた えです|Ini lukisan buatan Ayah
+- かれが すんでいる アパートは えきの ちかくです|Apartemen yang dia tinggali dekat stasiun
+- わたしの かいた てがみを よみましたか|Sudah membaca surat yang saya tulis?
+- シティさんが うたう うたが すきです|Saya suka lagu yang dinyanyikan Siti
 ## KK(kamus)＋KB（じかん／やくそく／ようじ）
-arti: Waktu, janji, atau urusan untuk KK.
-fungsi: Menerangkan isi waktu atau janji.
-jelas: Kata kerja bentuk kamus langsung menerangkan kata benda.
-catat: Tidak perlu こと atau の di antaranya.
-- あさごはんを たべる じかんが ありません。|Saya tidak punya waktu untuk sarapan.
-- ほんを よむ じかんが ほしいです。|Saya ingin punya waktu untuk membaca.
-- ともだちと あう やくそくが あります。|Saya ada janji bertemu teman.
-- ぎんこうへ いく ようじが あります。|Saya ada urusan ke bank.
-- かいものに いく じかんは ありますか。|Ada waktu untuk pergi belanja?
+arti: Waktu, janji, atau urusan untuk KK
+fungsi: Menerangkan isi waktu atau janji
+jelas: Kata kerja bentuk kamus langsung menerangkan kata benda
+catat: Tidak perlu こと atau の di antaranya
+- あさごはんを たべる じかんが ありません|Saya tidak punya waktu untuk sarapan
+- ほんを よむ じかんが ほしいです|Saya ingin punya waktu untuk membaca
+- ともだちと あう やくそくが あります|Saya ada janji bertemu teman
+- ぎんこうへ いく ようじが あります|Saya ada urusan ke bank
+- かいものに いく じかんは ありますか|Ada waktu untuk pergi belanja?
 ## Frasa(KK KB)＋を／が／に＋KK
-arti: Frasa "KB yang ..." sebagai bagian kalimat.
-fungsi: Memakai frasa berketerangan sebagai subjek, objek, atau tempat.
-jelas: Seluruh frasa dianggap satu kata benda, lalu diberi partikel sesuai perannya.
-catat: Cari kata benda utamanya dulu agar kalimat panjang mudah dibaca.
-- かわいい ねこが いる みせへ いきました。|Saya pergi ke toko yang ada kucing lucunya.
-- さっき かった パンを たべます。|Saya akan makan roti yang tadi dibeli.
-- えきの まえに ある レストランで ごはんを たべました。|Saya makan di restoran yang ada di depan stasiun.
-- にわが ある うちが ほしいです。|Saya ingin rumah yang punya halaman.
-- にほんごを はなす ことが できる ひとを さがしています。|Kami mencari orang yang bisa berbahasa Jepang.
+arti: Frasa "KB yang .." sebagai bagian kalimat
+fungsi: Memakai frasa berketerangan sebagai subjek, objek, atau tempat
+jelas: Seluruh frasa dianggap satu kata benda, lalu diberi partikel sesuai perannya
+catat: Cari kata benda utamanya dulu agar kalimat panjang mudah dibaca
+- かわいい ねこが いる みせへ いきました|Saya pergi ke toko yang ada kucing lucunya
+- さっき かった パンを たべます|Saya akan makan roti yang tadi dibeli
+- えきの まえに ある レストランで ごはんを たべました|Saya makan di restoran yang ada di depan stasiun
+- にわが ある うちが ほしいです|Saya ingin rumah yang punya halaman
+- にほんごを はなす ことが できる ひとを さがしています|Kami mencari orang yang bisa berbahasa Jepang
 
 === 23 | ～とき、～と | Saat dan akibat
 ## KK(kamus)／KK-ない とき、～
 arti: Ketika (tidak) KK, ...
-fungsi: Menyatakan waktu terjadinya sesuatu.
-jelas: とき diperlakukan seperti kata benda.
-catat: Kalimat utama menentukan apakah ceritanya lampau.
-- みちを わたる とき、くるまに きを つけます。|Saat menyeberang jalan, saya memperhatikan mobil.
-- でかける とき、かぎを かけます。|Saat keluar rumah, saya mengunci pintu.
-- わからない とき、せんせいに ききます。|Kalau sedang tidak mengerti, saya bertanya kepada guru.
-- としょかんで ほんを かりる とき、カードが いります。|Untuk meminjam buku di perpustakaan diperlukan kartu.
-- おかねが ない とき、どこへも いきません。|Saat tidak punya uang, saya tidak ke mana-mana.
+fungsi: Menyatakan waktu terjadinya sesuatu
+jelas: とき diperlakukan seperti kata benda
+catat: Kalimat utama menentukan apakah ceritanya lampau
+- みちを わたる とき、くるまに きを つけます|Saat menyeberang jalan, saya memperhatikan mobil
+- でかける とき、かぎを かけます|Saat keluar rumah, saya mengunci pintu
+- わからない とき、せんせいに ききます|Kalau sedang tidak mengerti, saya bertanya kepada guru
+- としょかんで ほんを かりる とき、カードが いります|Untuk meminjam buku di perpustakaan diperlukan kartu
+- おかねが ない とき、どこへも いきません|Saat tidak punya uang, saya tidak ke mana-mana
 ## KS-i／KS-na な／KB の とき、～
-arti: Saat KS / saat KB.
-fungsi: Memakai kata sifat atau kata benda untuk menyebut waktu.
-jelas: KS-i langsung, KS-na diberi な, KB diberi の.
-catat: こどもの とき berarti "waktu kecil".
-- さびしい とき、ははに でんわします。|Saat kesepian, saya menelepon Ibu.
-- ねむい とき、コーヒーを のみます。|Kalau mengantuk, saya minum kopi.
-- ひまな とき、えを かきます。|Saat senggang, saya menggambar.
-- こどもの とき、よく かわで あそびました。|Waktu kecil, saya sering bermain di sungai.
-- びょうきの とき、しごとを やすみます。|Saat sakit, saya tidak masuk kerja.
+arti: Saat KS / saat KB
+fungsi: Memakai kata sifat atau kata benda untuk menyebut waktu
+jelas: KS-i langsung, KS-na diberi な, KB diberi の
+catat: こどもの とき berarti "waktu kecil"
+- さびしい とき、ははに でんわします|Saat kesepian, saya menelepon Ibu
+- ねむい とき、コーヒーを のみます|Kalau mengantuk, saya minum kopi
+- ひまな とき、えを かきます|Saat senggang, saya menggambar
+- こどもの とき、よく かわで あそびました|Waktu kecil, saya sering bermain di sungai
+- びょうきの とき、しごとを やすみます|Saat sakit, saya tidak masuk kerja
 ## KK(kamus) とき／KK-た とき
-arti: Saat akan KK / setelah KK.
-fungsi: Membedakan sebelum dan sesudah suatu tindakan.
-jelas: Bentuk kamus: tindakannya belum selesai. Bentuk た: sudah selesai.
-catat: くにへ かえる とき bisa di perjalanan atau sebelum berangkat; かえった とき berarti sudah sampai.
-- くにへ かえる とき、おみやげを かいます。|Sewaktu akan pulang kampung, saya membeli oleh-oleh.
-- くにへ かえった とき、ともだちに あいました。|Setelah sampai di kampung, saya bertemu teman.
-- ねる とき、「おやすみ」と いいます。|Saat mau tidur orang mengucapkan selamat tidur.
-- あさ おきた とき、みずを のみます。|Begitu bangun pagi, saya minum air.
-- かいしゃへ いく とき、ちかてつに のります。|Kalau berangkat kerja, saya naik kereta bawah tanah.
+arti: Saat akan KK / setelah KK
+fungsi: Membedakan sebelum dan sesudah suatu tindakan
+jelas: Bentuk kamus: tindakannya belum selesai // Bentuk た: sudah selesai
+catat: くにへ かえる とき bisa di perjalanan atau sebelum berangkat; かえった とき berarti sudah sampai
+- くにへ かえる とき、おみやげを かいます|Sewaktu akan pulang kampung, saya membeli oleh-oleh
+- くにへ かえった とき、ともだちに あいました|Setelah sampai di kampung, saya bertemu teman
+- ねる とき、「おやすみ」と いいます|Saat mau tidur orang mengucapkan selamat tidur
+- あさ おきた とき、みずを のみます|Begitu bangun pagi, saya minum air
+- かいしゃへ いく とき、ちかてつに のります|Kalau berangkat kerja, saya naik kereta bawah tanah
 ## KK(kamus) と、～
 arti: Kalau atau begitu KK, pasti ...
-fungsi: Menyatakan akibat yang otomatis: alam, mesin, atau petunjuk jalan.
-jelas: Setelah と menyusul hasil yang selalu terjadi.
-catat: Kalimat sesudah と tidak boleh berupa keinginan, ajakan, atau permintaan.
-- この ボタンを おすと、おつりが でます。|Kalau tombol ini ditekan, uang kembalian keluar.
-- これを まわすと、おとが おおきく なります。|Kalau ini diputar, suaranya membesar.
-- まっすぐ いくと、こうえんが あります。|Kalau jalan lurus, ada taman.
-- はるに なると、はなが さきます。|Begitu musim semi tiba, bunga bermekaran.
-- みぎへ まがると、ゆうびんきょくが あります。|Kalau belok kanan, ada kantor pos.
+fungsi: Menyatakan akibat yang otomatis: alam, mesin, atau petunjuk jalan
+jelas: Setelah と menyusul hasil yang selalu terjadi
+catat: Kalimat sesudah と tidak boleh berupa keinginan, ajakan, atau permintaan
+- この ボタンを おすと、おつりが でます|Kalau tombol ini ditekan, uang kembalian keluar
+- これを まわすと、おとが おおきく なります|Kalau ini diputar, suaranya membesar
+- まっすぐ いくと、こうえんが あります|Kalau jalan lurus, ada taman
+- はるに なると、はなが さきます|Begitu musim semi tiba, bunga bermekaran
+- みぎへ まがると、ゆうびんきょくが あります|Kalau belok kanan, ada kantor pos
 ## KB(tempat) を KK
-arti: Melewati atau menyusuri KB.
-fungsi: Menandai tempat yang dilalui.
-jelas: を dipakai bersama kata kerja gerak seperti あるく, わたる, まがる, とおる.
-catat: Di sini を bukan penanda objek.
-- こうえんを さんぽします。|Saya berjalan-jalan di taman.
-- はしを わたります。|Saya menyeberangi jembatan.
-- こうさてんを ひだりへ まがって ください。|Tolong belok kiri di persimpangan.
-- この みちを まっすぐ いって ください。|Silakan lurus menyusuri jalan ini.
-- とりが そらを とんでいます。|Burung terbang di langit.
+arti: Melewati atau menyusuri KB
+fungsi: Menandai tempat yang dilalui
+jelas: を dipakai bersama kata kerja gerak seperti あるく, わたる, まがる, とおる
+catat: Di sini を bukan penanda objek
+- こうえんを さんぽします|Saya berjalan-jalan di taman
+- はしを わたります|Saya menyeberangi jembatan
+- こうさてんを ひだりへ まがって ください|Tolong belok kiri di persimpangan
+- この みちを まっすぐ いって ください|Silakan lurus menyusuri jalan ini
+- とりが そらを とんでいます|Burung terbang di langit
 ## KB が KK／KS-i
-arti: KB-nya ... (keadaan yang teramati).
-fungsi: Menggambarkan hasil atau keadaan yang tampak atau terdengar.
-jelas: Sesuatu yang baru disadari atau dilaporkan ditandai が.
-catat: Sering muncul sesudah pola と.
-- テレビの おとが ちいさいです。|Suara TV-nya kecil.
-- でんきが つきました。|Lampunya menyala.
-- きっぷが でません。|Tiketnya tidak keluar.
-- すこし あるくと、うみが みえます。|Kalau berjalan sedikit, laut kelihatan.
-- ドアが なかなか あきません。|Pintunya tidak mau terbuka.
+arti: KB-nya ... (keadaan yang teramati)
+fungsi: Menggambarkan hasil atau keadaan yang tampak atau terdengar
+jelas: Sesuatu yang baru disadari atau dilaporkan ditandai が
+catat: Sering muncul sesudah pola と
+- テレビの おとが ちいさいです|Suara TV-nya kecil
+- でんきが つきました|Lampunya menyala
+- きっぷが でません|Tiketnya tidak keluar
+- すこし あるくと、うみが みえます|Kalau berjalan sedikit, laut kelihatan
+- ドアが なかなか あきません|Pintunya tidak mau terbuka
 
 === 24 | くれます | Memberi dan menerima kebaikan
 ## KB(orang) は わたしに KB を くれます
-arti: Seseorang memberi saya KB.
-fungsi: Menyatakan pemberian yang arahnya ke pembicara.
-jelas: くれます dipakai bila penerimanya saya atau orang dekat saya.
-catat: Bandingkan dengan あげます (Bab 7) yang arahnya menjauh dari saya.
-- ともだちは わたしに はなを くれました。|Teman memberi saya bunga.
-- ちちは わたしに とけいを くれました。|Ayah memberi saya jam.
-- シティさんが いもうとに おかしを くれました。|Siti memberi adik saya kue.
-- これは ブディさんが くれた ほんです。|Ini buku pemberian Budi.
-- だれが その ペンを くれましたか。|Siapa yang memberimu pulpen itu?
+arti: Seseorang memberi saya KB
+fungsi: Menyatakan pemberian yang arahnya ke pembicara
+jelas: くれます dipakai bila penerimanya saya atau orang dekat saya
+catat: Bandingkan dengan あげます (Bab 7) yang arahnya menjauh dari saya
+- ともだちは わたしに はなを くれました|Teman memberi saya bunga
+- ちちは わたしに とけいを くれました|Ayah memberi saya jam
+- シティさんが いもうとに おかしを くれました|Siti memberi adik saya kue
+- これは ブディさんが くれた ほんです|Ini buku pemberian Budi
+- だれが その ペンを くれましたか|Siapa yang memberimu pulpen itu?
 ## KK-て あげます
-arti: Melakukan KK untuk orang lain.
-fungsi: Menyatakan bantuan yang diberikan.
-jelas: Bentuk て + あげます. Orang yang dibantu ditandai に atau を sesuai kata kerjanya.
-catat: Jangan dikatakan langsung kepada orang yang dibantu, apalagi atasan; tawarkan dengan ～ましょうか.
-- ともだちに じしょを かして あげました。|Saya meminjami teman kamus.
-- おばあさんの にもつを もって あげました。|Saya membawakan barang seorang nenek.
-- いもうとに しゅくだいを おしえて あげます。|Saya mengajari adik mengerjakan PR.
-- こどもに ほんを よんで あげました。|Saya membacakan buku untuk anak.
-- かれを えきまで おくって あげました。|Saya mengantarnya sampai stasiun.
+arti: Melakukan KK untuk orang lain
+fungsi: Menyatakan bantuan yang diberikan
+jelas: Bentuk て + あげます // Orang yang dibantu ditandai に atau を sesuai kata kerjanya
+catat: Jangan dikatakan langsung kepada orang yang dibantu, apalagi atasan; tawarkan dengan ～ましょうか
+- ともだちに じしょを かして あげました|Saya meminjami teman kamus
+- おばあさんの にもつを もって あげました|Saya membawakan barang seorang nenek
+- いもうとに しゅくだいを おしえて あげます|Saya mengajari adik mengerjakan PR
+- こどもに ほんを よんで あげました|Saya membacakan buku untuk anak
+- かれを えきまで おくって あげました|Saya mengantarnya sampai stasiun
 ## KK-て もらいます
-arti: Dibantu atau minta tolong dalam hal KK.
-fungsi: Menyatakan subjek menerima manfaat dari tindakan orang lain.
-jelas: Pelaku bantuan ditandai に.
-catat: Subjek kalimatnya adalah penerima bantuan.
-- わたしは たなかさんに にほんごを おしえて もらいました。|Saya diajari bahasa Jepang oleh Pak Tanaka.
-- ともだちに ひっこしを てつだって もらいました。|Saya dibantu teman saat pindahan.
-- ブディさんに しゃしんを とって もらいます。|Saya akan minta Budi memotretkan.
-- いしゃに みて もらいました。|Saya sudah diperiksa dokter.
-- ははに セーターを おくって もらいました。|Saya dikirimi sweter oleh Ibu.
+arti: Dibantu atau minta tolong dalam hal KK
+fungsi: Menyatakan subjek menerima manfaat dari tindakan orang lain
+jelas: Pelaku bantuan ditandai に
+catat: Subjek kalimatnya adalah penerima bantuan
+- わたしは たなかさんに にほんごを おしえて もらいました|Saya diajari bahasa Jepang oleh Pak Tanaka
+- ともだちに ひっこしを てつだって もらいました|Saya dibantu teman saat pindahan
+- ブディさんに しゃしんを とって もらいます|Saya akan minta Budi memotretkan
+- いしゃに みて もらいました|Saya sudah diperiksa dokter
+- ははに セーターを おくって もらいました|Saya dikirimi sweter oleh Ibu
 ## KK-て くれます
-arti: Seseorang melakukan KK untuk saya.
-fungsi: Mengungkapkan rasa syukur atas bantuan.
-jelas: Subjeknya adalah pemberi bantuan.
-catat: わたしに sering dihilangkan karena sudah jelas.
-- シティさんは ちずを かいて くれました。|Siti menggambarkan peta untuk saya.
-- ともだちが むかえに きて くれました。|Teman datang menjemput saya.
-- ちちが じてんしゃを なおして くれました。|Ayah memperbaiki sepeda saya.
-- せんせいは ゆっくり はなして くれます。|Guru mau berbicara pelan-pelan untuk kami.
-- アンディさんが かさを かして くれました。|Andi meminjami saya payung.
+arti: Seseorang melakukan KK untuk saya
+fungsi: Mengungkapkan rasa syukur atas bantuan
+jelas: Subjeknya adalah pemberi bantuan
+catat: わたしに sering dihilangkan karena sudah jelas
+- シティさんは ちずを かいて くれました|Siti menggambarkan peta untuk saya
+- ともだちが むかえに きて くれました|Teman datang menjemput saya
+- ちちが じてんしゃを なおして くれました|Ayah memperbaiki sepeda saya
+- せんせいは ゆっくり はなして くれます|Guru mau berbicara pelan-pelan untuk kami
+- アンディさんが かさを かして くれました|Andi meminjami saya payung
 ## だれが KB を KK-て くれましたか
 arti: Siapa yang KK KB untukmu?
-fungsi: Menanyakan siapa pemberi bantuan.
-jelas: Kata tanya sebagai subjek diberi が, bukan は.
-catat: Jawabannya juga memakai が.
-- だれが この ふくを つくって くれましたか。|Siapa yang membuatkan baju ini?
-- そぼが つくって くれました。|Nenek yang membuatkannya.
-- だれが おかねを はらって くれましたか。|Siapa yang membayarkan?
-- かいしゃの ひとが はらって くれました。|Orang kantor yang membayarkan.
-- だれが くうこうへ つれて いって くれますか。|Siapa yang akan mengantarmu ke bandara?
+fungsi: Menanyakan siapa pemberi bantuan
+jelas: Kata tanya sebagai subjek diberi が, bukan は
+catat: Jawabannya juga memakai が
+- だれが この ふくを つくって くれましたか|Siapa yang membuatkan baju ini?
+- そぼが つくって くれました|Nenek yang membuatkannya
+- だれが おかねを はらって くれましたか|Siapa yang membayarkan?
+- かいしゃの ひとが はらって くれました|Orang kantor yang membayarkan
+- だれが くうこうへ つれて いって くれますか|Siapa yang akan mengantarmu ke bandara?
 
 === 25 | ～たら、～ても | Pengandaian
 ## KK-たら、～
 arti: Kalau KK, ...
-fungsi: Menyatakan syarat.
-jelas: Bentuk た + ら. Kalimat sesudahnya boleh berisi keinginan, ajakan, atau permintaan.
-catat: Lebih luwes daripada と.
-- あめが ふったら、でかけません。|Kalau hujan, saya tidak keluar.
-- おかねが あったら、りょこうしたいです。|Kalau punya uang, saya ingin jalan-jalan.
-- じかんが あったら、あそびに きて ください。|Kalau ada waktu, mainlah ke sini.
-- わからなかったら、きいて ください。|Kalau tidak mengerti, silakan bertanya.
-- やすく なったら、かいたいです。|Kalau sudah murah, saya ingin membelinya.
+fungsi: Menyatakan syarat
+jelas: Bentuk た + ら // Kalimat sesudahnya boleh berisi keinginan, ajakan, atau permintaan
+catat: Lebih luwes daripada と
+- あめが ふったら、でかけません|Kalau hujan, saya tidak keluar
+- おかねが あったら、りょこうしたいです|Kalau punya uang, saya ingin jalan-jalan
+- じかんが あったら、あそびに きて ください|Kalau ada waktu, mainlah ke sini
+- わからなかったら、きいて ください|Kalau tidak mengerti, silakan bertanya
+- やすく なったら、かいたいです|Kalau sudah murah, saya ingin membelinya
 ## KK1-たら、KK2
-arti: Setelah KK1, KK2.
-fungsi: Menyatakan tindakan berikutnya setelah sesuatu pasti terjadi.
-jelas: Dipakai untuk hal yang diyakini akan terjadi.
-catat: Di sini artinya bukan "kalau": kejadian pertamanya sudah pasti, misalnya pukul sepuluh pasti tiba.
-- じゅうじに なったら、ねます。|Setelah pukul sepuluh, saya tidur.
-- うちへ かえったら、すぐ シャワーを あびます。|Sesampai di rumah, saya langsung mandi.
-- だいがくを でたら、にほんで はたらきたいです。|Setelah lulus kuliah, saya ingin bekerja di Jepang.
-- ひるごはんを たべたら、でかけましょう。|Setelah makan siang, ayo berangkat.
-- なつやすみに なったら、くにへ かえります。|Begitu libur musim panas, saya pulang kampung.
+arti: Setelah KK1, KK2
+fungsi: Menyatakan tindakan berikutnya setelah sesuatu pasti terjadi
+jelas: Dipakai untuk hal yang diyakini akan terjadi
+catat: Di sini artinya bukan "kalau": kejadian pertamanya sudah pasti, misalnya pukul sepuluh pasti tiba
+- じゅうじに なったら、ねます|Setelah pukul sepuluh, saya tidur
+- うちへ かえったら、すぐ シャワーを あびます|Sesampai di rumah, saya langsung mandi
+- だいがくを でたら、にほんで はたらきたいです|Setelah lulus kuliah, saya ingin bekerja di Jepang
+- ひるごはんを たべたら、でかけましょう|Setelah makan siang, ayo berangkat
+- なつやすみに なったら、くにへ かえります|Begitu libur musim panas, saya pulang kampung
 ## KS-i~かったら／KS-na だったら／KB だったら
-arti: Kalau KS / kalau KB.
-fungsi: Menyatakan syarat dengan kata sifat dan kata benda.
-jelas: KS-i: い menjadi かったら. KS-na dan KB: tambahkan だったら.
-catat: いい menjadi よかったら, ungkapan sopan untuk menawarkan.
-- あつかったら、エアコンを つけて ください。|Kalau panas, silakan nyalakan AC.
-- たかかったら、かいません。|Kalau mahal, saya tidak beli.
-- ひまだったら、てつだって ください。|Kalau senggang, tolong bantu.
-- あめだったら、うちで えいがを みます。|Kalau hujan, saya menonton film di rumah.
-- よかったら、いっしょに いきませんか。|Kalau berkenan, mau pergi bersama?
+arti: Kalau KS / kalau KB
+fungsi: Menyatakan syarat dengan kata sifat dan kata benda
+jelas: KS-i: い menjadi かったら // KS-na dan KB: tambahkan だったら
+catat: いい menjadi よかったら, ungkapan sopan untuk menawarkan
+- あつかったら、エアコンを つけて ください|Kalau panas, silakan nyalakan AC
+- たかかったら、かいません|Kalau mahal, saya tidak beli
+- ひまだったら、てつだって ください|Kalau senggang, tolong bantu
+- あめだったら、うちで えいがを みます|Kalau hujan, saya menonton film di rumah
+- よかったら、いっしょに いきませんか|Kalau berkenan, mau pergi bersama?
 ## KK-ても、～
 arti: Walaupun atau sekalipun KK, ...
-fungsi: Menyatakan hasil yang tidak berubah oleh syarat.
-jelas: Bentuk て + も.
-catat: Bentuk negatifnya ～なくても.
-- あめが ふっても、いきます。|Walaupun hujan, saya tetap pergi.
-- かんがえても、わかりません。|Sudah dipikirkan pun tetap tidak paham.
-- なんかい よんでも、おもしろいです。|Dibaca berapa kali pun tetap menarik.
-- よばなくても、ねこは きます。|Tanpa dipanggil pun, kucingnya datang.
-- べんきょうしても、すぐ わすれます。|Sudah belajar pun cepat lupa.
+fungsi: Menyatakan hasil yang tidak berubah oleh syarat
+jelas: Bentuk て + も
+catat: Bentuk negatifnya ～なくても
+- あめが ふっても、いきます|Walaupun hujan, saya tetap pergi
+- かんがえても、わかりません|Sudah dipikirkan pun tetap tidak paham
+- なんかい よんでも、おもしろいです|Dibaca berapa kali pun tetap menarik
+- よばなくても、ねこは きます|Tanpa dipanggil pun, kucingnya datang
+- べんきょうしても、すぐ わすれます|Sudah belajar pun cepat lupa
 ## KS-i~くても／KS-na でも／KB でも
-arti: Walaupun KS / walaupun KB.
-fungsi: Pertentangan dengan kata sifat dan kata benda.
-jelas: KS-i: い menjadi くても. KS-na dan KB: tambahkan でも.
-catat: Bedakan dengan でも di awal kalimat yang berarti "tetapi".
-- たかくても、かいたいです。|Walaupun mahal, saya ingin membelinya.
-- しずかでも、ねる ことが できません。|Walaupun sepi, saya tidak bisa tidur.
-- にちようびでも、はたらきます。|Walaupun hari Minggu, saya bekerja.
-- ねむくても、しゅくだいを します。|Walaupun mengantuk, saya mengerjakan PR.
-- こどもでも、この ゲームが できます。|Anak kecil pun bisa memainkan gim ini.
+arti: Walaupun KS / walaupun KB
+fungsi: Pertentangan dengan kata sifat dan kata benda
+jelas: KS-i: い menjadi くても // KS-na dan KB: tambahkan でも
+catat: Bedakan dengan でも di awal kalimat yang berarti "tetapi"
+- たかくても、かいたいです|Walaupun mahal, saya ingin membelinya
+- しずかでも、ねる ことが できません|Walaupun sepi, saya tidak bisa tidur
+- にちようびでも、はたらきます|Walaupun hari Minggu, saya bekerja
+- ねむくても、しゅくだいを します|Walaupun mengantuk, saya mengerjakan PR
+- こどもでも、この ゲームが できます|Anak kecil pun bisa memainkan gim ini
 ## もし KK-たら／いくら KK-ても
 arti: Seandainya ... / sebanyak apa pun ...
-fungsi: Menegaskan pengandaian atau pertentangan.
-jelas: もし berpasangan dengan たら, いくら berpasangan dengan ても.
-catat: Keduanya boleh dihilangkan; fungsinya memberi tanda sejak awal kalimat.
-- もし いちおくえん あったら、せかいを りょこうしたいです。|Seandainya punya seratus juta yen, saya ingin keliling dunia.
-- もし あした はれたら、やまへ いきましょう。|Seandainya besok cerah, ayo ke gunung.
-- もし かぜを ひいたら、やすんで ください。|Seandainya kena flu, beristirahatlah.
-- いくら まっても、バスが きません。|Ditunggu selama apa pun, busnya tidak datang.
-- いくら やすくても、いらない ものは かいません。|Semurah apa pun, saya tidak membeli yang tidak perlu.
+fungsi: Menegaskan pengandaian atau pertentangan
+jelas: もし berpasangan dengan たら, いくら berpasangan dengan ても
+catat: Keduanya boleh dihilangkan; fungsinya memberi tanda sejak awal kalimat
+- もし いちおくえん あったら、せかいを りょこうしたいです|Seandainya punya seratus juta yen, saya ingin keliling dunia
+- もし あした はれたら、やまへ いきましょう|Seandainya besok cerah, ayo ke gunung
+- もし かぜを ひいたら、やすんで ください|Seandainya kena flu, beristirahatlah
+- いくら まっても、バスが きません|Ditunggu selama apa pun, busnya tidak datang
+- いくら やすくても、いらない ものは かいません|Semurah apa pun, saya tidak membeli yang tidak perlu
 ## KB が KK-たら／KK-ても
 arti: Kalau atau walaupun KB yang KK, ...
-fungsi: Menandai subjek anak kalimat yang berbeda dari subjek utama.
-jelas: Subjek di bagian syarat diberi が.
-catat: Bila subjeknya sama dengan kalimat utama, は tetap bisa dipakai.
-- ともだちが きたら、いっしょに ばんごはんを たべます。|Kalau teman datang, kami makan malam bersama.
-- でんしゃが とまっても、タクシーが あります。|Walaupun kereta berhenti, masih ada taksi.
-- ちちが かえったら、でかけます。|Kalau Ayah sudah pulang, saya berangkat.
-- みんなが はんたいしても、わたしは やります。|Walaupun semua menentang, saya akan melakukannya.
-- こどもが ねたら、えいがを みましょう。|Kalau anak sudah tidur, ayo menonton film.
+fungsi: Menandai subjek anak kalimat yang berbeda dari subjek utama
+jelas: Subjek di bagian syarat diberi が
+catat: Bila subjeknya sama dengan kalimat utama, は tetap bisa dipakai
+- ともだちが きたら、いっしょに ばんごはんを たべます|Kalau teman datang, kami makan malam bersama
+- でんしゃが とまっても、タクシーが あります|Walaupun kereta berhenti, masih ada taksi
+- ちちが かえったら、でかけます|Kalau Ayah sudah pulang, saya berangkat
+- みんなが はんたいしても、わたしは やります|Walaupun semua menentang, saya akan melakukannya
+- こどもが ねたら、えいがを みましょう|Kalau anak sudah tidur, ayo menonton film

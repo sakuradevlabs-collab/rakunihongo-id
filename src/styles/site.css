@@ -120,6 +120,8 @@ h3 { font-size: 1.0625rem; line-height: 1.4; }
 h1, h2, h3 { text-wrap: balance; }
 p, dd { text-wrap: pretty; }
 main p { max-width: 68ch; }
+.one-line { display: block; }
+.one-line + .one-line { margin-top: 0.3em; }
 .page-title { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 var(--space-4); }
 .page-title [lang="ja"] { font: 600 clamp(1.25rem, 4vw, 1.625rem)/1.4 var(--font-jp-heading); letter-spacing: 0.12em; color: var(--accent-text); }
 .lead { font-size: 1.125rem; max-width: 34em; }

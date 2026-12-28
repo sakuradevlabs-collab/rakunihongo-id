@@ -21,4 +21,5 @@ Diperbarui 28 Desember 2026.
 - Alamat halaman memakai `#/` supaya bisa dibuka langsung di GitHub Pages.
 - Mengulang soal atau kartu sebelum waktunya tidak menaikkan tahap ingatan.
 - Huruf Latin hanya muncul di pelajaran kana, sebagai keterangan bunyi.
+- Kalimat di situs tidak diakhiri titik (。 dan .). Kalimat berurutan ditulis di baris sendiri: `\n` di file .js, ` // ` di file pola .txt. Dijaga oleh tes di `tests/content.test.js`.
 - Suara perangkat hanya untuk kata, bukan kalimat, karena partikel は dalam teks kana bisa dibaca keliru.

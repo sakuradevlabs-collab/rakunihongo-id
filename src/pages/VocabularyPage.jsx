@@ -12,6 +12,7 @@ import { current, firstTryCorrect, isDone, isFirstTry, shuffle, startRound, subm
 import { answer, due } from '../domain/schedule.js';
 import { PageTitle } from '../components/PageTitle.jsx';
 import { NotFoundPage } from './NotFoundPage.jsx';
+import { Lines } from '../components/Lines.jsx';
 
 const SIZE = 20;
 const MAX_FOUND = 100;
@@ -64,12 +65,12 @@ function Chapter({ no }) {
   return (
     <>
       <PageTitle jp="ことば">Kosakata</PageTitle>
-      <p className="muted">Kata tiap bab mengikuti daftar kosakata Minna no Nihongo I dan II. Artinya ditulis sendiri dan belum diperiksa guru.</p>
-      {round && <p className="success" role="status">Latihan selesai. {firstTryCorrect(round)} dari {Object.keys(round.first).length} kata langsung diingat.</p>}
+      <p className="muted"><Lines text={'Kata tiap bab mengikuti daftar kosakata Minna no Nihongo I dan II\nArtinya ditulis sendiri dan belum diperiksa guru'} /></p>
+      {round && <p className="success" role="status">Latihan selesai, {firstTryCorrect(round)} dari {Object.keys(round.first).length} kata langsung diingat</p>}
       {review.length > 0 && (
         <div className="actions">
           <button type="button" className="btn" onClick={() => start(review.slice(0, SIZE))}>Ulang {Math.min(review.length, SIZE)} kartu</button>
-          <span className="muted">{review.length} kata dari semua bab perlu diulang.</span>
+          <span className="muted">{review.length} kata dari semua bab perlu diulang</span>
         </div>
       )}
       <div className="filters">
@@ -86,8 +87,8 @@ function Chapter({ no }) {
       </div>
       {searching ? (
         <section className="section">
-          <p role="status">{found.length === 0 ? 'Tidak ada kata yang cocok. Tulis kata Jepang dengan kana, atau artinya dalam bahasa Indonesia.'
-            : found.length > MAX_FOUND ? `${found.length} kata cocok. Yang tampil ${MAX_FOUND} pertama.` : `${found.length} kata cocok.`}</p>
+          <p role="status">{found.length === 0 ? <Lines text={'Tidak ada kata yang cocok\nTulis kata Jepang dengan kana, atau artinya dalam bahasa Indonesia'} />
+            : found.length > MAX_FOUND ? `${found.length} kata cocok, yang tampil ${MAX_FOUND} pertama` : `${found.length} kata cocok`}</p>
           <Vocab words={found.slice(0, MAX_FOUND)} showChapter />
         </section>
       ) : (
@@ -110,7 +111,7 @@ function Chapter({ no }) {
           <section className="section">
             <h2>Tahap ingatan</h2>
             <Stages queue={progress.cards} label="Jumlah kata per tahap ingatan" />
-            <p className="small muted">Kata yang kamu ingat naik satu tahap dan muncul lagi setelah jeda yang tertulis. Kata yang lupa turun satu tahap.</p>
+            <p className="small muted"><Lines text={'Kata yang kamu ingat naik satu tahap dan muncul lagi setelah jeda yang tertulis\nKata yang lupa turun satu tahap'} /></p>
           </section>
         </>
       )}

@@ -13,7 +13,7 @@ export function LessonListPage() {
     <>
       <PageTitle jp="まなぶ">Pelajaran</PageTitle>
       <h2>Membaca kana</h2>
-      <p className="muted">Mulai dari sini kalau kamu belum bisa membaca huruf Jepang.</p>
+      <p className="muted">Mulai dari sini kalau kamu belum bisa membaca huruf Jepang</p>
       <ol className="column">
         {Object.values(scripts).map(s => {
           const items = s.groups.flatMap(g => g.items);
@@ -25,7 +25,7 @@ export function LessonListPage() {
         })}
       </ol>
       <h2>Minna no Nihongo</h2>
-      <p className="muted">Setiap pola berisi penjelasan, 5 contoh, 5 soal pemahaman, dan 5 latihan susun kalimat.</p>
+      <p className="muted">Setiap pola berisi penjelasan, 5 contoh, 5 soal pemahaman, dan 5 latihan susun kalimat</p>
       <ol className="column">
         {lessons.map(l => {
           const done = l.patterns.filter(p => patternStatus(progress, p.id) === 'selesai').length;
@@ -43,7 +43,7 @@ export function LessonListPage() {
             done={status === 'selesai'} status={{ baru: 'Belum mulai', sedang: 'Sedang dipelajari', selesai: 'Selesai' }[status]} />;
         })}
       </ol>
-      <p>Bab berikutnya ditambahkan setelah Bab 1 diperiksa guru dan dicoba pemula. Penjelasan pola Bab 1 sampai 25 sudah bisa dibaca di <Link to="/pola">Pola Kalimat</Link>.</p>
+      <p><span className="one-line">Bab berikutnya ditambahkan setelah Bab 1 diperiksa guru dan dicoba pemula</span><span className="one-line">Penjelasan pola Bab 1 sampai 25 sudah bisa dibaca di <Link to="/pola">Pola Kalimat</Link></span></p>
     </>
   );
 }

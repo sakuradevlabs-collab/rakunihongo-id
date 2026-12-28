@@ -51,7 +51,7 @@ export function WordCard({ word, side, left, onRate }) {
   const arti = <p className="card-meaning">{word.arti}</p>;
   return (
     <section className="section card-stage">
-      <p className="small muted">Sisa {left} kartu.</p>
+      <p className="small muted">Sisa {left} kartu</p>
       <motion.div ref={card} className={`flash${open ? ' open' : ''}`} style={{ x, rotate }}
         drag={open ? 'x' : false} dragMomentum={false}
         onDrag={(e, info) => {
@@ -79,7 +79,7 @@ export function WordCard({ word, side, left, onRate }) {
             <button ref={first} type="button" className="btn" onClick={() => rate(false)}>Belum ingat</button>
             <button type="button" className="btn primary" onClick={() => rate(true)}>Ingat</button>
           </div>
-          <p className="small muted">Kartu juga bisa digeser: ke kanan kalau ingat, ke kiri kalau belum.</p>
+          <p className="small muted">Kartu juga bisa digeser: ke kanan kalau ingat, ke kiri kalau belum</p>
         </>
       ) : <button ref={flip} type="button" className="btn primary" onClick={() => setOpen(true)}>Balik kartu</button>}
     </section>

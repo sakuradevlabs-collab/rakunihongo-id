@@ -8,6 +8,7 @@ import { countAnswer } from '../domain/progress.js';
 import { current, firstTryCorrect, isDone, isFirstTry, startRound, submit } from '../domain/round.js';
 import { PageTitle } from '../components/PageTitle.jsx';
 import { answer, daysToNext, due } from '../domain/schedule.js';
+import { Lines } from '../components/Lines.jsx';
 
 const SIZE = 10;
 
@@ -40,18 +41,18 @@ export function ReviewPage() {
   return (
     <>
       <PageTitle jp="ふくしゅう">Ulangan</PageTitle>
-      {round && <p className="success" role="status">Ulangan selesai. {firstTryCorrect(round)} dari {Object.keys(round.first).length} benar pada percobaan pertama.</p>}
+      {round && <p className="success" role="status">Ulangan selesai, {firstTryCorrect(round)} dari {Object.keys(round.first).length} benar pada percobaan pertama</p>}
       {ready.length > 0 ? (
         <>
-          <p>{ready.length} soal perlu diulang.</p>
+          <p>{ready.length} soal perlu diulang</p>
           <button type="button" className="btn primary fit" onClick={start}>Ulang {Math.min(ready.length, SIZE)} soal</button>
         </>
-      ) : total > 0 ? <p>Tidak ada yang perlu diulang sekarang. Soal terdekat muncul {daysToNext(progress.exercises, Date.now())} hari lagi.</p>
-        : <><p>Belum ada soal. Selesaikan satu pola, lalu soalnya muncul di sini besok.</p><Link className="btn primary fit" to="/pelajaran">Buka pelajaran</Link></>}
+      ) : total > 0 ? <p><Lines text={`Tidak ada yang perlu diulang sekarang\nSoal terdekat muncul ${daysToNext(progress.exercises, Date.now())} hari lagi`} /></p>
+        : <><p><Lines text={'Belum ada soal\nSelesaikan satu pola, lalu soalnya muncul di sini besok'} /></p><Link className="btn primary fit" to="/pelajaran">Buka pelajaran</Link></>}
       <section className="section">
         <h2>Tahap ingatan</h2>
         <Stages queue={progress.exercises} label="Jumlah soal per tahap ingatan" />
-        <p className="small muted">Jawaban benar menaikkan soal satu tahap, jawaban salah menurunkannya. Angka hari adalah jeda sampai soal muncul lagi.</p>
+        <p className="small muted"><Lines text={'Jawaban benar menaikkan soal satu tahap, jawaban salah menurunkannya\nAngka hari adalah jeda sampai soal muncul lagi'} /></p>
       </section>
     </>
   );

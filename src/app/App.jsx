@@ -74,7 +74,7 @@ export function App() {
         </nav>
       </header>
       <main id="isi" tabIndex="-1" ref={main} className={home ? 'home' : 'sheet'}>
-        {saveFailed && <p className="note" role="status">Browser ini tidak mengizinkan penyimpanan, jadi progres hilang saat halaman ditutup.</p>}
+        {saveFailed && <p className="note" role="status">Browser ini tidak mengizinkan penyimpanan, jadi progres hilang saat halaman ditutup</p>}
         <Routes>
           <Route index element={<HomePage />} />
           <Route path="pelajaran" element={<LessonListPage />} />

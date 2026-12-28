@@ -1,9 +1,10 @@
+import { Lines } from './Lines.jsx';
 import { markParticles, tokenizeFormula } from '../domain/text.js';
 
-export const Ja = ({ as: Tag = 'span', children, ...rest }) => <Tag lang="ja" {...rest}>{children}</Tag>;
+export const Ja = ({ as: Tag = 'span', children, ...rest }) => <Tag lang="ja" {...rest}>{typeof children === 'string' ? <Lines text={children} /> : children}</Tag>;
 
 export const Marked = ({ text, particles, ...rest }) => (
-  <Ja {...rest}>{markParticles(text, particles).map(([t, on], i) => on ? <mark key={i}>{t}</mark> : t)}</Ja>
+  <Ja {...rest}><Lines text={text} render={line => markParticles(line, particles).map(([t, on], i) => on ? <mark key={i}>{t}</mark> : t)} /></Ja>
 );
 
 // Rumus dengan keping berwarna: KB, KS, KK.

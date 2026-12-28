@@ -5,6 +5,7 @@ import { Stamp } from '../components/Stamp.jsx';
 import { lessons } from '../data/lessons/index.js';
 import { nextPattern, patternStatus } from '../domain/progress.js';
 import { NotFoundPage } from './NotFoundPage.jsx';
+import { Lines } from '../components/Lines.jsx';
 
 const LABEL = { baru: 'Belum mulai', sedang: 'Sedang dipelajari', selesai: 'Selesai' };
 
@@ -20,7 +21,7 @@ export function ChapterPage() {
       <h1 tabIndex="-1">Bab {lesson.number}: {lesson.subtitle}</h1>
       <KanaCells text={lesson.title} />
       {next ? <Link className="btn primary fit" to={`/pelajaran/${bab}/${next}`}>{patternStatus(progress, next) === 'sedang' ? 'Lanjutkan belajar' : 'Mulai pola berikutnya'}</Link>
-        : <div className="done-line"><Stamp label={`Hanamaru: Bab ${bab} selesai`} /><p>Semua pola sudah dipelajari. Jaga ingatan lewat <Link to="/ulangan">ulangan</Link>.</p></div>}
+        : <div className="done-line"><Stamp label={`Hanamaru: Bab ${bab} selesai`} /><p>Semua pola sudah dipelajari, jaga ingatan lewat <Link to="/ulangan">ulangan</Link></p></div>}
       <ol className="column">
         {lesson.patterns.map(p => {
           const status = patternStatus(progress, p.id);
@@ -30,7 +31,7 @@ export function ChapterPage() {
                 <Ja className="cell" aria-hidden="true"><span>{p.cell}</span></Ja>
                 <span className="row-text">
                   <Formula text={p.rumus} />
-                  <span>{p.arti}</span>
+                  <span><Lines text={p.arti} /></span>
                   <span className="row-status">{LABEL[status]}</span>
                 </span>
               </Link>

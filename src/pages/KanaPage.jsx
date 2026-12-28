@@ -11,6 +11,7 @@ import { countAnswer } from '../domain/progress.js';
 import { current, firstTryCorrect, isDone, isFirstTry, scramble, shuffle, startRound, submit } from '../domain/round.js';
 import { answer, due } from '../domain/schedule.js';
 import { NotFoundPage } from './NotFoundPage.jsx';
+import { Lines } from '../components/Lines.jsx';
 
 const REVIEW_SIZE = 10;
 
@@ -60,14 +61,14 @@ function Kana({ script }) {
       {round && (
         <div className="feedback ok" role="status">
           <h2>Latihan selesai</h2>
-          <p>{firstTryCorrect(round)} dari {Object.keys(round.first).length} benar pada percobaan pertama.</p>
+          <p>{firstTryCorrect(round)} dari {Object.keys(round.first).length} benar pada percobaan pertama</p>
           {nextGroup && <button type="button" className="btn primary fit" onClick={() => { setGroupId(nextGroup.id); setRound(null); }}>Lanjut ke kelompok {nextGroup.name}</button>}
         </div>
       )}
       {ready.length > 0 && (
         <div className="actions">
           <button type="button" className="btn primary" onClick={() => begin(ready.slice(0, REVIEW_SIZE).map(id => kanaById[id]))}>Ulang {Math.min(ready.length, REVIEW_SIZE)} bunyi</button>
-          <span className="muted">{ready.length} bunyi sudah waktunya diulang.</span>
+          <span className="muted">{ready.length} bunyi sudah waktunya diulang</span>
         </div>
       )}
       <section className="section">
@@ -81,14 +82,14 @@ function Kana({ script }) {
       </section>
       <section className="section">
         <h2>Kelompok {group.name}</h2>
-        <p>{group.note}</p>
+        <p><Lines text={group.note} /></p>
         <ul className={`kana-grid${group.items[0].id.length > 1 ? ' wide' : ''}`}>
           {group.items.map(i => {
             const face = <><Ja>{i.id}</Ja><br /><span className="muted">{i.reading}</span></>;
             return <li key={i.id}>{speak ? <button type="button" onClick={() => speak(speakable(i))} aria-label={`Dengarkan ${i.reading}`}>{face}</button> : <div style={{ textAlign: 'center' }}>{face}</div>}</li>;
           })}
         </ul>
-        {speak && <p className="small muted">Tekan huruf untuk mendengar suara perangkat.</p>}
+        {speak && <p className="small muted">Tekan huruf untuk mendengar suara perangkat</p>}
       </section>
       {group.words.length > 0 && <section className="section"><h2>Kata untuk dibaca</h2><Vocab words={group.words.map(w => kanaWord[w])} /></section>}
       <button type="button" className="btn primary" onClick={() => begin(group.items)}>Latih kelompok ini</button>
@@ -112,7 +113,7 @@ function Question({ id, mode, left, speak, onAnswer, onNext }) {
   const right = choice === 0;
   return (
     <section className="section">
-      <p className="small muted">Sisa {left} soal.</p>
+      <p className="small muted">Sisa {left} soal</p>
       <h2>{reading ? 'Bagaimana bunyinya?' : viaHiragana ? 'Mana katakana yang bunyinya sama?' : 'Mana huruf untuk bunyi ini?'}</h2>
       {reading ? <KanaCells text={id} className="cells kana-ask" />
         : viaHiragana ? <KanaCells text={item.hiragana} className="cells kana-ask" /> : <p className="kana-ask text">{item.reading}</p>}
@@ -129,7 +130,7 @@ function Question({ id, mode, left, speak, onAnswer, onNext }) {
       {answered && (
         <div className={`feedback ${right ? 'ok' : 'no'}`} role="status">
           <h2>{right ? '✓ Benar' : '✕ Belum tepat'}</h2>
-          <p><Ja>{id}</Ja> dibaca {item.reading}.{!right && ' Soal ini akan muncul lagi.'}</p>
+          <p><Ja>{id}</Ja> dibaca {item.reading}{!right && ', soal ini akan muncul lagi'}</p>
           <div className="actions">
             <button ref={next} type="button" className="btn primary" onClick={() => onNext(right)}>Lanjut</button>
             {speak && <button type="button" className="btn" onClick={() => speak(speakable(item))}>Dengarkan</button>}

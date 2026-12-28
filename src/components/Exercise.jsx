@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { isOrdered, scramble } from '../domain/round.js';
+import { Lines } from './Lines.jsx';
 import { Ja, Marked } from './Japanese.jsx';
 import { Vocab } from './Vocab.jsx';
 
@@ -15,14 +16,14 @@ export function Exercise({ entry, left, retry, showVocab, onAnswer, onNext }) {
 
   return (
     <section className="section">
-      <p className="small muted">Sisa {left} soal.{retry && ' Coba lagi soal ini.'}</p>
+      <p className="small muted">Sisa {left} soal{retry && ', coba lagi soal ini'}</p>
       <Body item={item} answered={result !== null} onFinish={finish} />
       {result !== null && (
         <div className={`feedback ${result ? 'ok' : 'no'}`} role="status">
           <h2>{result ? '✓ Benar' : '✕ Belum tepat'}</h2>
           {!result && type === 'arrange' && <p>Susunan yang benar: <strong><Marked text={item.answer} particles={pattern.mark} /></strong></p>}
-          <p>{item.why}</p>
-          {!result && <p className="small">Soal ini akan muncul lagi sampai terjawab benar.</p>}
+          <p><Lines text={item.why} /></p>
+          {!result && <p className="small">Soal ini akan muncul lagi sampai terjawab benar</p>}
           <button ref={nextButton} type="button" className="btn primary" onClick={() => onNext(result)}>Lanjut</button>
         </div>
       )}
@@ -41,7 +42,7 @@ function Quiz({ item, answered, onFinish }) {
   const [choice, setChoice] = useState(null);
   return (
     <>
-      <h2>{item.q}</h2>
+      <h2><Lines text={item.q} /></h2>
       {item.jp && <Ja as="p" className="sentence">{item.jp}</Ja>}
       <div className="options">
         {order.map(i => {
@@ -50,7 +51,7 @@ function Quiz({ item, answered, onFinish }) {
           return (
             <button key={i} type="button" disabled={answered} className={`btn option${right ? ' right' : wrong ? ' wrong' : ''}`}
               onClick={() => { setChoice(i); onFinish(i === item.answer); }}>
-              <span lang={item.lang === 'ja' ? 'ja' : undefined}>{item.options[i]}</span>
+              <span lang={item.lang === 'ja' ? 'ja' : undefined}><Lines text={item.options[i]} /></span>
               {right && <span className="tag">✓ Benar</span>}
               {wrong && <span className="tag">✕ Pilihanmu</span>}
             </button>
@@ -91,7 +92,7 @@ function Arrange({ item, answered, onFinish }) {
   return (
     <div className="section" ref={root}>
       <h2>Susun kalimat yang berarti:</h2>
-      <p className="sentence">{item.meaning}</p>
+      <p className="sentence"><Lines text={item.meaning} /></p>
       <div className="line" role="group" aria-label="Kalimatmu">{picked.map(i => chip(i, true))}</div>
       {!answered && <div className="bank" role="group" aria-label="Potongan kata">{order.filter(i => !picked.includes(i)).map(i => chip(i, false))}</div>}
       {!answered && (

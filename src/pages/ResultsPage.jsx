@@ -5,6 +5,7 @@ import { lessons } from '../data/lessons/index.js';
 import { vocabulary, wordById } from '../data/vocabulary.js';
 import { PageTitle } from '../components/PageTitle.jsx';
 import { dayKey, patternStatus } from '../domain/progress.js';
+import { Lines } from '../components/Lines.jsx';
 
 const DAYS = 14;
 
@@ -21,7 +22,7 @@ export function ResultsPage() {
   if (total === 0) return (
     <>
       <PageTitle jp="きろく">Hasil Belajar</PageTitle>
-      <p>Belum ada catatan. Hasilmu muncul di sini setelah menjawab soal pertama atau berlatih kartu.</p>
+      <p><Lines text={'Belum ada catatan\nHasilmu muncul di sini setelah menjawab soal pertama atau berlatih kartu'} /></p>
       <Link className="btn primary fit" to="/pelajaran">Buka pelajaran</Link>
     </>
   );
@@ -49,7 +50,7 @@ export function ResultsPage() {
             </li>
           ))}
         </ol>
-        <p className="small muted">Jumlah soal dan kartu yang kamu jawab setiap hari, termasuk percobaan ulang.</p>
+        <p className="small muted">Jumlah soal dan kartu yang kamu jawab setiap hari, termasuk percobaan ulang</p>
       </section>
     </>
   );

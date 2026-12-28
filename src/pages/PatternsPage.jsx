@@ -7,6 +7,7 @@ import { patternChapters } from '../data/patterns/index.js';
 import { searchPatterns } from '../data/patterns/parse.js';
 import { PageTitle } from '../components/PageTitle.jsx';
 import { NotFoundPage } from './NotFoundPage.jsx';
+import { Lines } from '../components/Lines.jsx';
 
 export function PatternsPage() {
   const { bab = '1' } = useParams();
@@ -22,15 +23,15 @@ export function PatternsPage() {
   return (
     <div className="narrow">
       <PageTitle jp="ぶんけい">Pola Kalimat</PageTitle>
-      <p className="muted">Urutannya mengikuti Minna no Nihongo Bab 1 sampai {last}. Penjelasan dan contohnya dibuat sendiri dan belum diperiksa guru.</p>
+      <p className="muted"><Lines text={`Urutannya mengikuti Minna no Nihongo Bab 1 sampai ${last}\nPenjelasan dan contohnya dibuat sendiri dan belum diperiksa guru`} /></p>
       <details>
         <summary>Cara membaca rumus</summary>
         <ul className="legend">
-          <li><Formula text="KB" /> kata benda. <Formula text="KB1" /> dan <Formula text="KB2" /> berarti dua kata benda yang berbeda.</li>
-          <li><Formula text="KS-i" /> kata sifat berakhiran <Ja>い</Ja>. <Formula text="KS-na" /> memakai <Ja>な</Ja> di depan kata benda.</li>
-          <li><Formula text="KK" /> kata kerja. <Formula text="KK-て" />, <Formula text="KK-た" />, dan <Formula text="KK-ない" /> adalah bentuk <Ja>て</Ja>, <Ja>た</Ja>, dan <Ja>ない</Ja>.</li>
-          <li><Formula text="KK(ます)" /> bagian sebelum <Ja>ます</Ja>, misalnya <Ja>のみ</Ja> dari <Ja>のみます</Ja>.</li>
-          <li>Tanda <Ja>～</Ja> pada <Formula text="KS-i" /><Ja>～くない</Ja> berarti <Ja>い</Ja> di akhir dibuang dulu.</li>
+          <li><Formula text="KB" /> kata benda, <Formula text="KB1" /> dan <Formula text="KB2" /> berarti dua kata benda yang berbeda</li>
+          <li><Formula text="KS-i" /> kata sifat berakhiran <Ja>い</Ja>, <Formula text="KS-na" /> memakai <Ja>な</Ja> di depan kata benda</li>
+          <li><Formula text="KK" /> kata kerja, <Formula text="KK-て" />, <Formula text="KK-た" />, dan <Formula text="KK-ない" /> adalah bentuk <Ja>て</Ja>, <Ja>た</Ja>, dan <Ja>ない</Ja></li>
+          <li><Formula text="KK(ます)" /> bagian sebelum <Ja>ます</Ja>, misalnya <Ja>のみ</Ja> dari <Ja>のみます</Ja></li>
+          <li>Tanda <Ja>～</Ja> pada <Formula text="KS-i" /><Ja>～くない</Ja> berarti <Ja>い</Ja> di akhir dibuang dulu</li>
         </ul>
       </details>
       <div className="filters">
@@ -43,7 +44,7 @@ export function PatternsPage() {
           <input type="search" value={query} onChange={e => setQuery(e.target.value)} placeholder="Misalnya たい atau boleh" />
         </label>
       </div>
-      {searching ? <p role="status">{list.length ? `${list.length} pola cocok.` : 'Tidak ada pola yang cocok. Coba kata lain, misalnya たい atau boleh.'}</p>
+      {searching ? <p role="status">{list.length ? `${list.length} pola cocok` : <Lines text={'Tidak ada pola yang cocok\nCoba kata lain, misalnya たい atau boleh'} />}</p>
         : <div><h2>Bab {chapter.no}: {chapter.theme}</h2><Ja as="p" className="muted">{chapter.title}</Ja></div>}
       {list.map(p => (
         <article key={p.id} className="pattern">

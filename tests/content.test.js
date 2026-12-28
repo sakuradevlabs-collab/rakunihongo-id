@@ -3,6 +3,7 @@ import { conversations } from '../src/data/conversations/index.js';
 import { exerciseById, lessons } from '../src/data/lessons/index.js';
 import { patternChapters } from '../src/data/patterns/index.js';
 import { searchPatterns } from '../src/data/patterns/parse.js';
+import { scripts } from '../src/data/kana.js';
 import { vocabulary } from '../src/data/vocabulary.js';
 
 const KANJI = /[\u4e00-\u9fff々]/;
@@ -28,7 +29,7 @@ test('setiap soal punya pembahasan, pilihan berbeda, dan id unik', () => {
 });
 
 test('potongan kata membentuk persis kalimat jawaban', () => {
-  const bare = s => s.replace(/[ 。]/g, '');
+  const bare = s => s.replace(/ /g, '');
   for (const p of all) for (const a of p.arrange) expect(a.chips.join(''), a.id).toBe(bare(a.answer));
 });
 
@@ -53,4 +54,12 @@ test('25 bab pola berurutan, tiap pola lengkap dengan 5 contoh', () => {
 test('pencarian mengabaikan spasi', () => {
   expect(searchPatterns(patternChapters, 'てください').length).toBeGreaterThan(0);
   expect(searchPatterns(patternChapters, '  ')).toEqual([]);
+});
+
+test('kalimat tidak diakhiri titik', () => {
+  const texts = [];
+  const walk = v => { if (typeof v === 'string') texts.push(v); else if (v && typeof v === 'object') Object.values(v).forEach(walk); };
+  walk([lessons, conversations, patternChapters, scripts, vocabulary]);
+  // "..." berarti bagian yang diisi sendiri, jadi boleh.
+  expect(texts.filter(t => /。|[^.\s]\.(?=\s|$|[)”"」])/.test(t))).toEqual([]);
 });
