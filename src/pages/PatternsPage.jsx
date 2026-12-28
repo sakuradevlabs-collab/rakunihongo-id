@@ -5,6 +5,7 @@ import { PatternDetails } from '../components/PatternDetails.jsx';
 import { lessonPatternById } from '../data/lessons/index.js';
 import { patternChapters } from '../data/patterns/index.js';
 import { searchPatterns } from '../data/patterns/parse.js';
+import { PageTitle } from '../components/PageTitle.jsx';
 import { NotFoundPage } from './NotFoundPage.jsx';
 
 export function PatternsPage() {
@@ -20,7 +21,7 @@ export function PatternsPage() {
 
   return (
     <div className="narrow">
-      <h1 tabIndex="-1">Pola Kalimat</h1>
+      <PageTitle jp="ぶんけい">Pola Kalimat</PageTitle>
       <p className="muted">Urutannya mengikuti Minna no Nihongo Bab 1 sampai {last}. Penjelasan dan contohnya dibuat sendiri dan belum diperiksa guru.</p>
       <details>
         <summary>Cara membaca rumus</summary>

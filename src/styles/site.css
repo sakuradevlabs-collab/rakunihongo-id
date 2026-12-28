@@ -17,12 +17,24 @@ a { color: var(--accent-text); text-underline-offset: 3px; }
 .icon { width: 22px; height: 22px; flex: none; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
 
 /* latar: tabel kana di kertas latihan menulis dan ombak seigaiha. Warnanya sengaja dekat dengan --bg supaya tulisan tetap terbaca. */
-:root { --backdrop-line: #f3dfd9; --backdrop-kana: #f5e4dc; --backdrop-wave: #f1d9d6; }
-[data-theme="dark"] { --backdrop-line: #2f2525; --backdrop-kana: #2b2322; --backdrop-wave: #352729; }
+:root { --backdrop-line: #f3dfd9; --backdrop-kana: #f3dcd6; --backdrop-wave: #f0d5d3; --backdrop-ink: #f3cad2; --ease-out: cubic-bezier(0.22, 1, 0.36, 1); }
+[data-theme="dark"] { --backdrop-line: #2f2525; --backdrop-kana: #332828; --backdrop-wave: #3a2a2d; --backdrop-ink: #5a3641; }
 .backdrop { position: fixed; inset: 0; z-index: -1; overflow: hidden; pointer-events: none; user-select: none; }
-.backdrop::after { content: ''; position: absolute; inset: auto 0 0; height: 200px; background: var(--backdrop-wave); mask: url('../assets/seigaiha.svg') 0 100% / 80px 40px, linear-gradient(transparent, #000); mask-composite: intersect; }
-.backdrop-kana { --size: clamp(60px, 8vw, 112px); position: absolute; top: 0; right: 0; display: grid; grid-auto-flow: column; grid-template-rows: repeat(5, var(--size)); grid-auto-columns: var(--size); direction: rtl; font: 600 calc(var(--size) * 0.62)/1 var(--font-jp-heading); color: var(--backdrop-kana); mask: linear-gradient(to left, #000 30%, transparent), linear-gradient(#000 45%, transparent); mask-composite: intersect; }
-.backdrop-kana span { display: grid; place-items: center; border: solid var(--backdrop-line); border-width: 0 0 1.5px 1.5px; background: linear-gradient(var(--backdrop-line), var(--backdrop-line)) center / 1px 84% no-repeat, linear-gradient(var(--backdrop-line), var(--backdrop-line)) center / 84% 1px no-repeat; }
+.backdrop::before { content: ''; position: absolute; inset: 0; background: url('../assets/washi.svg') 0 0 / 420px; opacity: var(--washi, 0.34); }
+[data-theme="dark"] .backdrop { --washi: 0.2; }
+.backdrop-kana { --size: clamp(60px, 8vw, 112px); position: absolute; top: 0; right: 0; display: grid; grid-auto-flow: column; grid-template-rows: repeat(5, var(--size)); grid-auto-columns: var(--size); direction: rtl; }
+.backdrop-kana > span { position: relative; display: grid; place-items: center; opacity: var(--ink); border: solid var(--backdrop-line); border-width: 0 0 1.5px 1.5px; background: linear-gradient(var(--backdrop-line), var(--backdrop-line)) center / 1px 84% no-repeat, linear-gradient(var(--backdrop-line), var(--backdrop-line)) center / 84% 1px no-repeat; transition: opacity 1.4s ease; }
+.backdrop-kana b { font: 600 calc(var(--size) * 0.62)/1 var(--font-jp-heading); color: var(--backdrop-kana); transition: color 1.4s ease, transform 1.4s var(--ease-out); }
+.backdrop-kana small { position: absolute; right: 8px; bottom: 5px; font: 600 0.8125rem/1.2 var(--font-latin); color: var(--accent-text); opacity: 0; transition: opacity 0.6s ease; }
+.backdrop-kana .lit { opacity: 1; transition-duration: 0.18s; }
+.backdrop-kana .lit b { color: var(--backdrop-ink); transform: scale(1.06); transition-duration: 0.18s; }
+.backdrop-kana .lit small { opacity: 1; transition-duration: 0.18s; }
+.backdrop-wave { position: absolute; inset: auto -80px 0; height: 220px; background: var(--backdrop-wave); mask: url('../assets/seigaiha.svg') 0 100% / 80px 40px, radial-gradient(60% 90% at 12% 100%, #000 30%, transparent), radial-gradient(34% 60% at 52% 100%, #000 10%, transparent), radial-gradient(46% 100% at 92% 100%, #000 35%, transparent); mask-composite: intersect, add, add; }
+.ripple { position: absolute; width: 180px; height: 180px; margin: -90px; border-radius: 50%; background: repeating-radial-gradient(circle, transparent 0 17px, var(--backdrop-ink) 18px 19.5px, transparent 21px 22px); mask: radial-gradient(#000 40%, transparent 70%); animation: ripple 1.1s var(--ease-out) forwards; }
+@keyframes ripple { from { transform: scale(0.15); opacity: 1; } to { transform: scale(1); opacity: 0; } }
+/* ombak bergeser satu petak saat halaman digulir */
+@supports (animation-timeline: scroll()) { .backdrop-wave { animation: drift linear both; animation-timeline: scroll(root); } }
+@keyframes drift { to { transform: translateX(-80px); } }
 @media print, (forced-colors: active) { .backdrop { display: none; } }
 
 /* kerangka: menu bawah di HP, menu samping di laptop */
@@ -37,7 +49,8 @@ main { display: grid; align-content: start; gap: var(--space-5); grid-template-c
 @media (max-width: 899px) {
   html { scroll-padding-bottom: 88px; }
   .side { background: var(--bg); }
-  .backdrop::after { bottom: 60px; height: 120px; }
+  .backdrop-wave { bottom: 60px; height: 130px; }
+  .backdrop-kana { top: 56px; }
   .menu a { display: grid; justify-items: center; align-content: center; gap: 2px; min-height: 60px; font-size: 0.75rem; }
   .menu a.active { color: var(--accent-text); font-weight: 700; }
   .menu .full { display: none; }
@@ -62,9 +75,14 @@ main { display: grid; align-content: start; gap: var(--space-5); grid-template-c
 }
 
 /* tulisan */
-h1 { font: 700 clamp(1.75rem, 6vw, 2.25rem)/1.25 var(--font-latin); letter-spacing: -0.015em; }
-h2 { font-size: 1.25rem; line-height: 1.35; }
-h3 { font-size: 1rem; line-height: 1.35; }
+h1 { font: 700 clamp(1.875rem, 6vw, 2.5rem)/1.2 var(--font-latin); letter-spacing: -0.022em; }
+h2 { font-size: 1.375rem; line-height: 1.35; letter-spacing: -0.012em; }
+h3 { font-size: 1.0625rem; line-height: 1.4; }
+h1, h2, h3 { text-wrap: balance; }
+p, dd { text-wrap: pretty; }
+main p { max-width: 68ch; }
+.page-title { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 var(--space-4); }
+.page-title [lang="ja"] { font: 600 clamp(1.25rem, 4vw, 1.625rem)/1.4 var(--font-jp-heading); letter-spacing: 0.12em; color: var(--accent-text); }
 .lead { font-size: 1.125rem; max-width: 34em; }
 .note { border-radius: var(--radius-sm); background: var(--warning-soft); padding: var(--space-2) var(--space-3); font-size: 0.875rem; justify-self: start; }
 .success { background: var(--success-soft); color: var(--success); font-weight: 600; padding: var(--space-3) var(--space-4); border-radius: var(--radius-md); }
@@ -72,7 +90,8 @@ h3 { font-size: 1rem; line-height: 1.35; }
 .back:hover { text-decoration: underline; }
 
 /* tombol */
-.btn { display: inline-flex; align-items: center; justify-content: center; gap: var(--space-2); min-height: var(--touch-min); padding: 10px 20px; border: 1.5px solid var(--border-strong); border-radius: var(--radius-md); background: var(--surface); color: var(--text); font: 600 1rem/1.3 var(--font-latin); text-decoration: none; cursor: pointer; }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: var(--space-2); min-height: var(--touch-min); padding: 10px 20px; border: 1.5px solid var(--border-strong); border-radius: var(--radius-md); background: var(--surface); color: var(--text); font: 600 1rem/1.3 var(--font-latin); text-decoration: none; cursor: pointer; transition: background-color 0.18s ease, border-color 0.18s ease, transform 0.18s var(--ease-out); }
+.btn:active:not(:disabled) { transform: scale(0.97); }
 .btn:hover:not(:disabled) { border-color: var(--primary); }
 .btn.primary { background: var(--button-bg); border-color: var(--button-bg); color: var(--button-fg); }
 .btn.primary:hover:not(:disabled) { background: var(--primary-hover); border-color: var(--primary-hover); }
@@ -88,6 +107,15 @@ h3 { font-size: 1rem; line-height: 1.35; }
 .cell-word > span { display: grid; place-items: center; width: 1.7em; height: 1.7em; margin-right: -1.5px; border: 1.5px solid var(--border-strong); background: linear-gradient(var(--guide), var(--guide)) center / 1px 84% no-repeat, linear-gradient(var(--guide), var(--guide)) center / 84% 1px no-repeat, var(--surface); }
 .hero { display: grid; gap: var(--space-4); }
 .hero-title { line-height: 1; }
+/* huruf sambutan ditulis satu per satu dari atas ke bawah, sekali saat halaman dibuka */
+.hero-title .cell-word > span { animation: write 0.7s ease backwards; }
+.hero-title .cell-word > span:nth-child(2) { animation-delay: 0.13s; }
+.hero-title .cell-word > span:nth-child(3) { animation-delay: 0.26s; }
+.hero-title .cell-word > span:nth-child(4) { animation-delay: 0.39s; }
+.hero-title .cell-word > span:nth-child(5) { animation-delay: 0.52s; }
+.hero-title .cell-word > span:nth-child(6) { animation-delay: 0.65s; }
+.hero-title .cell-word > span:nth-child(7) { animation-delay: 0.78s; }
+@keyframes write { from { color: transparent; } }
 .hero .cells { font-size: clamp(1.9rem, 8.4vw, 4.5rem); }
 
 /* daftar tugas di beranda */
@@ -124,7 +152,7 @@ h3 { font-size: 1rem; line-height: 1.35; }
 .examples { display: grid; }
 .examples li { display: grid; gap: 2px; padding: var(--space-3) 0; border-bottom: 1px solid var(--border); }
 .examples li:first-child { padding-top: 0; }
-.examples li > [lang="ja"]:first-child { font-size: 1.25rem; line-height: 1.7; }
+.examples li > [lang="ja"]:first-child { font-size: 1.375rem; line-height: 1.75; letter-spacing: 0.03em; }
 .examples .variant { justify-self: start; padding: 0 var(--space-2); border-radius: var(--radius-sm); background: var(--surface-sunken); }
 mark { background: var(--primary-soft); color: var(--on-primary-soft); font-weight: 700; padding: 0 2px; border-radius: 3px; }
 .pattern { display: grid; gap: var(--space-4); padding-top: var(--space-5); border-top: 1.5px solid var(--border-strong); }
@@ -145,12 +173,15 @@ select, input[type="search"] { width: 100%; min-width: 0; min-height: var(--touc
 .vocab { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 0 var(--space-5); }
 .vocab.single { grid-template-columns: minmax(0, 1fr); }
 .vocab div { display: flex; flex-wrap: wrap; gap: 0 var(--space-3); justify-content: space-between; border-bottom: 1px solid var(--border); padding: var(--space-2) 0; }
+.vocab dt { font-size: 1.125rem; font-weight: 500; letter-spacing: 0.03em; }
 .vocab dd { color: var(--text-muted); }
+.vocab.single dt { font-size: 1rem; letter-spacing: 0; }
 summary { min-height: var(--touch-min); display: flex; align-items: center; cursor: pointer; font-weight: 600; color: var(--accent-text); }
 summary::before { content: '+'; width: 1.25em; }
 details[open] summary::before { content: '−'; }
 summary::-webkit-details-marker { display: none; }
-.sentence { font-size: 1.5rem; line-height: 1.8; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-md); padding: var(--space-4); }
+.sentence[lang="ja"] { letter-spacing: 0.03em; }
+.sentence { font-size: 1.5rem; line-height: 1.8; max-width: none; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-md); padding: var(--space-4); }
 .options { display: grid; gap: var(--space-3); }
 .option { justify-content: space-between; text-align: left; font-weight: 400; min-height: 52px; }
 .option:disabled { opacity: 1; }

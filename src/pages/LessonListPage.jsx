@@ -4,13 +4,14 @@ import { Ja } from '../components/Japanese.jsx';
 import { conversations } from '../data/conversations/index.js';
 import { scripts } from '../data/kana.js';
 import { lessons } from '../data/lessons/index.js';
+import { PageTitle } from '../components/PageTitle.jsx';
 import { patternStatus } from '../domain/progress.js';
 
 export function LessonListPage() {
   const { progress } = useProgress();
   return (
     <>
-      <h1 tabIndex="-1">Pelajaran</h1>
+      <PageTitle jp="まなぶ">Pelajaran</PageTitle>
       <h2>Membaca kana</h2>
       <p className="muted">Mulai dari sini kalau kamu belum bisa membaca huruf Jepang.</p>
       <ol className="column">

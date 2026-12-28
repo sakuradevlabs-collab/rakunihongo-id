@@ -10,6 +10,7 @@ import { chapterNumbers, vocabulary, wordById, wordsIn } from '../data/vocabular
 import { countAnswer } from '../domain/progress.js';
 import { current, firstTryCorrect, isDone, isFirstTry, shuffle, startRound, submit } from '../domain/round.js';
 import { answer, due } from '../domain/schedule.js';
+import { PageTitle } from '../components/PageTitle.jsx';
 import { NotFoundPage } from './NotFoundPage.jsx';
 
 const SIZE = 20;
@@ -62,7 +63,7 @@ function Chapter({ no }) {
 
   return (
     <>
-      <h1 tabIndex="-1">Kosakata</h1>
+      <PageTitle jp="ことば">Kosakata</PageTitle>
       <p className="muted">Kata tiap bab mengikuti daftar kosakata Minna no Nihongo I dan II. Artinya ditulis sendiri dan belum diperiksa guru.</p>
       {round && <p className="success" role="status">Latihan selesai. {firstTryCorrect(round)} dari {Object.keys(round.first).length} kata langsung diingat.</p>}
       {review.length > 0 && (

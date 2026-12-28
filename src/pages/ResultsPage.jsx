@@ -3,6 +3,7 @@ import { useProgress } from '../app/ProgressProvider.jsx';
 import { scripts } from '../data/kana.js';
 import { lessons } from '../data/lessons/index.js';
 import { vocabulary, wordById } from '../data/vocabulary.js';
+import { PageTitle } from '../components/PageTitle.jsx';
 import { dayKey, patternStatus } from '../domain/progress.js';
 
 const DAYS = 14;
@@ -19,14 +20,14 @@ export function ResultsPage() {
 
   if (total === 0) return (
     <>
-      <h1 tabIndex="-1">Hasil Belajar</h1>
+      <PageTitle jp="きろく">Hasil Belajar</PageTitle>
       <p>Belum ada catatan. Hasilmu muncul di sini setelah menjawab soal pertama atau berlatih kartu.</p>
       <Link className="btn primary fit" to="/pelajaran">Buka pelajaran</Link>
     </>
   );
   return (
     <>
-      <h1 tabIndex="-1">Hasil Belajar</h1>
+      <PageTitle jp="きろく">Hasil Belajar</PageTitle>
       <section className="section">
         <h2>Pelajaran dan kosakata</h2>
         <dl className="vocab single">

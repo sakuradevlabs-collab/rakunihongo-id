@@ -2,6 +2,7 @@ import { useRef, useState } from 'react';
 import { useProgress } from '../app/ProgressProvider.jsx';
 import { useTheme } from '../app/ThemeProvider.jsx';
 import { dayKey, freshProgress, parseProgress } from '../domain/progress.js';
+import { PageTitle } from '../components/PageTitle.jsx';
 import { Choices } from '../components/Choices.jsx';
 
 export function SettingsPage() {
@@ -32,7 +33,7 @@ export function SettingsPage() {
 
   return (
     <div className="narrow">
-      <h1 tabIndex="-1">Pengaturan</h1>
+      <PageTitle jp="せってい">Pengaturan</PageTitle>
       <Choices legend="Tema" name="theme" value={choice} onChange={setChoice} options={[['auto', 'Ikuti perangkat'], ['light', 'Terang'], ['dark', 'Gelap']]} />
       <section className="section">
         <h2>Progres belajar</h2>

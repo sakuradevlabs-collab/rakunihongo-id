@@ -6,6 +6,7 @@ import { Stages } from '../components/Stages.jsx';
 import { exerciseById } from '../data/lessons/index.js';
 import { countAnswer } from '../domain/progress.js';
 import { current, firstTryCorrect, isDone, isFirstTry, startRound, submit } from '../domain/round.js';
+import { PageTitle } from '../components/PageTitle.jsx';
 import { answer, daysToNext, due } from '../domain/schedule.js';
 
 const SIZE = 10;
@@ -28,7 +29,7 @@ export function ReviewPage() {
     return (
       <div className="narrow">
         <button type="button" className="back" onClick={() => setRound(null)}>‹ Berhenti mengulang</button>
-        <h1 tabIndex="-1">Ulangan</h1>
+        <PageTitle jp="ふくしゅう">Ulangan</PageTitle>
         <Exercise key={turn} entry={exerciseById[id]} left={round.pending.length} retry={!isFirstTry(round)}
           onAnswer={onAnswer} onNext={correct => { setRound(submit(round, correct)); setTurn(turn + 1); }} />
       </div>
@@ -38,7 +39,7 @@ export function ReviewPage() {
   const total = Object.keys(progress.exercises).length;
   return (
     <>
-      <h1 tabIndex="-1">Ulangan</h1>
+      <PageTitle jp="ふくしゅう">Ulangan</PageTitle>
       {round && <p className="success" role="status">Ulangan selesai. {firstTryCorrect(round)} dari {Object.keys(round.first).length} benar pada percobaan pertama.</p>}
       {ready.length > 0 ? (
         <>
