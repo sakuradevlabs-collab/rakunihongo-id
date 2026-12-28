@@ -16,6 +16,15 @@ a { color: var(--accent-text); text-underline-offset: 3px; }
 .small { font-size: 0.875rem; }
 .icon { width: 22px; height: 22px; flex: none; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
 
+/* latar: tabel kana di kertas latihan menulis dan ombak seigaiha. Warnanya sengaja dekat dengan --bg supaya tulisan tetap terbaca. */
+:root { --backdrop-line: #f3dfd9; --backdrop-kana: #f5e4dc; --backdrop-wave: #f1d9d6; }
+[data-theme="dark"] { --backdrop-line: #2f2525; --backdrop-kana: #2b2322; --backdrop-wave: #352729; }
+.backdrop { position: fixed; inset: 0; z-index: -1; overflow: hidden; pointer-events: none; user-select: none; }
+.backdrop::after { content: ''; position: absolute; inset: auto 0 0; height: 200px; background: var(--backdrop-wave); mask: url('../assets/seigaiha.svg') 0 100% / 80px 40px, linear-gradient(transparent, #000); mask-composite: intersect; }
+.backdrop-kana { --size: clamp(60px, 8vw, 112px); position: absolute; top: 0; right: 0; display: grid; grid-auto-flow: column; grid-template-rows: repeat(5, var(--size)); grid-auto-columns: var(--size); direction: rtl; font: 600 calc(var(--size) * 0.62)/1 var(--font-jp-heading); color: var(--backdrop-kana); mask: linear-gradient(to left, #000 30%, transparent), linear-gradient(#000 45%, transparent); mask-composite: intersect; }
+.backdrop-kana span { display: grid; place-items: center; border: solid var(--backdrop-line); border-width: 0 0 1.5px 1.5px; background: linear-gradient(var(--backdrop-line), var(--backdrop-line)) center / 1px 84% no-repeat, linear-gradient(var(--backdrop-line), var(--backdrop-line)) center / 84% 1px no-repeat; }
+@media print, (forced-colors: active) { .backdrop { display: none; } }
+
 /* kerangka: menu bawah di HP, menu samping di laptop */
 .brand { display: inline-flex; align-items: baseline; gap: var(--space-2); font-weight: 700; color: var(--text); text-decoration: none; }
 .brand span { font-weight: 400; font-size: 0.8125rem; color: var(--text-muted); }
@@ -27,6 +36,8 @@ main { display: grid; align-content: start; gap: var(--space-5); grid-template-c
 
 @media (max-width: 899px) {
   html { scroll-padding-bottom: 88px; }
+  .side { background: var(--bg); }
+  .backdrop::after { bottom: 60px; height: 120px; }
   .menu a { display: grid; justify-items: center; align-content: center; gap: 2px; min-height: 60px; font-size: 0.75rem; }
   .menu a.active { color: var(--accent-text); font-weight: 700; }
   .menu .full { display: none; }

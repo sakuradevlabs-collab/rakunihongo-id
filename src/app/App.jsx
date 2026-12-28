@@ -1,6 +1,7 @@
 import { useEffect } from 'react';
 import { Link, Navigate, NavLink, Route, Routes, useLocation } from 'react-router';
 import { useProgress } from './ProgressProvider.jsx';
+import { Backdrop } from '../components/Backdrop.jsx';
 import { Icon } from '../components/Icon.jsx';
 import { HomePage } from '../pages/HomePage.jsx';
 import { LessonListPage } from '../pages/LessonListPage.jsx';
@@ -52,6 +53,7 @@ export function App() {
 
   return (
     <div className="shell">
+      <Backdrop />
       <a className="skip" href="#isi" onClick={e => { e.preventDefault(); document.getElementById('isi').focus(); }}>Langsung ke isi</a>
       <header className="side">
         <Link to="/" className="brand">RAKUNIHONGO.ID<span>IKKI SENSEI</span></Link>
