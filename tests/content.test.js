@@ -43,8 +43,8 @@ test('contoh, soal, dan kosakata hanya kana', () => {
   for (const c of patternChapters) for (const p of c.patterns) for (const e of p.contoh) { kanaOnly(e.jp); if (e.ubah) kanaOnly(e.ubah); }
 });
 
-test('25 bab pola berurutan, tiap pola lengkap dengan 5 contoh', () => {
-  expect(patternChapters.map(c => c.no)).toEqual(Array.from({ length: 25 }, (_, i) => i + 1));
+test('50 bab pola berurutan, tiap pola lengkap dengan 5 contoh', () => {
+  expect(patternChapters.map(c => c.no)).toEqual(Array.from({ length: 50 }, (_, i) => i + 1));
   for (const c of patternChapters) for (const p of c.patterns) {
     expect(p.contoh.length, p.id).toBe(5);
     for (const key of ['rumus', 'arti', 'fungsi', 'jelas', 'catat']) expect(p[key], `${p.id} ${key}`).toBeTruthy();
@@ -64,7 +64,7 @@ test('kalimat tidak diakhiri titik', () => {
   expect(texts.filter(t => /。|[^.\s]\.(?=\s|$|[)”"」])/.test(t))).toEqual([]);
 });
 
-test('semua pola Bab 1-25 punya pelajaran', () => {
+test('semua pola Bab 1-50 punya pelajaran', () => {
   expect(lessons.map(l => l.number)).toEqual(patternChapters.map(c => c.no));
   expect(all.map(p => p.id)).toEqual(patternChapters.flatMap(c => c.patterns).map(p => p.id));
 });

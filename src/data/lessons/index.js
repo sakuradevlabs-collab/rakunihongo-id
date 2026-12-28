@@ -8,12 +8,18 @@ import l4 from './latihan-11-13.txt?raw';
 import l5 from './latihan-14-17.txt?raw';
 import l6 from './latihan-18-21.txt?raw';
 import l7 from './latihan-22-25.txt?raw';
+import l8 from './latihan-26-29.txt?raw';
+import l9 from './latihan-30-33.txt?raw';
+import l10 from './latihan-34-37.txt?raw';
+import l11 from './latihan-38-41.txt?raw';
+import l12 from './latihan-42-45.txt?raw';
+import l13 from './latihan-46-50.txt?raw';
 import { parseLatihan } from './parseLatihan.js';
 import { patternById, patternChapters } from '../patterns/index.js';
 import { conversations } from '../conversations/index.js';
 import { wordByRef } from '../vocabulary.js';
 
-const written = Object.fromEntries([...bab1.patterns, ...[l1, l2, l3, l4, l5, l6, l7].flatMap(parseLatihan)].map(p => [p.id, p]));
+const written = Object.fromEntries([...bab1.patterns, ...[l1, l2, l3, l4, l5, l6, l7, l8, l9, l10, l11, l12, l13].flatMap(parseLatihan)].map(p => [p.id, p]));
 
 const assemble = ({ id }) => {
   const p = written[id];
