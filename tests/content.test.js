@@ -1,4 +1,5 @@
 import { expect, test } from 'vitest';
+import { conversations } from '../src/data/conversations/index.js';
 import { exerciseById, lessons } from '../src/data/lessons/index.js';
 import { patternChapters } from '../src/data/patterns/index.js';
 import { searchPatterns } from '../src/data/patterns/parse.js';
@@ -18,7 +19,8 @@ test('setiap pola pelajaran punya 5 contoh, 5 soal, 5 latihan susun, dan kosakat
 });
 
 test('setiap soal punya pembahasan, pilihan berbeda, dan id unik', () => {
-  expect(Object.keys(exerciseById)).toHaveLength(all.length * 10);
+  const ids = [...all.flatMap(p => [...p.quiz, ...p.arrange]), ...conversations.flatMap(c => c.quiz)].map(x => x.id);
+  expect(Object.keys(exerciseById)).toHaveLength(ids.length);
   for (const { item, type } of Object.values(exerciseById)) {
     expect(item.why, item.id).toBeTruthy();
     if (type === 'quiz') expect(new Set(item.options).size, item.id).toBe(3);

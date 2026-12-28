@@ -1,7 +1,7 @@
 // Bentuk data progres satu pelajar. Tidak tahu di mana data disimpan.
 import { STAGES } from './schedule.js';
 
-export const freshProgress = () => ({ v: 1, patterns: {}, exercises: {}, cards: {}, days: {} });
+export const freshProgress = () => ({ v: 1, patterns: {}, exercises: {}, cards: {}, kana: {}, days: {} });
 
 const isObject = x => x !== null && typeof x === 'object' && !Array.isArray(x);
 const pick = (source, valid) => Object.fromEntries(Object.entries(isObject(source) ? source : {}).filter(([, x]) => valid(x)));
@@ -16,6 +16,7 @@ export function parseProgress(data) {
     patterns: pick(data.patterns, x => isObject(x) && STEPS.includes(x.step) && typeof x.done === 'boolean'),
     exercises: pick(data.exercises, isRecord),
     cards: pick(data.cards, isRecord),
+    kana: pick(data.kana, isRecord),
     days: pick(data.days, x => Number.isInteger(x) && x > 0),
   };
 }

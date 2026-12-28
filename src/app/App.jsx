@@ -5,6 +5,8 @@ import { Icon } from '../components/Icon.jsx';
 import { HomePage } from '../pages/HomePage.jsx';
 import { LessonListPage } from '../pages/LessonListPage.jsx';
 import { ChapterPage } from '../pages/ChapterPage.jsx';
+import { KanaPage } from '../pages/KanaPage.jsx';
+import { ConversationPage } from '../pages/ConversationPage.jsx';
 import { LessonPage } from '../pages/LessonPage.jsx';
 import { PatternsPage } from '../pages/PatternsPage.jsx';
 import { CardsPage } from '../pages/CardsPage.jsx';
@@ -63,6 +65,8 @@ export function App() {
         <Routes>
           <Route index element={<HomePage />} />
           <Route path="pelajaran" element={<LessonListPage />} />
+          <Route path="pelajaran/kana/:script" element={<KanaPage />} />
+          <Route path="pelajaran/percakapan/:slug" element={<ConversationPage />} />
           <Route path="pelajaran/:bab" element={<ChapterPage />} />
           <Route path="pelajaran/:bab/:patternId" element={<LessonPage />} />
           <Route path="pola/:bab?" element={<PatternsPage />} />

@@ -1,5 +1,6 @@
 import { bab1 } from './bab1.js';
 import { patternById } from '../patterns/index.js';
+import { conversations } from '../conversations/index.js';
 import { wordByKana } from '../vocabulary.js';
 
 const assemble = chapter => ({
@@ -21,3 +22,5 @@ for (const lesson of lessons) for (const pattern of lesson.patterns) {
   for (const item of pattern.quiz) exerciseById[item.id] = { item, type: 'quiz', pattern };
   for (const item of pattern.arrange) exerciseById[item.id] = { item, type: 'arrange', pattern };
 }
+// Soal percakapan ikut masuk ulangan.
+for (const c of conversations) for (const item of c.quiz) exerciseById[item.id] = { item, type: 'quiz', pattern: { mark: [], vocab: c.vocab } };

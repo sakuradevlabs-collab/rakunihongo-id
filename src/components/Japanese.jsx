@@ -20,7 +20,7 @@ export function KanaCells({ text, as: Tag = 'p', ...rest }) {
   return (
     <Tag className="cells" lang="ja" {...rest}>
       <span className="sr-only">{text}</span>
-      {[...text].map((c, i) => <span key={i} aria-hidden="true">{c}</span>)}
+      {text.split(' ').map((word, w) => <span key={w} className="cell-word" aria-hidden="true">{[...word].map((c, i) => <span key={i}>{c}</span>)}</span>)}
     </Tag>
   );
 }

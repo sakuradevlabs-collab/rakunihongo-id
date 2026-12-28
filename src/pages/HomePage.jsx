@@ -2,6 +2,7 @@ import { Link } from 'react-router';
 import { useProgress } from '../app/ProgressProvider.jsx';
 import { KanaCells } from '../components/Japanese.jsx';
 import { lessonPatternById, lessonPatternIds, lessons } from '../data/lessons/index.js';
+import { kanaById } from '../data/kana.js';
 import { patternChapters } from '../data/patterns/index.js';
 import { vocabulary } from '../data/vocabulary.js';
 import { nextPattern, patternStatus } from '../domain/progress.js';
@@ -14,6 +15,8 @@ export function HomePage() {
   const started = lessonPatternIds.some(id => patternStatus(progress, id) !== 'baru');
   const dueCount = due(progress.exercises, Date.now()).length;
   const known = Object.keys(progress.cards).length;
+  const kanaKnown = Object.keys(progress.kana).length;
+  const kanaDue = due(progress.kana, Date.now()).length;
 
   return (
     <>
@@ -29,10 +32,12 @@ export function HomePage() {
         <div className="actions">
           {next ? <Link className="btn primary" to={`/pelajaran/${lesson.number}/${next}`}>{started ? 'Lanjutkan belajar' : 'Mulai Bab 1'}</Link>
             : <Link className="btn primary" to="/ulangan">Buka ulangan</Link>}
+          {!started && <Link className="btn" to="/pelajaran/kana/hiragana">Belajar hiragana dulu</Link>}
           {started && pattern && <span className="muted">Berikutnya: {pattern.arti}</span>}
         </div>
       </section>
       <ul className="tasks">
+        <li><Link to="/pelajaran/kana/hiragana"><strong>Membaca kana</strong><span>{kanaDue ? `${kanaDue} bunyi perlu diulang` : `${kanaKnown} dari ${Object.keys(kanaById).length} bunyi pernah dilatih`}</span></Link></li>
         <li><Link to="/ulangan"><strong>Ulangan</strong><span>{dueCount ? `${dueCount} soal menunggu diulang` : 'Belum ada soal yang perlu diulang'}</span></Link></li>
         <li><Link to="/kartu"><strong>Kartu Hafalan</strong><span>{known} dari {vocabulary.length} kata pernah dilatih</span></Link></li>
         <li><Link to="/pola"><strong>Pola Kalimat</strong><span>{patternChapters.length} bab untuk dibaca dan dicari</span></Link></li>

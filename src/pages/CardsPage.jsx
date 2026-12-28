@@ -11,14 +11,17 @@ import { answer, due } from '../domain/schedule.js';
 
 export function CardsPage() {
   const { progress, update } = useProgress();
+  const [source, setSource] = useState('1');
   const [deck, setDeck] = useState('semua');
   const [side, setSide] = useState('kana');
   const [round, setRound] = useState(null);
 
+  const words = vocabulary.filter(w => String(w.bab) === source);
+  const inSource = id => wordById[id] && String(wordById[id].bab) === source;
   const decks = {
-    semua: { label: 'Semua kata', ids: vocabulary.map(w => w.id) },
-    baru: { label: 'Belum dilatih', ids: vocabulary.filter(w => !progress.cards[w.id]).map(w => w.id) },
-    ulang: { label: 'Perlu diulang', ids: due(progress.cards, Date.now()).filter(id => wordById[id]) },
+    semua: { label: 'Semua kata', ids: words.map(w => w.id) },
+    baru: { label: 'Belum dilatih', ids: words.filter(w => !progress.cards[w.id]).map(w => w.id) },
+    ulang: { label: 'Perlu diulang', ids: due(progress.cards, Date.now()).filter(inSource) },
   };
   const { ids } = decks[deck];
 
@@ -46,6 +49,7 @@ export function CardsPage() {
       <h1 tabIndex="-1">Kartu Hafalan</h1>
       {round && <p className="success" role="status">Latihan selesai. {firstTryCorrect(round)} dari {Object.keys(round.first).length} kata langsung diingat.</p>}
       <form className="section" onSubmit={e => { e.preventDefault(); setRound(startRound(shuffle(ids))); }}>
+        <Choices legend="Kumpulan kata" name="source" value={source} onChange={setSource} options={[['1', 'Bab 1'], ['0', 'Kata latihan kana']]} />
         <Choices legend="Pilih kartu" name="deck" value={deck} onChange={setDeck} options={Object.entries(decks).map(([k, d]) => [k, `${d.label} (${d.ids.length})`])} />
         <Choices legend="Yang ditampilkan dulu" name="side" value={side} onChange={setSide} options={[['kana', 'Kata Jepang'], ['arti', 'Arti Indonesia']]} />
         {ids.length === 0 && <p>{deck === 'baru' ? 'Semua kata sudah pernah dilatih.' : 'Tidak ada kata yang perlu diulang sekarang.'}</p>}
@@ -83,7 +87,7 @@ function Card({ word, side, left, onRate }) {
       <p className="small muted">Sisa {left} kartu.</p>
       <div className="flash">
         {side === 'kana' ? kana : arti}
-        {open && <div className="flash-back">{side === 'kana' ? arti : kana}<p className="muted">{word.jenis}, Bab {word.bab}</p></div>}
+        {open && <div className="flash-back">{side === 'kana' ? arti : kana}<p className="muted">{word.jenis}, {word.bab ? `Bab ${word.bab}` : 'latihan kana'}</p></div>}
       </div>
       {speak && (open || side === 'kana') && (
         <button type="button" className="btn fit" onClick={() => speak(word.kana)}><Icon name="sound" /> Dengarkan suara perangkat</button>
