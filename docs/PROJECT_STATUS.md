@@ -10,6 +10,7 @@ Diperbarui 28 Desember 2026.
 | Percakapan Perkenalan, 8 ucapan, 5 soal, simulasi | SEBAGIAN | PERLU_CEK oleh guru. Belum ada rekaman suara |
 | Pola Kalimat Bab 1–25 | SEBAGIAN | PERLU_CEK oleh guru |
 | Kosakata Bab 1–50 dengan kartu hafalan per bab dan pencarian | SEBAGIAN | Kata per bab mengikuti PDF daftar kata yang diberikan pemilik proyek, artinya ditulis sendiri, PERLU_CEK. Sebelum situs dibuka untuk umum, tanyakan izin 3A Corporation untuk memuat daftar kata selengkap ini. Belum ada foto. Suara memakai suara Jepang bawaan perangkat |
+| Karakter chibi sakura di beranda, halaman daftar, dan halaman selesai | SEBAGIAN | Gambar dari pemilik proyek. Asal dan hak pakainya PERLU_CEK sebelum situs dibuka untuk umum |
 | Latar Gunung Fuji, danau, dan sakura dengan gaya tanah liat, siang dan malam | SELESAI | Gambar asli buatan sendiri. Awan, kelopak, dan kedalaman mati bila perangkat meminta gerak dikurangi. Kartu kosakata bisa digeser. Lihat DESIGN_REFERENCES.md |
 | Terbit di GitHub Pages | TERTUNDA | Menunggu repository. Alurnya sudah ada di `.github/workflows/deploy.yml`, BELUM DIUJI |
 | Bab 2 dan seterusnya | TERTUNDA | Setelah Bab 1 diperiksa guru dan dicoba pemula |

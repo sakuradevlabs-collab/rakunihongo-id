@@ -154,6 +154,25 @@ main p { max-width: 68ch; }
 .block:nth-child(3n) { background: var(--primary-soft); color: var(--on-primary-soft); }
 .block small { position: absolute; bottom: -1.9em; padding: 2px 10px; border-radius: 99px; background: var(--surface); color: var(--accent-text); font: 600 0.875rem/1.5 var(--font-latin); box-shadow: var(--clay-raised); opacity: 0; transform: translateY(-6px); transition: opacity 0.15s ease, transform 0.2s var(--ease-out); }
 .block small.on { opacity: 1; transform: none; }
+/* karakter penghias */
+.chibi { display: block; width: max-content; justify-self: start; transform-origin: 50% 100%; -webkit-tap-highlight-color: transparent; }
+.chibi img { display: block; height: var(--chibi, 150px); width: auto; user-select: none; -webkit-user-select: none; filter: drop-shadow(0 6px 5px rgba(34, 30, 60, 0.28)); }
+[data-theme="dark"] .chibi img { filter: brightness(0.92) drop-shadow(0 0 1.5px rgba(255, 214, 226, 0.9)) drop-shadow(0 0 7px rgba(255, 190, 210, 0.28)); } /* rambut hitam tetap terlihat di malam hari */
+.summary .chibi { justify-self: center; }
+.pair { display: flex; align-items: flex-end; gap: 6px; }
+.hero-foot { position: relative; }
+.hero-foot .pair { --chibi: clamp(104px, 17vh, 150px); position: absolute; right: 14px; bottom: calc(100% - 7px); }
+.sheet { position: relative; }
+.perch { --chibi: min(112px, 12vh); position: absolute; right: clamp(16px, 5vw, 56px); bottom: calc(100% - 6px); }
+@media (max-width: 1099px) { .hero { row-gap: calc(clamp(104px, 17vh, 150px) + 12px); } } /* ruang untuk karakter supaya tidak menutupi huruf */
+@media (min-width: 1100px) {
+  .hero-foot { display: flex; align-items: flex-end; gap: var(--space-6); }
+  .home .hero-foot .panel { flex: 0 1 560px; }
+  .hero-foot .pair { --chibi: clamp(180px, 32vh, 290px); position: static; margin-bottom: -30px; }
+  .perch { --chibi: min(150px, 15vh); }
+}
+@media print, (forced-colors: active) { .chibi { display: none; } }
+
 /* empat jalan belajar di beranda */
 .tasks { display: grid; gap: var(--space-4); }
 @media (min-width: 560px) { .tasks { grid-template-columns: 1fr 1fr; } }

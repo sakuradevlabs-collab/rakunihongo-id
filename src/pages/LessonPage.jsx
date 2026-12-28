@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { Link, useParams } from 'react-router';
+import { Chibi } from '../components/Chibi.jsx';
 import { scrollToTop } from '../app/smoothScroll.js';
 import { useProgress } from '../app/ProgressProvider.jsx';
 import { Exercise } from '../components/Exercise.jsx';
@@ -84,6 +85,7 @@ function Summary({ lesson, score, next }) {
   return (
     <section className="section summary">
       {!next && <Stamp draw label={`Hanamaru: Bab ${lesson.number} selesai`} />}
+      {next && <Chibi pose="girl-front" />}
       <h2>{next ? 'Pola ini selesai' : `Bab ${lesson.number} selesai`}</h2>
       {score.paham !== undefined && <p>Pemahaman: {score.paham} dari 5 benar pada percobaan pertama</p>}
       {score.susun !== undefined && <p>Susun kalimat: {score.susun} dari 5 benar pada percobaan pertama</p>}

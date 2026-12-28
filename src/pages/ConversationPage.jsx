@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { Link, useParams } from 'react-router';
+import { Chibi } from '../components/Chibi.jsx';
 import { scrollToTop } from '../app/smoothScroll.js';
 import { useProgress } from '../app/ProgressProvider.jsx';
 import { Exercise } from '../components/Exercise.jsx';
@@ -67,6 +68,7 @@ function Conversation({ talk }) {
       {step === 'susun' && <Simulation key={role} talk={talk} role={role} onAnswer={count} onDone={good => { setScore({ ...score, [role]: good }); go('rangkum'); }} />}
       {step === 'rangkum' && (
         <section className="section summary">
+          <div className="pair"><Chibi pose="boy-front" /><Chibi pose="girl-front" delay={0.1} /></div>
           <h2>Percakapan selesai</h2>
           {score.paham !== undefined && <p>Pemahaman: {score.paham} dari {talk.quiz.length} benar pada percobaan pertama</p>}
           {score[role] !== undefined && <p>Simulasi sebagai {talk.roles[role]}: {score[role]} dari {talk.lines.filter(l => l.who === role).length} langsung tepat</p>}

@@ -3,6 +3,7 @@ import { animate, MotionConfig, useReducedMotion } from 'motion/react';
 import { Link, Navigate, NavLink, Route, Routes, useLocation } from 'react-router';
 import { useProgress } from './ProgressProvider.jsx';
 import { scrollToTop, startSmoothScroll } from './smoothScroll.js';
+import { Perch } from '../components/Chibi.jsx';
 import { Backdrop } from '../components/Backdrop.jsx';
 import { Icon } from '../components/Icon.jsx';
 import { HomePage } from '../pages/HomePage.jsx';
@@ -74,6 +75,7 @@ export function App() {
         </nav>
       </header>
       <main id="isi" tabIndex="-1" ref={main} className={home ? 'home' : 'sheet'}>
+        <Perch pathname={pathname} />
         {saveFailed && <p className="note" role="status">Browser ini tidak mengizinkan penyimpanan, jadi progres hilang saat halaman ditutup</p>}
         <Routes>
           <Route index element={<HomePage />} />

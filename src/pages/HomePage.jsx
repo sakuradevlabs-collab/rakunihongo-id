@@ -1,5 +1,6 @@
 import { Link } from 'react-router';
 import { useProgress } from '../app/ProgressProvider.jsx';
+import { Chibi } from '../components/Chibi.jsx';
 import { HeroKana } from '../components/HeroKana.jsx';
 import { lessonPatternById, lessonPatternIds, lessons } from '../data/lessons/index.js';
 import { kanaById } from '../data/kana.js';
@@ -25,6 +26,7 @@ export function HomePage() {
         <h1 tabIndex="-1" className="hero-title">
           <HeroKana text={lesson.title} />
         </h1>
+        <div className="hero-foot">
         <div className="panel">
         <p className="lead">
           <Lines text={!next ? 'Semua pelajaran yang tersedia sudah selesai\nJaga ingatanmu lewat ulangan dan kartu kosakata'
@@ -37,6 +39,8 @@ export function HomePage() {
           {!started && <Link className="btn" to="/pelajaran/kana/hiragana">Belajar hiragana dulu</Link>}
           {started && pattern && <span className="muted">Berikutnya: {pattern.arti.replaceAll('\n', ', ')}</span>}
         </div>
+        </div>
+        <div className="pair"><Chibi pose="boy-front" delay={0.15} /><Chibi pose="girl-front" delay={0.25} /></div>
         </div>
       </section>
       <ul className="tasks">
