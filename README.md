@@ -1,0 +1,30 @@
+# RAKUNIHONGO.ID
+
+Web belajar bahasa Jepang untuk pemula, dijelaskan dalam bahasa Indonesia. React + Vite, tanpa server dan tanpa login.
+
+```
+npm install
+npm run dev      # buka di komputer sendiri
+npm test         # periksa materi dan logika
+npm run build    # hasil siap terbit di dist/
+```
+
+## Isi folder
+
+| Folder | Isi |
+|---|---|
+| `src/data` | Materi: `lessons` (pelajaran lengkap), `patterns` (pola Bab 1–25), `vocabulary.js` (satu daftar kosakata) |
+| `src/domain` | Aturan belajar: ulangan berjarak, putaran soal, bentuk data progres |
+| `src/services/progress` | Tempat progres disimpan |
+| `src/pages`, `src/components` | Tampilan |
+
+## Menambah bab
+
+1. Salin bentuk `src/data/lessons/bab1.js`. Id pola harus sama dengan id di `patterns`, misalnya `b2p1`.
+2. Tambahkan kata baru ke `src/data/vocabulary.js`.
+3. Daftarkan bab di `src/data/lessons/index.js`.
+4. Jalankan `npm test`. Tes menolak jumlah contoh atau soal yang kurang, kanji atau romaji di contoh, dan susunan kata yang tidak cocok dengan jawabannya.
+
+## Menambah akun nanti
+
+Halaman tidak pernah menyentuh penyimpanan secara langsung. Semuanya lewat `progressRepository` di `src/services/progress/index.js`. Untuk akun, buat repository baru dengan `load`, `save`, dan `subscribe` yang sama, lalu pilih repository itu saat pengguna login. Setiap catatan menyimpan waktu perubahan (`at`), sehingga progres browser dan progres akun bisa digabung.

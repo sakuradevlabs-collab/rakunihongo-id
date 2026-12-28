@@ -1,0 +1,26 @@
+import { markParticles, tokenizeFormula } from '../domain/text.js';
+
+export const Ja = ({ as: Tag = 'span', children, ...rest }) => <Tag lang="ja" {...rest}>{children}</Tag>;
+
+export const Marked = ({ text, particles, ...rest }) => (
+  <Ja {...rest}>{markParticles(text, particles).map(([t, on], i) => on ? <mark key={i}>{t}</mark> : t)}</Ja>
+);
+
+// Rumus dengan keping berwarna: KB, KS, KK.
+export const Formula = ({ text }) => (
+  <Ja className="formula">
+    {tokenizeFormula(text).map((p, i) => p.kind
+      ? <span key={i} className={`piece ${p.kind}`}>{p.text}</span>
+      : p.text.split(/(?<=[／＋])/).map((s, j) => <span key={`${i}-${j}`}>{j > 0 && <wbr />}{s}</span>))}
+  </Ja>
+);
+
+// Kana dalam kotak kertas menulis. Kata tetap dibaca utuh oleh pembaca layar.
+export function KanaCells({ text, as: Tag = 'p', ...rest }) {
+  return (
+    <Tag className="cells" lang="ja" {...rest}>
+      <span className="sr-only">{text}</span>
+      {[...text].map((c, i) => <span key={i} aria-hidden="true">{c}</span>)}
+    </Tag>
+  );
+}

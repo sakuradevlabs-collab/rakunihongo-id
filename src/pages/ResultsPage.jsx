@@ -1,0 +1,53 @@
+import { Link } from 'react-router';
+import { useProgress } from '../app/ProgressProvider.jsx';
+import { lessons } from '../data/lessons/index.js';
+import { vocabulary } from '../data/vocabulary.js';
+import { dayKey, patternStatus } from '../domain/progress.js';
+
+const DAYS = 14;
+
+export function ResultsPage() {
+  const { progress } = useProgress();
+  const today = new Date();
+  const recent = Array.from({ length: DAYS }, (_, i) => {
+    const date = new Date(today.getFullYear(), today.getMonth(), today.getDate() - (DAYS - 1 - i));
+    return { date, count: progress.days[dayKey(date)] || 0 };
+  });
+  const max = Math.max(...recent.map(d => d.count), 1);
+  const total = Object.values(progress.days).reduce((a, b) => a + b, 0);
+
+  if (total === 0) return (
+    <>
+      <h1 tabIndex="-1">Hasil Belajar</h1>
+      <p>Belum ada catatan. Hasilmu muncul di sini setelah menjawab soal pertama atau berlatih kartu.</p>
+      <Link className="btn primary fit" to="/pelajaran">Buka pelajaran</Link>
+    </>
+  );
+  return (
+    <>
+      <h1 tabIndex="-1">Hasil Belajar</h1>
+      <section className="section">
+        <h2>Pelajaran dan kosakata</h2>
+        <dl className="vocab single">
+          {lessons.map(l => <div key={l.number}><dt>Bab {l.number}: {l.subtitle}</dt><dd>{l.patterns.filter(p => patternStatus(progress, p.id) === 'selesai').length} dari {l.patterns.length} pola selesai</dd></div>)}
+          <div><dt>Kartu hafalan</dt><dd>{Object.keys(progress.cards).length} dari {vocabulary.length} kata pernah dilatih</dd></div>
+          <div><dt>Hari belajar</dt><dd>{Object.keys(progress.days).length} hari</dd></div>
+        </dl>
+      </section>
+      <section className="section">
+        <h2>Jawaban dalam {DAYS} hari terakhir</h2>
+        <ol className="bars">
+          {recent.map(({ date, count }) => (
+            <li key={date.getTime()}>
+              <span className="sr-only">{date.toLocaleDateString('id-ID', { day: 'numeric', month: 'long' })}: {count} jawaban</span>
+              <span aria-hidden="true" className="bar-count">{count || ''}</span>
+              <span aria-hidden="true" className="bar" style={{ height: `${(count / max) * 120}px` }} />
+              <span aria-hidden="true" className="bar-day">{date.getDate()}</span>
+            </li>
+          ))}
+        </ol>
+        <p className="small muted">Jumlah soal dan kartu yang kamu jawab setiap hari, termasuk percobaan ulang.</p>
+      </section>
+    </>
+  );
+}

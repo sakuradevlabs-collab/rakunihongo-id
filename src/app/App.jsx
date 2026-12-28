@@ -1,0 +1,78 @@
+import { useEffect } from 'react';
+import { Link, NavLink, Route, Routes, useLocation } from 'react-router';
+import { useProgress } from './ProgressProvider.jsx';
+import { Icon } from '../components/Icon.jsx';
+import { HomePage } from '../pages/HomePage.jsx';
+import { LessonListPage } from '../pages/LessonListPage.jsx';
+import { ChapterPage } from '../pages/ChapterPage.jsx';
+import { LessonPage } from '../pages/LessonPage.jsx';
+import { PatternsPage } from '../pages/PatternsPage.jsx';
+import { CardsPage } from '../pages/CardsPage.jsx';
+import { ReviewPage } from '../pages/ReviewPage.jsx';
+import { ResultsPage } from '../pages/ResultsPage.jsx';
+import { SettingsPage } from '../pages/SettingsPage.jsx';
+import { NotFoundPage } from '../pages/NotFoundPage.jsx';
+
+const MENU = [
+  { to: '/', label: 'Beranda', jp: 'ホーム', icon: 'home', end: true },
+  { to: '/pelajaran', label: 'Pelajaran', jp: '学習教材', icon: 'book' },
+  { to: '/pola', label: 'Pola Kalimat', short: 'Pola', jp: '文型', icon: 'pattern' },
+  { to: '/kartu', label: 'Kartu Hafalan', short: 'Kartu', jp: '単語カード', icon: 'cards' },
+  { to: '/ulangan', label: 'Ulangan', jp: '復習', icon: 'repeat' },
+];
+const EXTRA = [
+  { to: '/hasil', label: 'Hasil Belajar', jp: '学習記録', icon: 'chart' },
+  { to: '/pengaturan', label: 'Pengaturan', jp: '設定', icon: 'settings' },
+];
+
+const Menu = ({ items, className }) => (
+  <ul className={`menu ${className}`}>
+    {items.map(m => (
+      <li key={m.to}>
+        <NavLink to={m.to} end={m.end} aria-label={m.label}>
+          <Icon name={m.icon} />
+          <span className="full">{m.label}<span className="menu-jp" lang="ja" aria-hidden="true">{m.jp}</span></span>
+          <span className="short">{m.short ?? m.label}</span>
+        </NavLink>
+      </li>
+    ))}
+  </ul>
+);
+
+export function App() {
+  const { pathname } = useLocation();
+  const { saveFailed } = useProgress();
+
+  useEffect(() => {
+    window.scrollTo(0, 0);
+    document.querySelector('main h1')?.focus({ preventScroll: true });
+  }, [pathname]);
+
+  return (
+    <div className="shell">
+      <a className="skip" href="#isi" onClick={e => { e.preventDefault(); document.getElementById('isi').focus(); }}>Langsung ke isi</a>
+      <header className="side">
+        <Link to="/" className="brand">RAKUNIHONGO.ID<span>IKKI SENSEI</span></Link>
+        <nav aria-label="Menu utama">
+          <Menu items={MENU} className="menu-main" />
+          <Menu items={EXTRA} className="menu-extra" />
+        </nav>
+      </header>
+      <main id="isi" tabIndex="-1">
+        {saveFailed && <p className="note" role="status">Browser ini tidak mengizinkan penyimpanan, jadi progres hilang saat halaman ditutup.</p>}
+        <Routes>
+          <Route index element={<HomePage />} />
+          <Route path="pelajaran" element={<LessonListPage />} />
+          <Route path="pelajaran/:bab" element={<ChapterPage />} />
+          <Route path="pelajaran/:bab/:patternId" element={<LessonPage />} />
+          <Route path="pola/:bab?" element={<PatternsPage />} />
+          <Route path="kartu" element={<CardsPage />} />
+          <Route path="ulangan" element={<ReviewPage />} />
+          <Route path="hasil" element={<ResultsPage />} />
+          <Route path="pengaturan" element={<SettingsPage />} />
+          <Route path="*" element={<NotFoundPage />} />
+        </Routes>
+      </main>
+    </div>
+  );
+}

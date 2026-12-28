@@ -1,0 +1,487 @@
+=== 9 | すきな もの | Kesukaan dan alasan
+## KB が すきです／きらいです
+arti: Suka / tidak suka KB.
+fungsi: Menyatakan kesukaan.
+jelas: Benda yang disukai ditandai が, bukan を.
+catat: すき dan きらい adalah KS-na. きらい bisa terdengar keras; lebih halus あまり すきじゃ ありません.
+- わたしは りょうりが すきです。|Saya suka memasak.
+- シティさんは スポーツが すきです。|Siti suka olahraga.
+- ブディさんは さかなが きらいです。|Budi tidak suka ikan.
+- どんな おんがくが すきですか。|Musik apa yang Anda suka?
+- わたしは なっとうが あまり すきじゃ ありません。|Saya tidak begitu suka natto.
+## KB が じょうずです／へたです
+arti: Pandai / tidak pandai dalam KB.
+fungsi: Menilai kemahiran.
+jelas: Kemampuan atau keterampilannya ditandai が.
+catat: Untuk diri sendiri hindari じょうず karena terkesan menyombong; pakai とくい.
+- たなかさんは うたが じょうずです。|Pak Tanaka pandai menyanyi.
+- デウィさんは りょうりが じょうずですね。|Dewi pintar memasak, ya.
+- わたしは ダンスが へたです。|Saya tidak pandai menari.
+- アンディさんは にほんごが じょうずです。|Andi pandai berbahasa Jepang.
+- わたしは えが あまり じょうずじゃ ありません。|Saya tidak begitu pandai menggambar.
+## KB が わかります
+arti: Mengerti KB.
+fungsi: Menyatakan pemahaman.
+jelas: Yang dimengerti ditandai が.
+catat: Tingkatnya bisa diperjelas: よく, だいたい, すこし, ぜんぜん (dengan negatif).
+- わたしは にほんごが すこし わかります。|Saya sedikit mengerti bahasa Jepang.
+- シティさんは えいごが よく わかります。|Siti sangat mengerti bahasa Inggris.
+- この かんじの よみかたが わかりません。|Saya tidak tahu cara baca huruf ini.
+- ひらがなは だいたい わかります。|Hiragana sebagian besar saya mengerti.
+- フランスごは ぜんぜん わかりません。|Saya sama sekali tidak mengerti bahasa Prancis.
+## KB が あります (punya／ada acara)
+arti: Punya KB / ada KB.
+fungsi: Menyatakan kepemilikan benda atau adanya acara dan urusan.
+jelas: Yang dimiliki ditandai が.
+catat: Untuk "punya anak atau saudara" dipakai います (Bab 11).
+- わたしは じてんしゃが あります。|Saya punya sepeda.
+- こまかい おかねが ありますか。|Apakah Anda punya uang receh?
+- きょうは ようじが あります。|Hari ini saya ada urusan.
+- あしたは やくそくが あります。|Besok saya ada janji.
+- らいしゅうは じかんが ありません。|Minggu depan saya tidak punya waktu.
+## Kalimat1 から、Kalimat2
+arti: Karena ..., (maka) ...
+fungsi: Memberi alasan.
+jelas: Alasan disebut dulu lalu diberi から.
+catat: Urutannya kebalikan dari "..., karena ..." dalam bahasa Indonesia.
+- じかんが ありませんから、タクシーで いきます。|Karena tidak ada waktu, saya naik taksi.
+- あついですから、まどを あけます。|Karena panas, saya membuka jendela.
+- あしたは やすみですから、おそく ねます。|Karena besok libur, saya tidur larut.
+- おかねが ありませんから、なにも かいません。|Karena tidak punya uang, saya tidak membeli apa pun.
+- ようじが ありますから、おさきに しつれいします。|Karena ada urusan, saya pamit duluan.
+## どうして KK-ますか／～から
+arti: Mengapa ...? Karena ...
+fungsi: Menanyakan dan menjawab alasan.
+jelas: Pertanyaan memakai どうして, jawabannya diakhiri から.
+catat: なぜ juga berarti mengapa, sedikit lebih kaku.
+- どうして にほんごを べんきょうしますか。|Mengapa Anda belajar bahasa Jepang?
+- にほんで はたらきたいですから。|Karena saya ingin bekerja di Jepang.
+- どうして はやく かえりますか。|Mengapa pulang cepat?
+- こどもの たんじょうびですから。|Karena anak saya berulang tahun.
+- どうして きのう やすみましたか。|Mengapa kemarin tidak masuk?
+## よく／すこし／あまり／ぜんぜん
+arti: Sering atau baik / sedikit / tidak begitu / sama sekali tidak.
+fungsi: Menyatakan tingkat.
+jelas: よく dan すこし untuk kalimat positif. あまり dan ぜんぜん diikuti bentuk negatif.
+catat: ぜんぜん dalam bahasa baku diikuti negatif.
+- よく わかります。|Saya mengerti dengan baik.
+- すこし あります。|Ada sedikit.
+- サッカーは あまり しません。|Saya jarang bermain sepak bola.
+- おさけは ぜんぜん のみません。|Saya sama sekali tidak minum minuman keras.
+- かたかなが すこし わかります。|Saya sedikit mengerti katakana.
+
+=== 10 | ここに あります | Keberadaan dan letak
+## KB(tempat) に KB が あります／います
+arti: Di tempat itu ada KB.
+fungsi: Memberitahukan keberadaan sesuatu.
+jelas: あります untuk benda mati dan tumbuhan, います untuk manusia dan hewan.
+catat: Tempatnya ditandai に, yang ada ditandai が.
+- つくえの うえに ほんが あります。|Di atas meja ada buku.
+- にわに ねこが います。|Di halaman ada kucing.
+- きょうしつに がくせいが います。|Di kelas ada murid.
+- こうえんに おおきい きが あります。|Di taman ada pohon besar.
+- あそこに だれが いますか。|Siapa yang ada di sana?
+## KB は KB(tempat) に あります／います
+arti: KB ada di tempat itu.
+fungsi: Menjelaskan letak sesuatu yang sudah dibicarakan.
+jelas: Benda atau orangnya menjadi topik dengan は.
+catat: Dapat dipendekkan menjadi KB は KB(tempat) です.
+- でんちは はこの なかに あります。|Baterainya ada di dalam kotak.
+- たなかさんは かいぎしつに います。|Pak Tanaka ada di ruang rapat.
+- ぎんこうは えきの まえに あります。|Bank ada di depan stasiun.
+- ねこは ベッドの したに います。|Kucingnya ada di bawah tempat tidur.
+- ゆうびんきょくは どこに ありますか。|Kantor pos ada di mana?
+## KB の うえ／した／まえ／うしろ／なか
+arti: Atas / bawah / depan / belakang / dalam KB.
+fungsi: Menunjukkan posisi relatif.
+jelas: Kata posisi adalah kata benda, jadi disambung dengan の.
+catat: Kata lain: みぎ (kanan), ひだり (kiri), そと (luar), となり (sebelah), ちかく (dekat).
+- いすの うえに かばんが あります。|Di atas kursi ada tas.
+- れいぞうこの なかに たまごが あります。|Di dalam kulkas ada telur.
+- ドアの うしろに こどもが います。|Di belakang pintu ada anak.
+- びょういんの となりに はなやが あります。|Di sebelah rumah sakit ada toko bunga.
+- えきの ちかくに コンビニが あります。|Di dekat stasiun ada minimarket.
+## KB1 や KB2（など）
+arti: KB1, KB2, dan lain-lain.
+fungsi: Menyebut beberapa contoh saja.
+jelas: や menandakan daftar belum lengkap, sering ditutup など.
+catat: Bila daftarnya lengkap, pakai と.
+- はこの なかに てがみや しゃしんが あります。|Di dalam kotak ada surat, foto, dan sebagainya.
+- つくえの うえに ペンや ノートなどが あります。|Di atas meja ada pulpen, buku catatan, dan lain-lain.
+- こうえんに おとこの こや おんなの こが います。|Di taman ada anak laki-laki, anak perempuan, dan lainnya.
+- かばんに さいふや かぎが あります。|Di tas ada dompet, kunci, dan lainnya.
+- みせで パンや たまごを かいました。|Di toko saya membeli roti, telur, dan sebagainya.
+## KB1 と KB2 の あいだ
+arti: Di antara KB1 dan KB2.
+fungsi: Menyebut posisi di tengah dua hal.
+jelas: あいだ berarti celah atau antara.
+catat: Urutan KB1 dan KB2 boleh ditukar.
+- ぎんこうと はなやの あいだに ほんやが あります。|Di antara bank dan toko bunga ada toko buku.
+- テレビと ほんだなの あいだに いすが あります。|Di antara TV dan rak buku ada kursi.
+- えきと がっこうの あいだに こうえんが あります。|Di antara stasiun dan sekolah ada taman.
+- アンディさんと ブディさんの あいだに シティさんが います。|Siti berada di antara Andi dan Budi.
+- はると あきの あいだは なつです。|Di antara musim semi dan gugur ada musim panas.
+
+=== 11 | いくつ ありますか | Jumlah dan lamanya
+## KB を ひとつ／ふたつ KK
+arti: Melakukan KK terhadap sekian buah KB.
+fungsi: Menyebut jumlah benda.
+jelas: Kata bilangan diletakkan setelah partikel dan sebelum kata kerja.
+catat: ひとつ sampai とお dipakai untuk benda umum. Tanyakan dengan いくつ.
+- りんごを よっつ かいました。|Saya membeli empat apel.
+- たまごが ふたつ あります。|Ada dua telur.
+- いすが いつつ あります。|Ada lima kursi.
+- コーヒーを ひとつ ください。|Minta kopinya satu.
+- みかんは いくつ ありますか。|Jeruknya ada berapa?
+## ～にん／～だい／～まい／～かい
+arti: ... orang / unit / lembar / kali.
+fungsi: Menghitung dengan satuan yang sesuai jenisnya.
+jelas: にん untuk orang, だい untuk mesin dan kendaraan, まい untuk benda tipis, かい untuk frekuensi.
+catat: Bacaan khusus: ひとり (1 orang), ふたり (2 orang), いっかい (1 kali).
+- かぞくは よにんです。|Keluarga saya empat orang.
+- くるまが にだい あります。|Ada dua mobil.
+- きってを ごまい ください。|Minta perangko lima lembar.
+- この えいがを さんかい みました。|Saya sudah menonton film ini tiga kali.
+- こどもが ふたり います。|Saya punya dua anak.
+## KB(rentang waktu) に ～かい KK
+arti: Sekian kali dalam KB.
+fungsi: Menyatakan frekuensi.
+jelas: Rentang waktu diberi に, lalu jumlah kali.
+catat: かい bisa dikombinasikan dengan いちにち, いっしゅうかん, いっかげつ.
+- いっしゅうかんに にかい テニスを します。|Saya bermain tenis dua kali seminggu.
+- いちにちに さんかい ごはんを たべます。|Saya makan tiga kali sehari.
+- いっかげつに いっかい えいがを みます。|Saya menonton film sebulan sekali.
+- いちねんに いっかい インドネシアへ かえります。|Saya pulang ke Indonesia setahun sekali.
+- いっしゅうかんに なんかい べんきょうしますか。|Berapa kali seminggu Anda belajar?
+## ～じかん／～しゅうかん／～かげつ／～ねん
+arti: Selama sekian jam / minggu / bulan / tahun.
+fungsi: Menyatakan lamanya suatu kegiatan.
+jelas: Lama waktu diletakkan sebelum kata kerja tanpa に.
+catat: かん pada じかん dan しゅうかん menandai rentang. Tanyakan dengan どのくらい.
+- まいにち はちじかん はたらきます。|Saya bekerja delapan jam setiap hari.
+- にしゅうかん やすみます。|Saya libur dua minggu.
+- さんかげつ にほんごを べんきょうしました。|Saya belajar bahasa Jepang tiga bulan.
+- にねん おおさかに いました。|Saya tinggal dua tahun di Osaka.
+- どのくらい かかりますか。|Butuh waktu berapa lama?
+## KB だけ
+arti: Hanya KB.
+fungsi: Membatasi jumlah atau pilihan.
+jelas: だけ diletakkan setelah kata benda atau bilangan.
+catat: Bentuk kalimatnya tetap positif.
+- やすみは にちようびだけです。|Liburnya hanya hari Minggu.
+- ごひゃくえんだけ あります。|Saya hanya punya 500 yen.
+- ひとつだけ ください。|Minta satu saja.
+- クラスで おとこの がくせいは ひとりだけです。|Di kelas, murid laki-lakinya hanya satu.
+- ひらがなだけ わかります。|Saya hanya mengerti hiragana.
+## KB1 から KB2 まで ～ かかります
+arti: Dari KB1 ke KB2 memakan waktu atau biaya sekian.
+fungsi: Menyebut lama perjalanan atau ongkos.
+jelas: かかります dipakai untuk waktu dan uang yang diperlukan.
+catat: Tambahkan ぐらい untuk perkiraan.
+- うちから かいしゃまで さんじゅっぷん かかります。|Dari rumah ke kantor butuh 30 menit.
+- とうきょうから おおさかまで しんかんせんで さんじかん かかります。|Tokyo ke Osaka naik Shinkansen butuh tiga jam.
+- えきから がっこうまで あるいて じゅっぷん かかります。|Dari stasiun ke sekolah jalan kaki sepuluh menit.
+- インドネシアまで ふなびんで にかげつ かかります。|Kirim lewat laut ke Indonesia butuh dua bulan.
+- くうこうまで バスで にせんえんぐらい かかります。|Ke bandara naik bus ongkosnya sekitar 2.000 yen.
+
+=== 12 | どちらが すきですか | Masa lampau dan perbandingan
+## KB／KS-na でした、じゃ ありませんでした
+arti: Dulu atau tadi KB/KS / bukan atau tidak.
+fungsi: Menyatakan keadaan lampau untuk kata benda dan KS-na.
+jelas: です menjadi でした. じゃ ありません menjadi じゃ ありませんでした.
+catat: Jangan menambahkan でした pada KS-i.
+- きのうは あめでした。|Kemarin hujan.
+- おまつりは にぎやかでした。|Festivalnya meriah.
+- せんしゅうは ひまじゃ ありませんでした。|Minggu lalu saya tidak senggang.
+- しけんは かんたんでしたか。|Apakah ujiannya mudah?
+- おとといは やすみじゃ ありませんでした。|Kemarin lusa bukan hari libur.
+## KS-i~かったです／KS-i~くなかったです
+arti: Dulu atau tadi KS / tidak KS.
+fungsi: Menyatakan sifat di masa lampau untuk KS-i.
+jelas: Buang い, tambahkan かったです atau くなかったです.
+catat: いい menjadi よかったです.
+- きのうは さむかったです。|Kemarin dingin.
+- りょこうは たのしかったです。|Perjalanannya menyenangkan.
+- えいがは おもしろくなかったです。|Filmnya tidak menarik.
+- パーティーは とても よかったです。|Pestanya sangat bagus.
+- しゅくだいは あまり むずかしくなかったです。|PR-nya tidak begitu sulit.
+## KB1 は KB2 より KS です
+arti: KB1 lebih KS daripada KB2.
+fungsi: Membandingkan dua hal.
+jelas: より menandai pembanding.
+catat: Kata sifatnya tidak berubah bentuk.
+- ひこうきは でんしゃより はやいです。|Pesawat lebih cepat daripada kereta.
+- とうきょうは バンドンより おおきいです。|Tokyo lebih besar daripada Bandung.
+- ことしの ふゆは きょねんより さむいです。|Musim dingin tahun ini lebih dingin daripada tahun lalu.
+- この かばんは あの かばんより べんりです。|Tas ini lebih praktis daripada tas itu.
+- わたしは にくより さかなが すきです。|Saya lebih suka ikan daripada daging.
+## KB1 と KB2 と どちらが KS ですか
+arti: Antara KB1 dan KB2, mana yang lebih KS?
+fungsi: Meminta memilih satu dari dua.
+jelas: どちら dipakai untuk dua pilihan, apa pun jenisnya.
+catat: Jawabannya memakai のほうが (lihat pola berikut).
+- サッカーと やきゅうと どちらが おもしろいですか。|Sepak bola atau bisbol, mana yang lebih seru?
+- コーヒーと おちゃと どちらが いいですか。|Kopi atau teh, mau yang mana?
+- はると あきと どちらが すきですか。|Musim semi atau gugur, mana yang lebih Anda suka?
+- バスと でんしゃと どちらが べんりですか。|Bus atau kereta, mana yang lebih praktis?
+- にほんごと えいごと どちらが むずかしいですか。|Bahasa Jepang atau Inggris, mana yang lebih sulit?
+## KB の ほうが KS です
+arti: KB yang lebih KS.
+fungsi: Menjawab pertanyaan perbandingan.
+jelas: ほう berarti pihak atau sisi.
+catat: Kalau sama saja: どちらも KS です.
+- サッカーの ほうが おもしろいです。|Sepak bola lebih seru.
+- おちゃの ほうが いいです。|Saya pilih teh.
+- あきの ほうが すきです。|Saya lebih suka musim gugur.
+- でんしゃの ほうが べんりです。|Kereta lebih praktis.
+- どちらも おいしいです。|Dua-duanya enak.
+## KB(kelompok) の なかで KB が いちばん KS です
+arti: Di antara KB, yang paling KS adalah KB.
+fungsi: Menyatakan paling.
+jelas: の なかで menyebut ruang lingkup, いちばん berarti nomor satu.
+catat: Untuk pertanyaan pakai なに, だれ, どこ, いつ sesuai jenisnya.
+- スポーツの なかで サッカーが いちばん おもしろいです。|Di antara olahraga, sepak bola paling seru.
+- くだものの なかで なにが いちばん すきですか。|Di antara buah, apa yang paling Anda suka?
+- かぞくの なかで だれが いちばん せが たかいですか。|Di keluarga, siapa yang paling tinggi?
+- いちねんで いつが いちばん あついですか。|Dalam setahun, kapan yang paling panas?
+- にほんで ふじさんが いちばん たかいです。|Di Jepang, Gunung Fuji yang paling tinggi.
+
+=== 13 | ほしい もの | Keinginan dan tujuan
+## KB が ほしいです
+arti: Ingin punya KB.
+fungsi: Menyatakan keinginan terhadap benda.
+jelas: ほしい adalah KS-i, bendanya ditandai が.
+catat: Untuk keinginan orang lain jangan langsung memakai ほしいです.
+- わたしは あたらしい パソコンが ほしいです。|Saya ingin komputer baru.
+- いま なにが いちばん ほしいですか。|Sekarang apa yang paling Anda inginkan?
+- おおきい うちが ほしいです。|Saya ingin rumah besar.
+- もっと やすみが ほしいです。|Saya ingin lebih banyak libur.
+- いまは なにも ほしくないです。|Sekarang saya tidak ingin apa pun.
+## KK(ます)たいです
+arti: Ingin KK.
+fungsi: Menyatakan keinginan melakukan sesuatu.
+jelas: Ganti ます dengan たいです. Perubahannya seperti KS-i.
+catat: Objek boleh ditandai を atau が. Untuk menawarkan sesuatu, jangan pakai ～たいですか.
+- にほんへ いきたいです。|Saya ingin pergi ke Jepang.
+- すしが たべたいです。|Saya ingin makan sushi.
+- きょうは なにも したくないです。|Hari ini saya tidak ingin melakukan apa pun.
+- つめたい ものを のみたいです。|Saya ingin minum yang dingin.
+- なつやすみは なにを したいですか。|Liburan musim panas ingin melakukan apa?
+## KB(tempat) へ KK(ます) に いきます
+arti: Pergi ke tempat untuk KK.
+fungsi: Menyatakan tujuan bepergian.
+jelas: Buang ます, lalu tambahkan に いきます／きます／かえります.
+catat: Cocok untuk kata kerja gerak.
+- デパートへ くつを かいに いきます。|Saya pergi ke toserba untuk membeli sepatu.
+- こうべへ ふねを みに いきます。|Saya pergi ke Kobe untuk melihat kapal.
+- うちへ ひるごはんを たべに かえります。|Saya pulang untuk makan siang.
+- ともだちが あそびに きました。|Teman saya datang bermain.
+- としょかんへ ほんを かりに いきます。|Saya pergi ke perpustakaan untuk meminjam buku.
+## KB(kegiatan) に いきます
+arti: Pergi untuk KB.
+fungsi: Menyatakan tujuan berupa kata benda kegiatan.
+jelas: Kata benda kegiatan langsung diberi に tanpa します.
+catat: Contoh: かいもの, べんきょう, しょくじ, けんがく, りょこう.
+- スーパーへ かいものに いきます。|Saya ke pasar swalayan untuk berbelanja.
+- にほんへ べんきょうに きました。|Saya datang ke Jepang untuk belajar.
+- レストランへ しょくじに いきませんか。|Mau pergi makan ke restoran?
+- こうじょうへ けんがくに いきます。|Kami pergi meninjau pabrik.
+- きょうとへ りょこうに いきました。|Saya pergi berwisata ke Kyoto.
+## どこか／なにか
+arti: Ke suatu tempat / sesuatu.
+fungsi: Menyebut hal yang belum tentu.
+jelas: Kata tanya + か menjadi kata tak tentu.
+catat: Partikel へ dan を setelahnya sering dihilangkan.
+- ふゆやすみは どこか いきましたか。|Liburan musim dingin pergi ke suatu tempat?
+- のどが かわきましたから、なにか のみたいです。|Karena haus, saya ingin minum sesuatu.
+- おなかが すきました。なにか たべませんか。|Saya lapar. Mau makan sesuatu?
+- にちようびに どこかへ いきたいです。|Hari Minggu saya ingin pergi ke suatu tempat.
+- はこの なかに なにか ありますか。|Di dalam kotak ada sesuatu?
+
+=== 14 | まどを あけて ください | Meminta dan menawarkan
+## KK-て ください
+arti: Tolong KK.
+fungsi: Meminta, menyuruh dengan sopan, atau mempersilakan.
+jelas: Gunakan bentuk て lalu ください. Cara membentuk て bergantung kelompok kata kerja.
+catat: Untuk permintaan yang lebih halus tambahkan すみませんが.
+- ここに なまえを かいて ください。|Tolong tulis nama di sini.
+- すみませんが、まどを あけて ください。|Maaf, tolong buka jendelanya.
+- もう いちど いって ください。|Tolong katakan sekali lagi.
+- ちょっと まって ください。|Tolong tunggu sebentar.
+- どうぞ、すわって ください。|Silakan duduk.
+## KK-て います (sedang berlangsung)
+arti: Sedang KK.
+fungsi: Menyatakan tindakan yang sedang berlangsung.
+jelas: Bentuk て + います.
+catat: Arti lain (kebiasaan dan keadaan) dibahas di Bab 15.
+- ブディさんは いま でんわを かけています。|Budi sedang menelepon.
+- こどもが こうえんで あそんでいます。|Anak-anak sedang bermain di taman.
+- いま あめが ふっています。|Sekarang sedang hujan.
+- シティさんは ほんを よんでいます。|Siti sedang membaca buku.
+- いま なにを していますか。|Sekarang sedang apa?
+## KK(ます)ましょうか
+arti: Mau saya KK?
+fungsi: Menawarkan bantuan.
+jelas: ます menjadi ましょうか.
+catat: Terima: ええ、おねがいします. Tolak halus: いいえ、けっこうです.
+- てつだいましょうか。|Mau saya bantu?
+- かさを かしましょうか。|Mau saya pinjami payung?
+- にもつを もちましょうか。|Mau saya bawakan barangnya?
+- タクシーを よびましょうか。|Mau saya panggilkan taksi?
+- エアコンを つけましょうか。|Mau saya nyalakan AC?
+## Kelompok kata kerja ke KK-て
+arti: Cara mengubah KK-ます menjadi KK-て.
+fungsi: Dasar untuk banyak pola berikutnya.
+jelas: Kelompok 1: い・ち・り jadi って, み・び・に jadi んで, き jadi いて, ぎ jadi いで, し jadi して. Kelompok 2: cukup ganti ます dengan て. Kelompok 3: して, きて.
+catat: Pengecualian penting: いきます menjadi いって.
+- まいにち しんぶんを よんでいます。|Setiap hari saya membaca koran.|よみます → よんで
+- ともだちを まっています。|Saya sedang menunggu teman.|まちます → まって
+- はやく おきて ください。|Tolong cepat bangun.|おきます → おきて
+- ここへ きて ください。|Tolong datang ke sini.|きます → きて
+- いそいで ください。|Tolong cepat-cepat.|いそぎます → いそいで
+
+=== 15 | しても いいですか | Izin dan keadaan
+## KK-ても いいですか
+arti: Boleh saya KK?
+fungsi: Meminta atau memberi izin.
+jelas: Bentuk て + も いいです. Tambahkan か untuk bertanya.
+catat: Menolak halus: すみません、ちょっと… lebih enak daripada larangan langsung.
+- しゃしんを とっても いいですか。|Boleh saya memotret?
+- ここに すわっても いいですか。|Boleh saya duduk di sini?
+- この ペンを つかっても いいですか。|Boleh saya pakai pulpen ini?
+- ええ、いいですよ。かえっても いいです。|Ya, boleh. Anda boleh pulang.
+- でんわを かけても いいですか。|Boleh saya menelepon?
+## KK-ては いけません
+arti: Tidak boleh KK.
+fungsi: Menyatakan larangan.
+jelas: Bentuk て + は いけません.
+catat: Nadanya tegas, biasanya untuk aturan. Jangan dipakai kepada atasan.
+- ここで たばこを すっては いけません。|Tidak boleh merokok di sini.
+- びじゅつかんで しゃしんを とっては いけません。|Tidak boleh memotret di museum.
+- ここに くるまを とめては いけません。|Tidak boleh memarkir mobil di sini.
+- しけんちゅうに はなしては いけません。|Tidak boleh berbicara saat ujian.
+- きけんですから、はいっては いけません。|Berbahaya, jadi tidak boleh masuk.
+## KK-て います (keadaan hasil)
+arti: Dalam keadaan telah KK.
+fungsi: Menyatakan keadaan yang berlanjut.
+jelas: Sebagian kata kerja dengan ています menyatakan keadaan, bukan sedang berlangsung.
+catat: Contoh khas: けっこんしています, すんでいます, もっています, しっています.
+- わたしは けっこんしています。|Saya sudah menikah.
+- わたしは バンドンに すんでいます。|Saya tinggal di Bandung.
+- シティさんは くるまを もっています。|Siti punya mobil.
+- たなかさんの じゅうしょを しっていますか。|Anda tahu alamat Pak Tanaka?
+- いいえ、しりません。|Tidak, saya tidak tahu.
+## KK-て います (pekerjaan／kebiasaan)
+arti: Biasa KK / bekerja sebagai.
+fungsi: Menyatakan pekerjaan dan kegiatan rutin.
+jelas: Kegiatan yang berulang juga memakai ています.
+catat: Pertanyaan おしごとは なんですか sering dijawab dengan pola ini.
+- わたしは にほんごを おしえています。|Saya mengajar bahasa Jepang.
+- ブディさんは ぎんこうで はたらいています。|Budi bekerja di bank.
+- あねは だいがくで けいざいを べんきょうしています。|Kakak saya belajar ekonomi di universitas.
+- その かいしゃは くるまを つくっています。|Perusahaan itu memproduksi mobil.
+- コンビニで きってを うっています。|Minimarket menjual perangko.
+
+=== 16 | そして、どうしますか | Menyambung kalimat
+## KK1-て、KK2-て、KK3
+arti: KK1, lalu KK2, lalu KK3.
+fungsi: Menyebut kegiatan secara berurutan.
+jelas: Semua kata kerja kecuali yang terakhir berbentuk て.
+catat: Waktu (lampau atau bukan) ditentukan oleh kata kerja terakhir.
+- あさ おきて、かおを あらって、ごはんを たべます。|Saya bangun, mencuci muka, lalu makan.
+- こうべへ いって、えいがを みて、おちゃを のみました。|Saya ke Kobe, menonton film, lalu minum teh.
+- としょかんへ いって、ほんを かります。|Saya ke perpustakaan lalu meminjam buku.
+- シャワーを あびて、ねます。|Saya mandi lalu tidur.
+- でんしゃに のって、かいしゃへ いきます。|Saya naik kereta lalu ke kantor.
+## KK1-てから、KK2
+arti: Setelah KK1, baru KK2.
+fungsi: Menekankan urutan.
+jelas: Bentuk て + から.
+catat: Jangan tertukar dengan から yang berarti "karena".
+- しごとが おわってから、のみに いきます。|Setelah kerja selesai, saya pergi minum.
+- おかねを いれてから、ボタンを おして ください。|Setelah memasukkan uang, tekan tombol.
+- くにへ かえってから、ちちの かいしゃで はたらきます。|Setelah pulang, saya bekerja di perusahaan ayah.
+- てを あらってから、たべましょう。|Ayo makan setelah cuci tangan.
+- にほんへ きてから、にほんごを べんきょうしました。|Saya belajar bahasa Jepang setelah datang ke Jepang.
+## KS-i~くて／KS-na で／KB で
+arti: ... dan ...
+fungsi: Menggabungkan beberapa sifat atau keterangan.
+jelas: KS-i: い menjadi くて. KS-na dan KB: tambahkan で.
+catat: Sifat yang digabung sebaiknya searah (sama-sama baik atau sama-sama buruk).
+- この へやは ひろくて、あかるいです。|Kamar ini luas dan terang.
+- ブディさんは しんせつで、げんきです。|Budi baik hati dan bersemangat.
+- シティさんは がくせいで、はたちです。|Siti mahasiswa dan berumur 20 tahun.
+- その まちは しずかで、みどりが おおいです。|Kota itu tenang dan banyak pepohonan.
+- わかくて、きれいな ひとですね。|Orangnya muda dan cantik, ya.
+## KB1 は KB2 が KS です
+arti: KB1, KB2-nya KS.
+fungsi: Menggambarkan bagian dari sesuatu.
+jelas: は menandai topik besar, が menandai bagian yang dijelaskan.
+catat: Lazim untuk ciri tubuh atau tempat.
+- ぞうは はなが ながいです。|Gajah hidungnya panjang.
+- アンディさんは せが たかいです。|Andi badannya tinggi.
+- おおさかは たべものが おいしいです。|Osaka makanannya enak.
+- デウィさんは かみが ながいです。|Dewi rambutnya panjang.
+- バンドンは きこうが いいです。|Bandung iklimnya enak.
+## どうやって KK-ますか
+arti: Bagaimana cara KK?
+fungsi: Menanyakan cara atau rute.
+jelas: Jawabannya sering memakai rangkaian bentuk て.
+catat: Untuk alat saja cukup なんで.
+- どうやって かいしゃへ いきますか。|Bagaimana cara Anda ke kantor?
+- えきまで あるいて、ちかてつに のって、とうきょうえきで おります。|Jalan ke stasiun, naik kereta bawah tanah, turun di Stasiun Tokyo.
+- どうやって おかねを だしますか。|Bagaimana cara mengambil uang?
+- カードを いれて、ばんごうを おします。|Masukkan kartu lalu tekan nomornya.
+- どうやって この りょうりを つくりますか。|Bagaimana cara membuat masakan ini?
+
+=== 17 | むりを しないで ください | Larangan dan kewajiban
+## KK-ないで ください
+arti: Tolong jangan KK.
+fungsi: Melarang dengan sopan.
+jelas: Bentuk ない + で ください.
+catat: Kelompok 1: bunyi berakhiran i sebelum ます diganti bunyi a (かきます → かかない), khusus い menjadi わ (かいます → かわない). Kelompok 2: ます menjadi ない. Kelompok 3: しない, こない. あります menjadi ない.
+- ここで しゃしんを とらないで ください。|Tolong jangan memotret di sini.
+- わたしの ことは しんぱいしないで ください。|Jangan mengkhawatirkan saya.
+- その かみを すてないで ください。|Tolong jangan buang kertas itu.
+- おそく こないで ください。|Tolong jangan datang terlambat.
+- むりを しないで ください。|Jangan memaksakan diri.
+## KK-なければ なりません
+arti: Harus KK.
+fungsi: Menyatakan kewajiban.
+jelas: Bentuk ない: ganti い terakhir dengan ければ なりません.
+catat: Dalam percakapan sering menjadi ～なきゃ atau ～ないと.
+- くすりを のまなければ なりません。|Saya harus minum obat.
+- あした はやく おきなければ なりません。|Besok saya harus bangun pagi.
+- パスポートを みせなければ なりません。|Harus menunjukkan paspor.
+- にちようびも はたらかなければ なりません。|Hari Minggu pun harus bekerja.
+- レポートを ださなければ なりませんか。|Apakah harus menyerahkan laporan?
+## KK-なくても いいです
+arti: Tidak perlu KK.
+fungsi: Menyatakan tidak ada kewajiban.
+jelas: Bentuk ない: ganti い terakhir dengan くても いいです.
+catat: Ini jawaban "tidak" yang tepat untuk pertanyaan ～なければ なりませんか.
+- あしたは こなくても いいです。|Besok tidak usah datang.
+- くつを ぬがなくても いいです。|Tidak perlu melepas sepatu.
+- おかねを はらわなくても いいです。|Tidak perlu membayar.
+- なまえを かかなくても いいですか。|Apakah tidak perlu menulis nama?
+- いそがなくても いいです。|Tidak perlu terburu-buru.
+## KB は KK
+arti: Kalau soal KB, ... (objek dijadikan topik).
+fungsi: Menonjolkan objek sebagai pokok pembicaraan.
+jelas: Objek dipindah ke depan dan を diganti は.
+catat: Tidak semua partikel hilang: では, には, とは tetap digabung.
+- にもつは ここに おかないで ください。|Barang bawaan jangan ditaruh di sini.
+- レポートは きんようびに だして ください。|Laporannya serahkan hari Jumat.
+- しゅくだいは もう しました。|PR-nya sudah saya kerjakan.
+- ごはんは あとで たべます。|Nasinya saya makan nanti.
+- この くすりは よる のんで ください。|Obat yang ini diminum malam hari.
+## KB(batas waktu) までに KK
+arti: KK paling lambat KB.
+fungsi: Menyebut tenggat.
+jelas: までに menunjukkan batas akhir selesainya tindakan.
+catat: まで berarti terus sampai; までに berarti selesai sebelum batas.
+- かいぎは ごじまでに おわります。|Rapat selesai paling lambat pukul lima.
+- どようびまでに ほんを かえさなければ なりません。|Buku harus dikembalikan paling lambat Sabtu.
+- じゅうじまでに かえります。|Saya pulang sebelum pukul sepuluh.
+- げつようびまでに もうしこんで ください。|Tolong daftar paling lambat Senin.
+- なんじまでに いかなければ なりませんか。|Harus pergi paling lambat pukul berapa?
