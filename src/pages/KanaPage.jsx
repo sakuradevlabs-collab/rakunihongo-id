@@ -5,7 +5,7 @@ import { Ja, KanaCells } from '../components/Japanese.jsx';
 import { Vocab } from '../components/Vocab.jsx';
 import { useJapaneseVoice } from '../components/useJapaneseVoice.js';
 import { kanaById, kanaQuestion, scripts, speakable } from '../data/kana.js';
-import { wordByKana } from '../data/vocabulary.js';
+import { kanaWord } from '../data/kanaWords.js';
 import { countAnswer } from '../domain/progress.js';
 import { current, firstTryCorrect, isDone, isFirstTry, scramble, shuffle, startRound, submit } from '../domain/round.js';
 import { answer, due } from '../domain/schedule.js';
@@ -89,7 +89,7 @@ function Kana({ script }) {
         </ul>
         {speak && <p className="small muted">Tekan huruf untuk mendengar suara perangkat.</p>}
       </section>
-      {group.words.length > 0 && <section className="section"><h2>Kata untuk dibaca</h2><Vocab words={group.words.map(w => wordByKana[w])} /></section>}
+      {group.words.length > 0 && <section className="section"><h2>Kata untuk dibaca</h2><Vocab words={group.words.map(w => kanaWord[w])} /></section>}
       <button type="button" className="btn primary" onClick={() => begin(group.items)}>Latih kelompok ini</button>
       <p><Link to={`/pelajaran/kana/${other.id}`}>Buka {other.name}</Link></p>
     </div>

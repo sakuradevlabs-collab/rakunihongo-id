@@ -13,7 +13,7 @@ npm run build    # hasil siap terbit di dist/
 
 | Folder | Isi |
 |---|---|
-| `src/data` | Materi: `kana.js` (hiragana dan katakana), `conversations` (percakapan), `lessons` (pelajaran lengkap), `patterns` (pola Bab 1–25), `vocabulary.js` (satu daftar kosakata) |
+| `src/data` | Materi: `kana.js` (hiragana dan katakana), `conversations` (percakapan), `lessons` (pelajaran lengkap), `patterns` (pola Bab 1–25), `vocabulary.txt` (kosakata Bab 1–50, satu daftar untuk pelajaran dan kartu), `kanaWords.js` (kata latihan membaca kana) |
 | `src/domain` | Aturan belajar: ulangan berjarak, putaran soal, bentuk data progres |
 | `src/services/progress` | Tempat progres disimpan |
 | `src/pages`, `src/components` | Tampilan |
@@ -21,7 +21,7 @@ npm run build    # hasil siap terbit di dist/
 ## Menambah bab
 
 1. Salin bentuk `src/data/lessons/bab1.js`. Id pola harus sama dengan id di `patterns`, misalnya `b2p1`.
-2. Tambahkan kata baru ke `src/data/vocabulary.js`.
+2. Tambahkan kata baru ke `src/data/vocabulary.txt` di bawah babnya. Format dan kode jenis kata ada di `parseVocabulary.js`.
 3. Daftarkan bab di `src/data/lessons/index.js`.
 4. Jalankan `npm test`. Tes menolak jumlah contoh atau soal yang kurang, kanji atau romaji di contoh, dan susunan kata yang tidak cocok dengan jawabannya.
 

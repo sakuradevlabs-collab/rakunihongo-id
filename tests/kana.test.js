@@ -2,7 +2,7 @@ import { expect, test } from 'vitest';
 import { kanaById, kanaQuestion, scripts } from '../src/data/kana.js';
 import { conversations } from '../src/data/conversations/index.js';
 import { shuffle } from '../src/domain/round.js';
-import { vocabulary, wordByKana } from '../src/data/vocabulary.js';
+import { kanaWord, kanaWords } from '../src/data/kanaWords.js';
 
 const chars = s => s.match(/.[ゃゅょャュョァィェォ]?/g);
 
@@ -21,14 +21,14 @@ test('kata contoh terdaftar dan hanya memakai kana yang sudah dipelajari', () =>
     for (const g of s.groups) {
       g.items.forEach(i => known.add(i.id));
       for (const w of g.words) {
-        expect(wordByKana[w], w).toBeTruthy();
+        expect(kanaWord[w], w).toBeTruthy();
         if (g.id !== 'khusus') for (const c of chars(w)) expect(known.has(c), `${g.id} ${w} ${c}`).toBe(true);
       }
     }
   }
 });
 
-test('kosakata tidak ganda', () => expect(new Set(vocabulary.map(w => w.kana)).size).toBe(vocabulary.length));
+test('kata latihan kana tidak ganda', () => expect(new Set(kanaWords.map(w => w.kana)).size).toBe(kanaWords.length));
 
 test('setiap soal kana punya satu kunci dan pilihan yang berbeda', () => {
   for (const id of Object.keys(kanaById)) for (const mode of ['baca', 'pilih']) for (let k = 0; k < 5; k++) {

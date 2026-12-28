@@ -18,7 +18,7 @@ catat: Di では, huruf は juga dibaca わ. Dalam percakapan sering terdengar �
 - アンディさんは かいしゃいんじゃ ありません。|Andi bukan karyawan.
 - ラマさんは にほんじんじゃ ありません。|Rama bukan orang Jepang.
 - デウィさんは がくせいじゃ ありません。|Dewi bukan pelajar.
-- わたしは エンジニアでは ありません。|Saya bukan insinyur. (resmi)
+- わたしは けんきゅうしゃでは ありません。|Saya bukan peneliti. (resmi)
 ## KB1 は KB2 ですか
 arti: Apakah KB1 itu KB2?
 fungsi: Menanyakan kebenaran suatu keterangan.

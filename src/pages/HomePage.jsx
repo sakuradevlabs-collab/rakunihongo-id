@@ -4,7 +4,7 @@ import { KanaCells } from '../components/Japanese.jsx';
 import { lessonPatternById, lessonPatternIds, lessons } from '../data/lessons/index.js';
 import { kanaById } from '../data/kana.js';
 import { patternChapters } from '../data/patterns/index.js';
-import { vocabulary } from '../data/vocabulary.js';
+import { vocabulary, wordById } from '../data/vocabulary.js';
 import { nextPattern, patternStatus } from '../domain/progress.js';
 import { due } from '../domain/schedule.js';
 
@@ -14,7 +14,7 @@ export function HomePage() {
   const { pattern, lesson } = next ? lessonPatternById[next] : { lesson: lessons.at(-1) };
   const started = lessonPatternIds.some(id => patternStatus(progress, id) !== 'baru');
   const dueCount = due(progress.exercises, Date.now()).length;
-  const known = Object.keys(progress.cards).length;
+  const known = Object.keys(progress.cards).filter(id => wordById[id]).length;
   const kanaKnown = Object.keys(progress.kana).length;
   const kanaDue = due(progress.kana, Date.now()).length;
 
@@ -25,7 +25,7 @@ export function HomePage() {
           <KanaCells as="span" text={lesson.title} />
         </h1>
         <p className="lead">
-          {!next ? 'Semua pelajaran yang tersedia sudah selesai. Jaga ingatanmu lewat ulangan dan kartu hafalan.'
+          {!next ? 'Semua pelajaran yang tersedia sudah selesai. Jaga ingatanmu lewat ulangan dan kartu kosakata.'
             : started ? `Kamu sedang di Bab ${lesson.number}, ${lesson.subtitle.toLowerCase()}.`
             : 'Artinya “salam kenal”. Belajar bahasa Jepang dari nol, dijelaskan dalam bahasa Indonesia.'}
         </p>
@@ -39,7 +39,7 @@ export function HomePage() {
       <ul className="tasks">
         <li><Link to="/pelajaran/kana/hiragana"><strong>Membaca kana</strong><span>{kanaDue ? `${kanaDue} bunyi perlu diulang` : `${kanaKnown} dari ${Object.keys(kanaById).length} bunyi pernah dilatih`}</span></Link></li>
         <li><Link to="/ulangan"><strong>Ulangan</strong><span>{dueCount ? `${dueCount} soal menunggu diulang` : 'Belum ada soal yang perlu diulang'}</span></Link></li>
-        <li><Link to="/kartu"><strong>Kartu Hafalan</strong><span>{known} dari {vocabulary.length} kata pernah dilatih</span></Link></li>
+        <li><Link to="/kosakata"><strong>Kosakata</strong><span>{known} dari {vocabulary.length.toLocaleString('id-ID')} kata pernah dilatih</span></Link></li>
         <li><Link to="/pola"><strong>Pola Kalimat</strong><span>{patternChapters.length} bab untuk dibaca dan dicari</span></Link></li>
       </ul>
       <p className="note">Materi buatan sendiri dan belum diperiksa guru bahasa Jepang.</p>

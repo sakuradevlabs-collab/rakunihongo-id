@@ -1,5 +1,5 @@
 import { useEffect } from 'react';
-import { Link, NavLink, Route, Routes, useLocation } from 'react-router';
+import { Link, Navigate, NavLink, Route, Routes, useLocation } from 'react-router';
 import { useProgress } from './ProgressProvider.jsx';
 import { Icon } from '../components/Icon.jsx';
 import { HomePage } from '../pages/HomePage.jsx';
@@ -9,7 +9,7 @@ import { KanaPage } from '../pages/KanaPage.jsx';
 import { ConversationPage } from '../pages/ConversationPage.jsx';
 import { LessonPage } from '../pages/LessonPage.jsx';
 import { PatternsPage } from '../pages/PatternsPage.jsx';
-import { CardsPage } from '../pages/CardsPage.jsx';
+import { VocabularyPage } from '../pages/VocabularyPage.jsx';
 import { ReviewPage } from '../pages/ReviewPage.jsx';
 import { ResultsPage } from '../pages/ResultsPage.jsx';
 import { SettingsPage } from '../pages/SettingsPage.jsx';
@@ -19,7 +19,7 @@ const MENU = [
   { to: '/', label: 'Beranda', jp: 'ホーム', icon: 'home', end: true },
   { to: '/pelajaran', label: 'Pelajaran', jp: '学習教材', icon: 'book' },
   { to: '/pola', label: 'Pola Kalimat', short: 'Pola', jp: '文型', icon: 'pattern' },
-  { to: '/kartu', label: 'Kartu Hafalan', short: 'Kartu', jp: '単語カード', icon: 'cards' },
+  { to: '/kosakata', label: 'Kosakata', jp: '語彙', icon: 'cards' },
   { to: '/ulangan', label: 'Ulangan', jp: '復習', icon: 'repeat' },
 ];
 const EXTRA = [
@@ -70,7 +70,8 @@ export function App() {
           <Route path="pelajaran/:bab" element={<ChapterPage />} />
           <Route path="pelajaran/:bab/:patternId" element={<LessonPage />} />
           <Route path="pola/:bab?" element={<PatternsPage />} />
-          <Route path="kartu" element={<CardsPage />} />
+          <Route path="kosakata/:bab?" element={<VocabularyPage />} />
+          <Route path="kartu" element={<Navigate to="/kosakata" replace />} />
           <Route path="ulangan" element={<ReviewPage />} />
           <Route path="hasil" element={<ResultsPage />} />
           <Route path="pengaturan" element={<SettingsPage />} />

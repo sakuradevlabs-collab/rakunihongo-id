@@ -9,7 +9,7 @@ Diperbarui 28 Desember 2026.
 | Hiragana dan katakana, 222 bunyi dengan latihan | SEBAGIAN | PERLU_CEK oleh guru. Belum ada urutan goresan |
 | Percakapan Perkenalan, 8 ucapan, 5 soal, simulasi | SEBAGIAN | PERLU_CEK oleh guru. Belum ada rekaman suara |
 | Pola Kalimat Bab 1–25 | SEBAGIAN | PERLU_CEK oleh guru |
-| Kartu Hafalan, 24 kata Bab 1 dan 125 kata latihan kana | SEBAGIAN | Belum ada foto. Suara memakai suara Jepang bawaan perangkat, dan tombolnya hanya muncul bila tersedia |
+| Kosakata Bab 1–50 dengan kartu hafalan per bab dan pencarian | SEBAGIAN | Kata per bab mengikuti PDF daftar kata yang diberikan pemilik proyek, artinya ditulis sendiri, PERLU_CEK. Sebelum situs dibuka untuk umum, tanyakan izin 3A Corporation untuk memuat daftar kata selengkap ini. Belum ada foto. Suara memakai suara Jepang bawaan perangkat |
 | Terbit di GitHub Pages | TERTUNDA | Menunggu repository. Alurnya sudah ada di `.github/workflows/deploy.yml`, BELUM DIUJI |
 | Bab 2 dan seterusnya | TERTUNDA | Setelah Bab 1 diperiksa guru dan dicoba pemula |
 | Kanji, mendengar, permainan, ujian, kamus, catatan | TERTUNDA | Tidak ditampilkan di menu sampai berfungsi |

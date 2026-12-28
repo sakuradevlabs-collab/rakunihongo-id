@@ -34,7 +34,7 @@ export const perkenalan = {
     ['～から きました', 'Menyebut asal, misalnya negara atau kota. Untuk sekarang, hafalkan sebagai satu ungkapan.'],
     ['そうですか', 'Diucapkan dengan nada turun, artinya "oh, begitu". Dengan nada naik, terdengar seperti bertanya "benarkah?".'],
     ['どうぞ よろしく おねがいします', 'Penutup perkenalan yang sopan. Tidak ada padanan yang persis dalam bahasa Indonesia.'],
-    ['こちらこそ', 'Dipakai untuk membalas, artinya "saya juga" atau "justru saya".'],
+    ['こちらこそ よろしく おねがいします', 'こちらこそ dipakai untuk membalas, artinya "saya juga" atau "justru saya".'],
   ],
   quiz: [
     quiz('kp-c1', 'Dari mana asal Dewi?', '', 'id', ['Indonesia.', 'Jepang.', 'Tidak disebutkan.'], 'Dewi mengatakan インドネシアから きました.'),

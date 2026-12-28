@@ -38,6 +38,7 @@ export function ChapterPage() {
           );
         })}
       </ol>
+      <Link className="btn fit" to={`/kosakata/${bab}`}>Kosakata Bab {bab}</Link>
     </>
   );
 }

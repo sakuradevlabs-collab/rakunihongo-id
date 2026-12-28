@@ -1,0 +1,396 @@
+=== 1
+b: わたし=saya; あなた=kamu, Anda; あの ひと=orang itu; あの かた=beliau, orang itu (sopan); せんせい=guru (untuk orang lain); きょうし=pengajar (untuk menyebut pekerjaan); がくせい=pelajar, mahasiswa; かいしゃいん=karyawan; しゃいん=pegawai perusahaan tertentu; ぎんこういん=pegawai bank; いしゃ=dokter; けんきゅうしゃ=peneliti; だいがく=universitas; びょういん=rumah sakit; だれ=siapa; どなた=siapa (sopan); なんさい=umur berapa; おいくつ=umur berapa (sopan); アメリカ=Amerika Serikat; イギリス=Inggris; インド=India; インドネシア=Indonesia; かんこく=Korea Selatan; ちゅうごく=Tiongkok; ドイツ=Jerman; にほん=Jepang; フランス=Prancis
+l: ～さん=sapaan hormat untuk orang lain; ～ちゃん=sapaan akrab, biasanya untuk anak kecil; ～じん=orang dari negara ～; ～さい=～ tahun (umur)
+u: はい=ya; いいえ=bukan, tidak; はじめまして=salam kenal (saat pertama bertemu); ～から きました=datang dari ～; どうぞ よろしく おねがいします=salam penutup saat berkenalan; しつれいですが=maaf, boleh saya bertanya; おなまえは=siapa nama Anda
+=== 2
+b: これ=ini; それ=itu (dekat lawan bicara); あれ=itu (jauh dari keduanya); ほん=buku; じしょ=kamus; ざっし=majalah; しんぶん=koran; ノート=buku catatan; てちょう=buku agenda; めいし=kartu nama; カード=kartu; えんぴつ=pensil; ボールペン=pulpen; シャープペンシル=pensil mekanik; かぎ=kunci; とけい=jam; かさ=payung; かばん=tas; テレビ=televisi; ラジオ=radio; カメラ=kamera; コンピューター=komputer; くるま=mobil; つくえ=meja tulis; いす=kursi; チョコレート=cokelat; コーヒー=kopi; おみやげ=oleh-oleh; えいご=bahasa Inggris; にほんご=bahasa Jepang; なん=apa
+l: この ～=～ ini; その ～=～ itu (dekat lawan bicara); あの ～=～ itu (jauh dari keduanya); ～ご=bahasa ～
+u: そう=begitu; あのう=anu … (saat ragu-ragu); えっ=hah? (saat kaget); どうぞ=silakan; どうも ありがとう ございます=terima kasih banyak; そうですか=oh, begitu; ちがいます=bukan, itu keliru; あ=oh! (saat menyadari sesuatu); これから おせわに なります=mohon bantuannya mulai sekarang; こちらこそ よろしく おねがいします=saya juga, mohon bantuannya
+=== 3
+b: ここ=di sini; そこ=di situ; あそこ=di sana; どこ=di mana; こちら=di sini, sebelah sini (sopan); そちら=di situ, sebelah situ (sopan); あちら=di sana, sebelah sana (sopan); どちら=di mana, sebelah mana (sopan); きょうしつ=ruang kelas; しょくどう=kantin, ruang makan; じむしょ=kantor; かいぎしつ=ruang rapat; うけつけ=resepsionis; ロビー=lobi; へや=kamar, ruangan; おてあらい=kamar kecil; トイレ=toilet; かいだん=tangga; エレベーター=lift; エスカレーター=eskalator; じどうはんばいき=mesin penjual otomatis; でんわ=telepon; おくに=negara Anda (sopan); かいしゃ=perusahaan; うち=rumah; くつ=sepatu; ネクタイ=dasi; ワイン=minuman anggur; うりば=bagian penjualan di toko; ちか=bawah tanah; なんがい=lantai berapa; いくら=berapa harganya; ひゃく=seratus; せん=seribu; まん=sepuluh ribu; イタリア=Italia; スイス=Swiss; フランス=Prancis; ジャカルタ=Jakarta; バンコク=Bangkok; ベルリン=Berlin; おくじょう=atap datar gedung; レストラン=restoran; ゆうえんち=taman bermain; もよおしものかいじょう=ruang acara; めがね=kacamata; スポーツようひん=perlengkapan olahraga; りょこうようひん=perlengkapan perjalanan; こどもの ふく=pakaian anak; おもちゃ=mainan; ぶんぼうぐ=alat tulis; かぐ=perabot, mebel; しょっき=peralatan makan; でんかせいひん=barang elektronik; しんしふく=pakaian pria; ふじんふく=pakaian wanita; アクセサリー=aksesori; けしょうひん=kosmetik; しょくひん=bahan makanan
+l: ～かい=lantai ～; ～えん=～ yen
+u: すみません=maaf, permisi; どうも=terima kasih; いらっしゃいませ=selamat datang (di toko); みせて ください=tolong perlihatkan; じゃ=kalau begitu; ～を ください=saya minta ～
+=== 4
+1: はたらきます=bekerja; やすみます=beristirahat, libur; おわります=selesai
+2: おきます=bangun tidur; ねます=tidur
+3: べんきょうします=belajar
+b: デパート=toserba; ぎんこう=bank; ゆうびんきょく=kantor pos; としょかん=perpustakaan; びじゅつかん=museum seni; いま=sekarang; はん=setengah (jam); なんじ=jam berapa; なんぷん=berapa menit, menit ke berapa; ごぜん=pagi, sebelum pukul 12 siang; ごご=siang, sesudah pukul 12 siang; あさ=pagi; ひる=siang; ばん=malam; よる=malam; おととい=dua hari yang lalu; きのう=kemarin; きょう=hari ini; あした=besok; あさって=lusa; けさ=tadi pagi; こんばん=nanti malam, malam ini; やすみ=libur, istirahat; ひるやすみ=istirahat siang; しけん=ujian; かいぎ=rapat; えいが=film; まいあさ=setiap pagi; まいばん=setiap malam; まいにち=setiap hari; げつようび=hari Senin; かようび=hari Selasa; すいようび=hari Rabu; もくようび=hari Kamis; きんようび=hari Jumat; どようび=hari Sabtu; にちようび=hari Minggu; なんようび=hari apa; ばんごう=nomor; なんばん=nomor berapa; ニューヨーク=New York; ペキン=Beijing; ロサンゼルス=Los Angeles; ロンドン=London; けいさつしょ=kantor polisi; しょうぼうしょ=kantor pemadam kebakaran; じほう=layanan penunjuk waktu; てんきよほう=prakiraan cuaca; でんわばんごうあんない=layanan informasi nomor telepon
+l: ～じ=pukul ～; ～ふん／ぶん=～ menit; ～から=dari ～; ～まで=sampai ～; ～と ～=～ dan ～
+u: たいへんですね=wah, berat ya
+=== 5
+1: いきます=pergi; かえります=pulang
+3: きます=datang
+b: がっこう=sekolah; スーパー=supermarket; えき=stasiun; ひこうき=pesawat; ふね=kapal; でんしゃ=kereta listrik; ちかてつ=kereta bawah tanah; しんかんせん=kereta cepat Shinkansen; バス=bus; タクシー=taksi; じてんしゃ=sepeda; ひと=orang; ともだち=teman; かれ=dia (laki-laki), pacar laki-laki; かのじょ=dia (perempuan), pacar perempuan; かぞく=keluarga; ひとりで=sendirian; せんしゅう=minggu lalu; こんしゅう=minggu ini; らいしゅう=minggu depan; せんげつ=bulan lalu; こんげつ=bulan ini; らいげつ=bulan depan; きょねん=tahun lalu; ことし=tahun ini; らいねん=tahun depan; なんねん=tahun berapa, berapa tahun; なんがつ=bulan apa; ついたち=tanggal 1; ふつか=tanggal 2, dua hari; みっか=tanggal 3, tiga hari; よっか=tanggal 4, empat hari; いつか=tanggal 5, lima hari; むいか=tanggal 6, enam hari; なのか=tanggal 7, tujuh hari; ようか=tanggal 8, delapan hari; ここのか=tanggal 9, sembilan hari; とおか=tanggal 10, sepuluh hari; じゅうよっか=tanggal 14, empat belas hari; はつか=tanggal 20, dua puluh hari; にじゅうよっか=tanggal 24, dua puluh empat hari; なんにち=tanggal berapa, berapa hari; いつ=kapan; たんじょうび=hari ulang tahun; ふつう=kereta biasa, berhenti di semua stasiun; きゅうこう=kereta ekspres; とっきゅう=kereta ekspres khusus; しゅくさいじつ=hari libur nasional; がんじつ=hari pertama tahun baru; せいじんの ひ=Hari Kedewasaan; けんこくきねんの ひ=Hari Peringatan Berdirinya Negara; しゅんぶんの ひ=hari ekuinoks musim semi; しょうわの ひ=Hari Showa; けんぽうきねんび=Hari Peringatan Konstitusi; みどりの ひ=Hari Hijau; こどもの ひ=Hari Anak; うみの ひ=Hari Laut; やまの ひ=Hari Gunung; けいろうの ひ=Hari Penghormatan Lansia; しゅうぶんの ひ=hari ekuinoks musim gugur; たいいくの ひ=Hari Olahraga; ぶんかの ひ=Hari Kebudayaan; きんろうかんしゃの ひ=Hari Syukur untuk Pekerja; てんのうたんじょうび=hari ulang tahun Kaisar
+l: ～ねん=tahun ～; ～がつ=bulan ke-～; ～にち=tanggal ～, ～ hari; ～ばんせん=peron nomor ～; つぎの ～=～ berikutnya
+k: あるいて=dengan berjalan kaki
+u: そうですね=benar, begitu ya; どう いたしまして=sama-sama
+=== 6
+1: のみます=minum; すいます=mengisap (rokok); ききます=mendengar; よみます=membaca; かきます=menulis; かいます=membeli; とります=mengambil (foto); あいます=bertemu
+2: たべます=makan; みます=melihat, menonton
+3: します=melakukan
+b: ごはん=nasi, makanan; あさごはん=sarapan; ひるごはん=makan siang; ばんごはん=makan malam; パン=roti; たまご=telur; にく=daging; さかな=ikan; やさい=sayur; くだもの=buah; みず=air; おちゃ=teh; こうちゃ=teh hitam; ぎゅうにゅう=susu sapi; ジュース=jus; ビール=bir; おさけ=minuman beralkohol, sake; たばこ=rokok; てがみ=surat; レポート=laporan; しゃしん=foto; ビデオ=video, kaset video; みせ=toko; にわ=halaman, kebun rumah; しゅくだい=pekerjaan rumah; テニス=tenis; サッカー=sepak bola; はなみ=piknik melihat bunga sakura; なに=apa; メキシコ=Meksiko; きゅうり=mentimun; トマト=tomat; なす=terung; まめ=kacang-kacangan; キャベツ=kubis; ねぎ=daun bawang; はくさい=sawi putih; ほうれんそう=bayam; レタス=selada; じゃがいも=kentang; だいこん=lobak putih; たまねぎ=bawang bombai; にんじん=wortel; いちご=stroberi; もも=persik; すいか=semangka; ぶどう=anggur; なし=pir; かき=kesemek; みかん=jeruk mandarin; りんご=apel; バナナ=pisang; ぎゅうにく=daging sapi; とりにく=daging ayam; ぶたにく=daging babi; ソーセージ=sosis; ハム=ham; あじ=ikan aji, sejenis kembung; いわし=ikan sarden; さば=ikan makerel; さんま=ikan sanma, saury Pasifik; さけ=ikan salmon; まぐろ=ikan tuna; たい=ikan tai, sejenis kakap; たら=ikan kod; えび=udang; かに=kepiting; いか=cumi-cumi; たこ=gurita; こめ=beras
+k: いっしょに=bersama-sama; ちょっと=sebentar, sedikit; いつも=selalu; ときどき=kadang-kadang; それから=setelah itu, lalu
+u: ええ=ya (lebih santai daripada はい); いいですね=ide bagus; わかりました=baik, saya mengerti; じゃ、また=kalau begitu, sampai jumpa
+=== 7
+1: きります=memotong; おくります=mengirim; もらいます=menerima; かします=meminjamkan; ならいます=belajar (dari seseorang)
+2: あげます=memberi; かります=meminjam; おしえます=mengajar, memberi tahu; かけます=menelepon (dengan でんわを)
+b: て=tangan; はし=sumpit; スプーン=sendok; ナイフ=pisau; フォーク=garpu; はさみ=gunting; パソコン=komputer pribadi; ケータイ=telepon genggam; メール=surel, pesan; ねんがじょう=kartu ucapan tahun baru; パンチ=pelubang kertas; ホッチキス=stapler; セロテープ=selotip; けしゴム=penghapus; かみ=kertas; はな=bunga; シャツ=kemeja; プレゼント=hadiah; にもつ=barang bawaan; おかね=uang; きっぷ=tiket; クリスマス=Natal; ちち=ayah saya; はは=ibu saya; おとうさん=ayah (orang lain); おかあさん=ibu (orang lain); スペイン=Spanyol; かぞく=keluarga; そぼ=nenek saya; そふ=kakek saya; そふぼ=kakek dan nenek saya; りょうしん=orang tua saya; いもうと=adik perempuan saya; おとうと=adik laki-laki saya; あね=kakak perempuan saya; あに=kakak laki-laki saya; きょうだい=saudara kandung; つま=istri saya; おっと=suami saya; ふうふ=suami istri; むすめ=anak perempuan saya; むすこ=anak laki-laki saya; こども=anak; おばあさん=nenek (orang lain); おじいさん=kakek (orang lain); ごりょうしん=orang tua (orang lain); いもうとさん=adik perempuan (orang lain); おとうとさん=adik laki-laki (orang lain); おねえさん=kakak perempuan (orang lain); おにいさん=kakak laki-laki (orang lain); ごきょうだい=saudara kandung (orang lain); おくさん=istri (orang lain); ごふうふ=suami istri (orang lain); むすめさん=anak perempuan (orang lain); むすこさん=anak laki-laki (orang lain); おこさん=anak (orang lain)
+k: もう=sudah; まだ=belum; これから=mulai sekarang, setelah ini
+u: すてきですね=wah, bagus ya; いらっしゃい=selamat datang (di rumah); どうぞ おあがり ください=silakan masuk; しつれいします=permisi; ～は いかがですか=bagaimana kalau ～ (menawarkan); いただきます=ucapan sebelum makan atau minum; ごちそうさまでした=ucapan setelah makan atau minum
+=== 8
+n: ハンサム=tampan; きれい=cantik, bersih; しずか=tenang, sepi; にぎやか=ramai; ゆうめい=terkenal; しんせつ=baik hati; げんき=sehat, bersemangat; ひま=senggang; べんり=praktis, mudah; すてき=bagus, indah
+i: おおきい=besar; ちいさい=kecil; あたらしい=baru; ふるい=lama, tua; いい=baik, bagus; わるい=buruk; あつい=panas; さむい=dingin (cuaca); つめたい=dingin (benda); むずかしい=sulit; やさしい=mudah; たかい=mahal, tinggi; やすい=murah; ひくい=rendah; おもしろい=menarik; おいしい=enak; いそがしい=sibuk; たのしい=menyenangkan; しろい=putih; くろい=hitam; あかい=merah; あおい=biru; きいろい=kuning; ちゃいろい=cokelat (warna)
+b: さくら=bunga sakura; やま=gunung; まち=kota; たべもの=makanan; ところ=tempat; りょう=asrama; レストラン=restoran; せいかつ=kehidupan sehari-hari; しごと=pekerjaan; シャンハイ=Shanghai; みどり=hijau; むらさき=ungu; ピンク=merah muda; オレンジ=oranye; グレー=abu-abu; ベージュ=krem; はる=musim semi; なつ=musim panas; あき=musim gugur; ふゆ=musim dingin
+k: どう=bagaimana; どんな ～=～ yang seperti apa; とても=sangat; あまり=tidak begitu (dengan bentuk negatif); そして=lalu, dan; ～が、～=～, tetapi ～
+u: おげんきですか=apa kabar; そうですね=hmm … (sambil berpikir); もう いっぱい いかがですか=mau tambah secangkir lagi; けっこうです=tidak usah, sudah cukup; そろそろ しつれいします=saya mau pamit; いいえ=sama-sama, bukan apa-apa; また いらっしゃって ください=silakan datang lagi
+=== 9
+1: わかります=mengerti; あります=ada, punya
+n: すき=suka; きらい=benci, tidak suka; じょうず=pandai; へた=tidak pandai
+b: のみもの=minuman; りょうり=masakan; スポーツ=olahraga; やきゅう=bisbol; ダンス=tari; りょこう=perjalanan, wisata; おんがく=musik; うた=lagu; クラシック=musik klasik; ジャズ=musik jaz; コンサート=konser; カラオケ=karaoke; かぶき=kabuki, teater tradisional Jepang; え=gambar, lukisan; じ=huruf, tulisan; かんじ=huruf kanji; ひらがな=huruf hiragana; かたかな=huruf katakana; ローマじ=huruf Latin; こまかい おかね=uang kecil; チケット=tiket acara; じかん=waktu; ようじ=urusan, keperluan; やくそく=janji; アルバイト=kerja paruh waktu; ごしゅじん=suami (orang lain); おっと／しゅじん=suami saya; おくさん=istri (orang lain); つま／かない=istri saya; こども=anak; ポップス=musik pop; ロック=musik rock; ラテン=musik Latin; みんよう=lagu rakyat; えんか=enka, lagu populer bergaya tradisional; ミュージカル=drama musikal; オペラ=opera; ホラー=film horor; アニメ=animasi; ドキュメンタリー=film dokumenter; れんあい=percintaan; ミステリー=cerita misteri; ぶんげい=karya sastra; せんそう=perang; アクション=film laga; きげき=komedi; ソフトボール=sofbol; サッカー=sepak bola; ラグビー=rugbi; バレーボール=bola voli; テニス=tenis; ボウリング=boling; スキー=ski; スケート=seluncur es; たっきゅう／ピンポン=tenis meja; すもう=sumo; じゅうどう=judo; けんどう=kendo; すいえい=renang
+k: よく=dengan baik; だいたい=sebagian besar; たくさん=banyak; すこし=sedikit; ぜんぜん=sama sekali tidak; はやく=cepat, lebih awal; ～から=karena ～
+u: どうして=mengapa; かして ください=tolong pinjami saya; いいですよ=boleh; ざんねんです=sayang sekali; いっしょに いかがですか=mau ikut bersama kami; ちょっと……=maaf, saya kurang bisa … (menolak halus); だめですか=tidak bisa ya; また こんど おねがいします=lain kali saja ya
+=== 10
+1: あります=ada, punya
+2: います=ada (orang, hewan)
+n: いろいろ=bermacam-macam
+b: おとこの ひと=laki-laki; おんなの ひと=perempuan; おとこの こ=anak laki-laki; おんなの こ=anak perempuan; いぬ=anjing; ねこ=kucing; パンダ=panda; ぞう=gajah; き=pohon, kayu; もの=benda; でんち=baterai; はこ=kotak; スイッチ=sakelar; れいぞうこ=kulkas; テーブル=meja; ベッド=tempat tidur; たな=rak; ドア=pintu; まど=jendela; ポスト=kotak pos; ビル=gedung bertingkat; エーティーエム=mesin ATM; コンビニ=minimarket 24 jam; こうえん=taman; きっさてん=kedai kopi; のりば=tempat naik kendaraan; けん=prefektur; うえ=atas; した=bawah; まえ=depan; うしろ=belakang; みぎ=kanan; ひだり=kiri; なか=dalam; そと=luar; となり=sebelah; ちかく=dekat; あいだ=antara; ナンプラー=kecap ikan; コーナー=bagian, sudut toko; いちばん した=paling bawah; げんかん=pintu masuk rumah; ふろば=kamar mandi; せんめんじょ=tempat cuci muka; だいどころ=dapur; しょくどう=ruang makan, kantin; いま=ruang keluarga; しんしつ=kamar tidur; ろうか=lorong; ベランダ=balkon
+l: ～や=toko ～
+u: どうも すみません=terima kasih banyak, maaf merepotkan
+=== 11
+1: かかります=memakan (waktu, biaya); やすみます=beristirahat, libur
+2: います=punya (anak), berada
+b: ひとつ=satu buah; ふたつ=dua buah; みっつ=tiga buah; よっつ=empat buah; いつつ=lima buah; むっつ=enam buah; ななつ=tujuh buah; やっつ=delapan buah; ここのつ=sembilan buah; とお=sepuluh buah; いくつ=berapa buah; ひとり=satu orang; ふたり=dua orang; りんご=apel; みかん=jeruk mandarin; サンドイッチ=roti lapis; カレー=kari; アイスクリーム=es krim; きって=prangko; はがき=kartu pos; ふうとう=amplop; がいこく=luar negeri; りゅうがくせい=pelajar asing; クラス=kelas; みんな=semua orang; ふなびん=pos laut; こうくうびん=pos udara; エアメール=pos udara; オーストラリア=Australia; ていしょく=menu paket nasi; ランチ=menu makan siang; てんどん=nasi mangkuk dengan tempura; おやこどん=nasi mangkuk dengan ayam dan telur; ぎゅうどん=nasi mangkuk dengan daging sapi; やきにく=daging panggang; やさいいため=tumis sayur; つけもの=acar sayur Jepang; みそしる=sup miso; おにぎり=nasi kepal; てんぷら=tempura, gorengan bertepung; すし=sushi; うどん=mi udon; そば=mi soba; ラーメン=mi ramen; やきそば=mi goreng Jepang; おこのみやき=dadar gurih berisi kubis dan lauk; カレーライス=nasi kari; ハンバーグ=steik daging giling; コロッケ=kroket; えびフライ=udang goreng tepung roti; フライドチキン=ayam goreng tepung; サラダ=salad; スープ=sup; スパゲッティ=spageti; ピザ=piza; トースト=roti panggang; コーヒー=kopi; こうちゃ=teh hitam; ココア=cokelat hangat; ジュース=jus; コーラ=kola
+l: ～にん=～ orang; ～だい=～ unit (mesin, kendaraan); ～まい=～ lembar; ～かい=～ kali; ～じかん=～ jam; ～しゅうかん=～ minggu; ～かげつ=～ bulan; ～ねん=～ tahun; ～ぐらい=kira-kira ～
+k: どのくらい=berapa lama; ぜんぶで=semuanya, total; ～だけ=hanya ～
+u: かしこまりました=baik, saya mengerti (sangat sopan); いい てんきですね=cuacanya bagus ya; おでかけですか=mau pergi; いってらっしゃい=hati-hati di jalan (kepada yang berangkat); いって きます=saya berangkat dulu
+=== 12
+n: かんたん=mudah, sederhana
+i: ちかい=dekat; とおい=jauh; はやい=cepat, awal; おそい=lambat, terlambat; おおい=banyak; すくない=sedikit; あたたかい=hangat; すずしい=sejuk; あまい=manis; からい=pedas; おもい=berat; かるい=ringan; いい=lebih suka, memilih
+b: きせつ=musim; てんき=cuaca; あめ=hujan; ゆき=salju; くもり=mendung; ホテル=hotel; くうこう=bandara; うみ=laut; せかい=dunia; パーティー=pesta; まつり=festival; レモン=lemon; いけばな=seni merangkai bunga; もみじ=daun mapel, dedaunan musim gugur; どちら=yang mana (dari dua); どちらも=dua-duanya; ホンコン=Hong Kong; シンガポール=Singapura; めいしょ=tempat terkenal
+k: いちばん=paling; ずっと=jauh lebih; はじめて=pertama kali
+u: ただいま=saya pulang; おかえりなさい=selamat datang kembali (kepada yang pulang); わあ、すごい ひとですね=wah, ramai sekali orangnya; つかれました=saya capek
+=== 13
+1: あそびます=bermain; およぎます=berenang
+2: むかえます=menjemput; つかれます=lelah
+3: けっこんします=menikah; かいものします=berbelanja; しょくじします=makan (bersantap); さんぽします=berjalan-jalan santai
+n: たいへん=berat, repot
+i: ほしい=ingin memiliki; ひろい=luas; せまい=sempit
+b: プール=kolam renang; かわ=sungai; びじゅつ=seni rupa; つり=memancing; スキー=ski; しゅうまつ=akhir pekan; おしょうがつ=tahun baru; はくぶつかん=museum; びじゅつかん=museum seni; としょかん=perpustakaan; えいがかん=bioskop; どうぶつえん=kebun binatang; しょくぶつえん=kebun raya; おてら=kuil Buddha; じんじゃ=kuil Shinto; きょうかい=gereja; たいしかん=kedutaan besar; にゅうこくかんりきょく=kantor imigrasi; しやくしょ=balai kota; こうばん=pos polisi; ちゅうしゃじょう=tempat parkir; だいがく=universitas; こうこう=SMA; ちゅうがっこう=SMP; しょうがっこう=SD; ようちえん=TK; にくや=toko daging; パンや=toko roti; さかなや=toko ikan; やおや=toko sayur
+l: ～ごろ=sekitar ～ (waktu)
+k: なにか=sesuatu; どこか=di suatu tempat
+u: のどが かわきます=haus; おなかが すきます=lapar; そう しましょう=ayo, begitu saja; ごちゅうもんは=mau pesan apa; おまち ください=mohon tunggu; べつべつに=bayar masing-masing, terpisah
+=== 14
+1: けします=mematikan; いそぎます=bergegas; まちます=menunggu; もちます=memegang, membawa; とります=mengambil; てつだいます=membantu; よびます=memanggil; はなします=berbicara; つかいます=memakai; すわります=duduk; たちます=berdiri; はいります=masuk; ふります=turun (hujan, salju)
+2: つけます=menyalakan; あけます=membuka; しめます=menutup; とめます=menghentikan, memarkir; みせます=memperlihatkan; おしえます=memberitahukan (alamat); でます=keluar
+3: コピーします=memfotokopi
+b: でんき=listrik, lampu; エアコン=AC; パスポート=paspor; なまえ=nama; じゅうしょ=alamat; ちず=peta; しお=garam; さとう=gula; もんだい=soal, masalah; こたえ=jawaban; よみかた=cara membaca; おつり=uang kembalian; きっぷうりば=loket tiket; じどうけんばいき=mesin penjual tiket; せいさんき=mesin penyesuaian ongkos; かいさつぐち=gerbang tiket; でぐち=pintu keluar; いりぐち=pintu masuk; ひがしぐち=pintu timur; にしぐち=pintu barat; みなみぐち=pintu selatan; きたぐち=pintu utara; ちゅうおうぐち=pintu tengah; プラットホーム=peron; ばいてん=kios; コインロッカー=loker koin; タクシーのりば=tempat naik taksi; バスターミナル=terminal bus; バスてい=halte bus; かいそく=kereta cepat (tidak berhenti di semua stasiun); じゅんきゅう=kereta semiekspres; じこくひょう=jadwal keberangkatan; ていきけん=tiket langganan; かいすうけん=tiket berisi beberapa perjalanan; かたみち=sekali jalan; おうふく=pulang pergi
+l: ～かた=cara ～; ～はつ=berangkat dari ～, berangkat pukul ～; ～ちゃく=tiba di ～, tiba pukul ～; とうきょういき=tujuan Tokyo
+k: まっすぐ=lurus; ゆっくり=perlahan, santai; すぐ=segera; また=lagi; あとで=nanti; もう すこし=sedikit lagi; もう ～=～ lagi
+u: さあ=ayo; あれ？=lo? (saat heran); これで おねがいします=tolong bayar pakai ini
+=== 15
+1: おきます=meletakkan; つくります=membuat; うります=menjual; しります=mengetahui; すみます=tinggal; おもいだします=teringat; いらっしゃいます=ada (menghormati)
+3: けんきゅうします=meneliti
+b: しりょう=dokumen, bahan; カタログ=katalog; ふく=pakaian; せいひん=produk; ソフト=perangkat lunak; でんしじしょ=kamus elektronik; けいざい=ekonomi; はいしゃ=dokter gigi; どくしん=lajang; しょくぎょう=jenis pekerjaan; かいしゃいん=karyawan; こうむいん=pegawai negeri; えきいん=petugas stasiun; ぎんこういん=pegawai bank; ゆうびんきょくいん=pegawai kantor pos; てんいん=pegawai toko; ちょうりし=juru masak; りようし=tukang cukur; びようし=penata rambut; きょうし=pengajar (untuk menyebut pekerjaan); べんごし=pengacara; けんきゅうしゃ=peneliti; いしゃ=dokter; かんごし=perawat; うんてんしゅ=sopir; けいさつかん=polisi; がいこうかん=diplomat; せいじか=politikus; がか=pelukis; さっか=penulis; おんがくか=musisi; けんちくか=arsitek; エンジニア=insinyur; デザイナー=desainer; ジャーナリスト=wartawan; かしゅ=penyanyi; はいゆう=aktor, aktris; スポーツせんしゅ=atlet
+=== 16
+1: のります=naik (kendaraan); だします=mengeluarkan; おろします=menarik (uang); はいります=masuk (kuliah); おします=menekan; のみます=minum (minuman beralkohol)
+2: おります=turun (kendaraan); のりかえます=berganti kendaraan; あびます=mandi (dengan シャワーを); いれます=memasukkan; でます=lulus, tamat; はじめます=memulai
+3: けんがくします=berkunjung untuk belajar; でんわします=menelepon
+i: わかい=muda; ながい=panjang; みじかい=pendek; あかるい=terang; くらい=gelap
+b: からだ=tubuh; あたま=kepala; かみ=rambut; かお=wajah; め=mata; みみ=telinga; はな=hidung; くち=mulut; は=gigi; おなか=perut; あし=kaki; せ=tinggi badan, punggung; サービス=layanan, sesuatu yang gratis; ジョギング=joging; シャワー=pancuran mandi; みどり=hijau; おてら=kuil Buddha; じんじゃ=kuil Shinto; どれ=yang mana (dari tiga atau lebih); おひきだし=penarikan uang; キャッシュカード=kartu ATM; あんしょうばんごう=PIN; きんがく=jumlah uang; かくにん=pemastian, konfirmasi; ボタン=tombol, kancing; ゆきまつり=festival salju; おあずけいれ=penyetoran uang; おふりこみ=pembayaran lewat transfer; おふりかえ=pemindahan antarrekening; つうちょうきにゅう=cetak buku tabungan; ざんだかしょうかい=cek saldo
+l: ～ばん=nomor ～; どの ～=～ yang mana
+k: どうやって=dengan cara bagaimana; まず=pertama-tama; つぎに=berikutnya
+u: すごいですね=hebat ya; いいえ、まだまだです=belum, saya masih harus banyak belajar
+=== 17
+1: なくします=menghilangkan; はらいます=membayar; かえします=mengembalikan; ぬぎます=melepas (pakaian, sepatu); もって いきます=membawa pergi
+2: おぼえます=menghafal, mengingat; わすれます=lupa; でかけます=pergi keluar
+3: もって きます=membawa datang; しんぱいします=khawatir; ざんぎょうします=lembur; しゅっちょうします=pergi dinas
+n: たいせつ=penting, berharga; だいじょうぶ=tidak apa-apa
+i: あぶない=berbahaya; いたい=sakit, nyeri; かゆい=gatal
+b: きんえん=dilarang merokok; けんこうほけんしょう=kartu asuransi kesehatan; ねつ=demam; びょうき=penyakit; くすり=obat; おふろ=bak mandi; うわぎ=jaket, jas; したぎ=pakaian dalam; のど=tenggorokan; かぜ=flu, masuk angin; インフルエンザ=influenza; もうちょう=usus buntu; ぎっくりごし=sakit pinggang mendadak; ねんざ=keseleo; こっせつ=patah tulang; ふつかよい=sakit setelah mabuk semalam
+l: ～までに=paling lambat ～
+k: ですから=karena itu; それから=dan juga
+u: どう しましたか=ada keluhan apa; おだいじに=semoga lekas sembuh; あたまが いたい=sakit kepala; おなかが いたい=sakit perut; はが いたい=sakit gigi; ねつが あります=demam; せきが でます=batuk; はなみずが でます=pilek; ちが でます=berdarah; はきけが します=mual; さむけが します=meriang; めまいが します=pusing berputar; げりを します=diare; べんぴを します=sembelit; けがを します=terluka; やけどを します=terkena luka bakar; しょくよくが ありません=tidak nafsu makan; かたが こります=bahu pegal; からだが だるい=badan lemas
+=== 18
+1: あらいます=mencuci; ひきます=memainkan (alat musik); うたいます=bernyanyi; とぶ=terbang, melompat; のぼる=memanjat, mendaki; はしる=berlari; およぐ=berenang; もぐる=menyelam; とびこむ=terjun; はう=merangkak; ける=menendang; ふる=melambaikan; たたく=menepuk, memukul; ひく=menarik; おす=mendorong; のばす=meluruskan; ころぶ=jatuh tersandung; ふりむく=menoleh ke belakang
+2: できます=bisa; あつめます=mengumpulkan; すてます=membuang; かえます=menukar, mengganti; もちあげる=mengangkat; なげる=melempar; まげる=menekuk
+3: うんてんします=mengemudi; よやくします=memesan tempat; さかだちする=berdiri dengan tangan
+b: ピアノ=piano; ～メートル=～ meter; げんきん=uang tunai; しゅみ=hobi; にっき=buku harian; おいのり=doa; かちょう=kepala seksi; ぶちょう=kepala bagian; しゃちょう=direktur utama; どうぶつ=hewan; うま=kuda; インターネット=internet
+k: とくに=terutama; ぜひ=pastikan, sungguh (ajakan atau keinginan); なかなか=tidak kunjung (dengan bentuk negatif)
+u: それは おもしろいですね=wah, menarik ya; ほんとうですか=benarkah
+=== 19
+1: のぼります=mendaki; とまります=menginap; なります=menjadi
+3: そうじします=membersihkan; せんたくします=mencuci pakaian
+n: むり=mustahil, memaksakan diri
+i: ねむい=mengantuk; つよい=kuat; よわい=lemah
+b: れんしゅう=latihan; ゴルフ=golf; すもう=sumo; おちゃ=upacara minum teh; ひ=hari, tanggal; ちょうし=kondisi; ダイエット=diet; とうきょうスカイツリー=menara Tokyo Skytree; さどう=seni upacara minum teh; かどう=seni merangkai bunga; しょどう=seni kaligrafi; かぶき=kabuki, teater tradisional Jepang; のう=noh, drama topeng tradisional; ぶんらく=bunraku, teater boneka tradisional; じゅうどう=judo; けんどう=kendo; からて=karate; まんざい、らくご=lawak berpasangan dan cerita jenaka; いご、しょうぎ=permainan papan go dan shogi; パチンコ=permainan bola pachinko; カラオケ=karaoke; ぼんおどり=tarian festival Bon
+k: いちど=satu kali; いちども=tidak pernah satu kali pun; だんだん=berangsur-angsur; もうすぐ=sebentar lagi; でも=tetapi
+u: おかげさまで=syukurlah, berkat doa Anda; かんぱい=bersulang; からだに いい=baik untuk tubuh
+=== 20
+1: いります=memerlukan
+2: しらべます=memeriksa, mencari tahu
+3: しゅうりします=mereparasi
+n: いろいろ=bermacam-macam
+b: ぼく=saya (laki-laki, akrab); きみ=kamu (akrab); ことば=kata, bahasa; きもの=kimono; ビザ=visa; はじめ=awal; おわり=akhir; こっち=sebelah sini (akrab); そっち=sebelah situ (akrab); あっち=sebelah sana (akrab); どっち=yang mana (akrab)
+l: ～くん=sapaan akrab, biasanya untuk laki-laki
+k: みんなで=semuanya bersama; ～けど=～, tetapi
+u: うん=ya (akrab); ううん=tidak (akrab); おなかが いっぱいです=saya kenyang; よかったら=kalau berkenan
+=== 21
+1: おもいます=berpikir, berpendapat; いいます=berkata; かちます=menang; うごきます=bergerak
+2: まけます=kalah; やめます=berhenti, keluar
+3: りゅうがくします=belajar di luar negeri
+n: むだ=sia-sia; ふべん=tidak praktis
+i: すごい=hebat
+b: ほんとう=benar, sungguhan; うそ=bohong; じどうしゃ=mobil; こうつう=transportasi; ぶっか=harga barang; ニュース=berita; アニメ=animasi; マンガ=komik; デザイン=desain; ゆめ=mimpi; てんさい=jenius; しあい=pertandingan; いけん=pendapat; はなし=pembicaraan, cerita; ちきゅう=bumi; つき=bulan; やくしょくめい=nama jabatan; とどうふけん=pembagian prefektur di Jepang; し=kota (wilayah pemerintahan); まち=kota kecil (wilayah pemerintahan); むら=desa; しゅしょう=perdana menteri; ちじ=gubernur; しちょう=wali kota; ちょうちょう=kepala kota kecil; そんちょう=kepala desa; がくちょう=rektor; こうちょう=kepala sekolah; えんちょう=kepala TK; かいちょう=ketua, pimpinan tertinggi; じゅうやく=direksi; ぶちょう=kepala bagian; かちょう=kepala seksi; とうどり=direktur utama bank; してんちょう=kepala cabang; えきちょう=kepala stasiun; いんちょう=kepala rumah sakit; かんごしちょう=kepala perawat; けいさつ=kepolisian; しょちょう=kepala kantor polisi
+k: さいきん=akhir-akhir ini; たぶん=mungkin; きっと=pasti; ほんとうに=sungguh; そんなに=tidak begitu (dengan bentuk negatif); ～に ついて=tentang ～; もちろん=tentu saja
+u: やくに たちます=berguna; きを つけます=berhati-hati; ひさしぶりですね=lama tidak bertemu
+=== 22
+1: はきます=memakai (sepatu, celana); かぶります=memakai (topi)
+2: きます=memakai (kemeja, jaket); かけます=memakai (kacamata); うまれます=lahir
+3: します=memakai (dasi)
+b: わたしたち=kami, kita; コート=mantel; セーター=sweter; スーツ=setelan jas; ぼうし=topi; めがね=kacamata; ケーキ=kue; おべんとう=bekal makanan; ロボット=robot; ユーモア=humor; つごう=keadaan, kesempatan waktu; やちん=uang sewa rumah; ダイニングキッチン=dapur sekaligus ruang makan; わしつ=ruangan bergaya Jepang; おしいれ=lemari dinding; ふとん=kasur lipat Jepang; パリ=Paris; ばんりの ちょうじょう=Tembok Besar Tiongkok; ワンピース=gaun terusan; うわぎ=jaket, jas; パンツ=celana; ジーンズ=celana jin; スカート=rok; ブラウス=blus; ワイシャツ=kemeja kerja; マフラー=syal; くつした=kaus kaki; ストッキング=stoking; レインコート=jas hujan; ベルト=ikat pinggang; ハイヒール=sepatu hak tinggi; ブーツ=sepatu bot; ぞうり=sandal untuk kimono; たび=kaus kaki untuk kimono; おび=sabuk kain kimono
+k: よく=sering
+u: おめでとう ございます=selamat; では=kalau begitu
+=== 23
+1: ききます=bertanya; まわします=memutar; ひきます=menarik; さわります=menyentuh; あるきます=berjalan kaki; わたります=menyeberang; まがります=berbelok
+2: かえます=mengubah; でます=keluar (kembalian, tiket)
+i: さびしい=kesepian
+b: おゆ=air panas; おと=bunyi; サイズ=ukuran; こしょう=kerusakan; みち=jalan; こうさてん=perempatan; しんごう=lampu lalu lintas; かど=sudut, tikungan; はし=jembatan; ちゅうしゃじょう=tempat parkir; たてもの=bangunan; どうろ=jalan raya; ほどう=trotoar; しゃどう=jalur kendaraan; こうそくどうろ=jalan tol; とおり=jalan (nama jalan); おうだんほどう=tempat penyeberangan; ほどうきょう=jembatan penyeberangan; さか=tanjakan, turunan; ふみきり=perlintasan kereta; ガソリンスタンド=pom bensin; とまれ=berhenti (rambu); しんにゅうきんし=dilarang masuk; いっぽうつうこう=satu arah; ちゅうしゃきんし=dilarang parkir; うせつきんし=dilarang belok kanan
+l: ～め=yang ke-～
+k: なんかいも=berkali-kali
+=== 24
+1: なおします=memperbaiki; つれて いきます=mengajak pergi; おくります=mengantar (orang)
+2: くれます=memberi (kepada saya)
+3: つれて きます=mengajak datang; しょうかいします=memperkenalkan; あんないします=mengantar, memandu; せつめいします=menjelaskan
+b: おじいさん／おじいちゃん=kakek; おばあさん／おばあちゃん=nenek; じゅんび=persiapan; ひっこし=pindah rumah; おかし=kue, camilan; ホームステイ=tinggal bersama keluarga setempat; ぜんぶ=semua; ははの ひ=Hari Ibu; ぞうとうの しゅうかん=kebiasaan saling memberi hadiah; おとしだま=uang tahun baru untuk anak; にゅうがくいわい=hadiah masuk sekolah; そつぎょういわい=hadiah kelulusan; けっこんいわい=hadiah pernikahan; しゅっさんいわい=hadiah kelahiran; おちゅうげん／おせいぼ=hadiah pertengahan dan akhir tahun; おこうでん=uang duka; おみまい=jengukan, hadiah untuk orang sakit; のしぶくろ=amplop khusus untuk uang hadiah
+k: じぶんで=sendiri, dengan usaha sendiri; ほかに=selain itu
+=== 25
+1: つきます=tiba; とります=bertambah (usia)
+2: かんがえます=memikirkan; たります=cukup
+3: しゅうしょくします=mendapat pekerjaan; りこんします=bercerai; さいこんします=menikah lagi
+n: ひま=senggang
+b: いなか=desa, kampung; チャンス=kesempatan; おく=seratus juta; いみ=arti; てんきん=pindah tugas kerja; こと=hal; ひとの いっしょう=perjalanan hidup manusia; せいねん=pemuda; ちゅうねん=usia paruh baya; ろうじん=lansia; ほいくえん=tempat penitipan anak; ようちえん=TK; たんだい=diploma dua tahun; せんもんがっこう=sekolah kejuruan
+k: もし=jika
+u: いろいろ おせわに なりました=terima kasih atas segala bantuannya; がんばります=berusaha keras; どうぞ おげんきで=jaga diri baik-baik
+=== 26
+1: さがします=mencari; まにあいます=sempat, tepat waktu; やります=melakukan; もうしこみます=mendaftar; かたづきます=menjadi rapi, beres; だします=mengeluarkan (sampah)
+2: みます=memeriksa, melihat; おくれます=terlambat; もえます=terbakar, bisa dibakar
+3: さんかします=ikut serta; れんらくします=menghubungi
+i: きぶんが いい=merasa enak badan; きぶんが わるい=merasa tidak enak badan; こわい=menakutkan, takut
+b: しんぶんしゃ=perusahaan surat kabar; じゅうどう=judo; うんどうかい=pesta olahraga; ばしょ=tempat; ボランティア=sukarelawan; ごみ=sampah; げつ、すい、きん=Senin, Rabu, Jumat; おきば=tempat menaruh; よこ=samping; びん=botol; かん=kaleng; おゆ=air panas; ガス=gas; でんしメール=surel; うちゅう=antariksa; うちゅうせん=pesawat antariksa; うちゅうひこうし=astronaut; ごみの だしかた=cara membuang sampah; ごみしゅうしゅうびの おしらせ=pengumuman hari pengambilan sampah; かねんごみ／もえる ごみ=sampah yang bisa dibakar; しゅうしゅうび=hari pengambilan; かみくず=sampah kertas; なまごみ=sampah dapur; ふねんごみ／もえない ごみ=sampah yang tidak bisa dibakar; ガラスせいひん=barang dari kaca; きんぞくせいだいどころようひん=peralatan dapur dari logam; そだいごみ=sampah berukuran besar; かぐ=perabot, mebel; かていでんかせいひん=alat listrik rumah tangga; しげんごみ=sampah daur ulang; あきかん=kaleng kosong; あきびん=botol kosong; ふるしんぶん=koran bekas; プラスチックせいひん=barang dari plastik; だいさん かようび=hari Selasa ketiga
+l: ～べん=dialek ～; そんな ～=～ seperti itu; あんな ～=～ seperti itu (jauh, sudah sama-sama tahu); べつの ～=～ yang lain
+k: こんど=lain kali, kali ini; ずいぶん=cukup, lumayan (melebihi perkiraan); ちょくせつ=secara langsung; いつでも=kapan saja; どこでも=di mana saja; だれでも=siapa saja; なんでも=apa saja; こんな ～=～ seperti ini
+u: つごうが いい=waktunya cocok; つごうが わるい=waktunya tidak cocok; こまったなあ=waduh, bagaimana ini
+=== 27
+1: かいます=memelihara (hewan); はしります=berlari; とります=mengambil (libur); ひらきます=mengadakan (kelas); とびます=terbang; ちぢむ=menyusut
+2: たてます=membangun; みえます=terlihat; きこえます=terdengar; できます=selesai dibangun, jadi; つけます=memasang; のびる=memanjang, melar
+n: だいすき=sangat suka; ふしぎ=ajaib, aneh
+i: すばらしい=luar biasa
+b: ペット=hewan peliharaan; とり=burung; こえ=suara (orang, hewan); なみ=ombak; はなび=kembang api; けしき=pemandangan; ひるま=siang hari; むかし=zaman dulu; どうぐ=alat; じどうはんばいき=mesin penjual otomatis; つうしんはんばい=belanja jarak jauh; クリーニング=penatu; マンション=apartemen; だいどころ=dapur; パーティールーム=ruang pesta; にちようだいく=pertukangan sebagai hobi; ほんだな=rak buku; ゆめ=mimpi; いえ=rumah; こどもたち=anak-anak; まんが=komik; しゅじんこう=tokoh utama; かたち=bentuk; ロボット=robot; ポケット=saku; そら=langit; じぶん=diri sendiri; しょうらい=masa depan; しゃしんや=toko foto; げんぞう=cuci film; プリント=cetak foto; やきまし=cetak ulang foto; ひきのばし=perbesaran foto; ネガ=klise foto; スライド=film slide; サービスサイズ=ukuran foto standar; パノラマサイズ=ukuran foto panorama; クリーニングや=penatu; ドライクリーニング=cuci kering; みずあらい=cuci dengan air; しみぬき=penghilangan noda; ぼうすいかこう=pelapisan tahan air; サイズなおし=perbaikan ukuran baju; コンビニ=minimarket 24 jam; たくはいびんの うけつけ=penerimaan kiriman paket; しゃしんげんぞう=jasa cuci cetak foto; こうきょうりょうきんふりこみ=pembayaran listrik, air, dan sejenisnya; コピー=fotokopi; ファックス=faks; はがき、きっての はんばい=penjualan kartu pos dan prangko; コンサートチケットの はんばい=penjualan tiket konser
+l: ～きょうしつ=kelas kursus ～; ～ご=setelah ～; ほかの ～=～ yang lain
+k: ～しか=hanya ～ (dengan bentuk negatif); はっきり=dengan jelas; ほとんど=hampir semua, hampir tidak; いつか=suatu hari nanti; たとえば=misalnya; じゆうに=dengan bebas
+=== 28
+1: おどります=menari; かみます=mengunyah; えらびます=memilih; ちがいます=berbeda, salah; かよいます=pergi pulang rutin
+2: うれます=laku
+3: メモします=mencatat; おしゃべりします=mengobrol
+n: まじめ=rajin, serius; ねっしん=tekun
+i: やさしい=baik hati, lembut; えらい=hebat, patut dipuji; ちょうど いい=pas
+b: しゅうかん=kebiasaan; けいけん=pengalaman; きゅうりょう=gaji; ボーナス=bonus; ばんぐみ=acara televisi; ドラマ=drama; しょうせつ=novel; しょうせつか=novelis; かしゅ=penyanyi; かんりにん=pengelola gedung; むすこ=anak laki-laki saya; むすこさん=anak laki-laki (orang lain); むすめ=anak perempuan saya; むすめさん=anak perempuan (orang lain); じぶん=diri sendiri; しょうらい=masa depan; ホームステイ=tinggal bersama keluarga setempat; かいわ=percakapan; おしらせ=pengumuman; ひにち=tanggal, hari pelaksanaan; たいいくかん=gedung olahraga; むりょう=gratis; ちから=tenaga, kemampuan; にんき=popularitas; かたち=bentuk; いろ=warna; あじ=rasa; ガム=permen karet; しなもの=barang; ねだん=harga
+k: しばらく=sebentar, beberapa waktu; たいてい=biasanya; それに=selain itu, ditambah lagi; それで=karena itu
+u: ちょっと おねがいが あるんですが=saya mau minta tolong sedikit
+=== 29
+1: あきます=terbuka; しまります=tertutup; つきます=menyala, terpasang; こみます=menjadi penuh, macet; すきます=menjadi lengang; とまります=berhenti; おとします=menjatuhkan; かかります=terkunci; さします=menunjuk
+2: きえます=padam; こわれます=rusak; われます=pecah; おれます=patah; やぶれます=sobek; よごれます=menjadi kotor; はずれます=terlepas; まちがえます=keliru; たおれます=roboh, jatuh
+b: おさら=piring; おちゃわん=mangkuk nasi; コップ=gelas; ガラス=kaca; ふくろ=kantong; さいふ=dompet; えだ=ranting; えきいん=petugas stasiun; このへん=sekitar sini; このくらい=kira-kira sebesar ini; わすれもの=barang ketinggalan; ポケット=saku; あみだな=rak barang di kereta; じしん=gempa bumi; かべ=dinding; はり=jarum; えきまえ=depan stasiun; にし=barat; ほう=arah; じょうたい=keadaan; ようす=tampak luar, keadaan
+l: ～へん=sekitar ～; ～がわ=sisi ～
+k: たしか=kalau tidak salah
+u: おさきに どうぞ=silakan duluan; よかった=syukurlah; ふとって いる=gemuk; やせて いる=kurus; ふくらんで いる=menggembung; あなが あいて いる=berlubang; まがって いる=bengkok; ゆがんで いる=miring, tidak lurus; へこんで いる=penyok; ねじれて いる=terpuntir; かけて いる=sumbing, gompal; ひびが はいって いる=retak; くさって いる=busuk; かわいて いる=kering; ぬれて いる=basah; こおって いる=beku
+=== 30
+1: はります=menempelkan; かざります=memajang; もどします=mengembalikan ke tempatnya; しまいます=menyimpan
+2: かけます=menggantungkan; ならべます=menjajarkan; うえます=menanam; まとめます=merangkum; かたづけます=membereskan; きめます=memutuskan; しらせます=memberitahukan
+3: そうだんします=berkonsultasi, berunding; よしゅうします=mempelajari sebelum pelajaran; ふくしゅうします=mengulang pelajaran
+n: いや=tidak suka
+i: まるい=bulat; うれしい=senang
+b: おこさん=anak (orang lain); じゅぎょう=pelajaran di kelas; こうぎ=kuliah; ミーティング=rapat; よてい=rencana; おしらせ=pengumuman; あんないしょ=buku panduan; カレンダー=kalender; ポスター=poster; ごみばこ=tempat sampah; にんぎょう=boneka; かびん=vas bunga; かがみ=cermin; ひきだし=laci; げんかん=pintu masuk rumah; ろうか=lorong; かべ=dinding; いけ=kolam; こうばん=pos polisi; もとの ところ=tempat semula; まわり=sekeliling; まんなか=tengah-tengah; すみ=pojok; よていひょう=tabel jadwal; きぼう=harapan, permintaan; ミュージカル=drama musikal; つき=bulan; ちきゅう=bumi; うえから にだんめ=tingkat kedua dari atas; おく=bagian dalam; てまえ=bagian depan (dekat kita); まえから にれつめ=baris kedua dari depan; ななめうしろ=serong belakang; ななめまえ=serong depan; そば=dekat, sisi; いち=letak, posisi; にぎょうめ=baris kedua (tulisan)
+l: ～ほど=kira-kira ～
+k: まだ=masih; すると=lalu, ternyata
+u: そのままに します=membiarkan apa adanya; ごくろうさま=terima kasih atas kerjanya (kepada bawahan); なにか ごきぼうが ありますか=apakah ada permintaan; めが さめます=terbangun
+=== 31
+1: はじまります=mulai; のこります=tersisa, tetap tinggal; あつまります=berkumpul
+2: つづけます=melanjutkan; みつけます=menemukan; うけます=mengikuti (ujian); とじます=menutup, memejamkan
+3: にゅうがくします=masuk sekolah; そつぎょうします=lulus sekolah; しゅっせきします=hadir; きゅうけいします=beristirahat sebentar
+i: うつくしい=indah
+b: れんきゅう=libur panjang; さくぶん=karangan; てんらんかい=pameran; けっこんしき=upacara pernikahan; おそうしき=upacara pemakaman; しき=upacara; ほんしゃ=kantor pusat; してん=kantor cabang; きょうかい=gereja; だいがくいん=program pascasarjana; どうぶつえん=kebun binatang; おんせん=pemandian air panas; おきゃく=tamu, pelanggan; だれか=seseorang; インターネット=internet; むら=desa; えいがかん=bioskop; そら=langit; とかい=kota besar; こどもたち=anak-anak; せかいじゅう=seluruh dunia; しぜん=alam; すばらしさ=keindahan, kehebatan; せんもん=bidang keahlian; いがく=ilmu kedokteran; やくがく=ilmu farmasi; かがく=ilmu kimia; せいかがく=biokimia; せいぶつがく=biologi; のうがく=ilmu pertanian; ちがく=ilmu kebumian; ちりがく=geografi; すうがく=matematika; ぶつりがく=fisika; こうがく=ilmu teknik; どぼくこうがく=teknik sipil; でんしこうがく=teknik elektronika; でんきこうがく=teknik elektro; きかいこうがく=teknik mesin; コンピューターこうがく=teknik komputer; いでんしこうがく=rekayasa genetika; けんちくがく=ilmu arsitektur; てんもんがく=astronomi; かんきょうかがく=ilmu lingkungan; せいじがく=ilmu politik; こくさいかんけいがく=hubungan internasional; ほうりつがく=ilmu hukum; けいざいがく=ilmu ekonomi; けいえいがく=ilmu manajemen; しゃかいがく=sosiologi; きょういくがく=ilmu pendidikan; ぶんがく=sastra; げんごがく=linguistik; しんりがく=psikologi; てつがく=filsafat; しゅうきょうがく=ilmu agama; げいじゅつ=seni; びじゅつ=seni rupa; おんがく=musik; たいいくがく=ilmu keolahragaan
+l: ～の ほう=arah ～, bagian ～; ふつうの ～=～ biasa
+k: ずっと=terus-menerus; つきに=dalam sebulan; じゆうに=dengan bebas
+u: きが つきます=menyadari
+=== 32
+1: もどります=kembali; やみます=reda, berhenti (hujan); くもります=mendung; ふきます=bertiup (angin); なおります=sembuh, menjadi baik lagi; つづきます=berlanjut; ひきます=terkena (masuk angin); ひやします=mendinginkan; こまります=kesulitan; あたります=menang (undian)
+2: はれます=cerah
+3: うんどうします=berolahraga; せいこうします=berhasil; しっぱいします=gagal; ごうかくします=lulus ujian
+n: しんぱい=khawatir; じゅうぶん=cukup; さわやか=segar; げんき=sehat, bersemangat
+i: おかしい=aneh, lucu; うるさい=berisik; むしあつい=gerah
+b: インフルエンザ=influenza; そら=langit; たいよう=matahari; ほし=bintang; つき=bulan; かぜ=angin; きた=utara; みなみ=selatan; にし=barat; ひがし=timur; すいどう=air ledeng; エンジン=mesin; チーム=tim; こんや=malam ini; ゆうがた=sore; まえ=sebelumnya; い=lambung; はたらきすぎ=terlalu banyak bekerja; ストレス=stres; ほしうらない=ramalan bintang; おうしざ=rasi Taurus; たからくじ=lotre; けんこう=kesehatan; れんあい=percintaan; おかねもち=orang kaya; てんきよほう=prakiraan cuaca; こうすいかくりつ=peluang hujan; さいこうきおん=suhu tertinggi; さいていきおん=suhu terendah; はれ のち くもり=cerah lalu berawan; くもり ところに よって あめ=berawan, hujan di beberapa tempat; ちほう=daerah, wilayah; にわかあめ／ゆうだち=hujan mendadak, hujan sore; たいふう=topan; にじ=pelangi; しつど=kelembapan; かみなり=petir
+l: そんな ～=～ seperti itu; あんな ～=～ seperti itu (jauh, sudah sama-sama tahu)
+k: おそく=sampai larut; こんな ～=～ seperti ini; もしかしたら=jangan-jangan, mungkin saja
+u: やけど（を） します=terkena luka bakar; けが（を） します=terluka; せき（が） でます=batuk; それは いけませんね=wah, kasihan ya (kepada yang sakit); むりを します=memaksakan diri; ゆっくり します=bersantai, beristirahat
+=== 33
+1: さわぎます=ribut; まもります=mematuhi; はずします=meninggalkan (tempat duduk); うちます=mengirim (telegram); なくなります=meninggal dunia
+2: にげます=melarikan diri; あきらめます=menyerah; なげます=melempar; あげます=menaikkan; さげます=menurunkan; つたえます=menyampaikan
+3: ちゅういします=memperhatikan, berhati-hati; りようします=memanfaatkan
+n: だめ=tidak boleh, tidak berguna
+b: せき=tempat duduk; マーク=tanda; ボール=bola; せんたくき=mesin cuci; きそく=peraturan; しようきんし=dilarang dipakai; たちいりきんし=dilarang masuk; いりぐち=pintu masuk; でぐち=pintu keluar; ひじょうぐち=pintu darurat; むりょう=gratis; ほんじつきゅうぎょう=hari ini tutup; えいぎょうちゅう=sedang buka; しようちゅう=sedang dipakai; ちゅうしゃいはん=pelanggaran parkir; けいさつ=kepolisian; ばっきん=denda; でんぽう=telegram; ひとびと=orang-orang; きゅうよう=urusan mendadak; でんぽうだい=biaya telegram; キトク=keadaan kritis; おもい びょうき=sakit parah; あす=besok; るす=tidak ada di rumah; るすばん=menjaga rumah; おいわい=perayaan, hadiah selamat; かなしみ=kesedihan; ひょうしき=rambu; じゅんびちゅう=sedang persiapan; へいてん=tutup toko; ていきゅうび=hari libur tetap; けしょうしつ=toilet, ruang rias; きんえんせき=kursi bebas rokok; よやくせき=kursi yang sudah dipesan; かきげんきん=jauhkan dari api; われもの ちゅうい=awas, barang pecah belah; うんてんしょしんしゃ ちゅうい=awas, pengemudi pemula; こうじちゅう=sedang ada pekerjaan konstruksi; えんそけいひょうはくざいふか=jangan pakai pemutih berklorin; てあらい=cuci dengan tangan; アイロン（ていおん）=setrika suhu rendah; ドライクリーニング=cuci kering
+l: ～き=mesin ～; ～ちゅう=sedang ～; どういう ～=～ yang bagaimana; あと ～=tinggal ～ lagi; ～いない=dalam waktu ～, tidak lebih dari ～
+k: もう=sudah tidak ～ lagi (dengan bentuk negatif); できるだけ=sebisa mungkin; みじかく=dengan singkat; また=dan juga; たとえば=misalnya
+u: ファイト=semangat!; そりゃあ=kalau itu sih
+=== 34
+1: みがきます=menggosok, menyikat; おります=melipat; みつかります=ditemukan; やく=memanggang, membakar; むす=mengukus; たく=menanak; むく=mengupas; きざむ=mencincang
+2: くみたてます=merakit; つけます=mencelupkan, membubuhkan; のせます=menaruh di atas; にる=merebus dengan bumbu; あげる=menggoreng; いためる=menumis; ゆでる=merebus dengan air; かきまぜる=mengaduk
+3: します=memakai (aksesori); しつもんします=mengajukan pertanyaan
+i: ほそい=tipis, ramping; ふとい=tebal, besar garis tengahnya; にがい=pahit
+b: ぼんおどり=tarian festival Bon; スポーツクラブ=pusat kebugaran; かぐ=perabot, mebel; キー=kunci mobil, tuts; シートベルト=sabuk pengaman; せつめいしょ=buku petunjuk; ず=gambar, diagram; せん=garis; やじるし=tanda panah; くろ=hitam; しろ=putih; あか=merah; あお=biru; こん=biru tua; きいろ=kuning; ちゃいろ=cokelat (warna); しょうゆ=kecap asin; ソース=saus; さどう=seni upacara minum teh; おやこどんぶり=nasi mangkuk dengan ayam dan telur; ざいりょう=bahan; とりにく=daging ayam; たまねぎ=bawang bombai; よんぶんの いち=seperempat; ちょうみりょう=bumbu; なべ=panci; ひ=api; どんぶり=mangkuk besar; す=cuka; みそ=miso, pasta kedelai; あぶら=minyak; マヨネーズ=mayones; ケチャップ=saus tomat; からし（マスタード）=mustar; こしょう=merica; とうがらし=cabai; わさび=wasabi; しょうが=jahe; カレーこ=bubuk kari; だいどころようひん=peralatan dapur; やかん=ketel; ふた=tutup; おたま=sendok sayur; まないた=talenan; ほうちょう=pisau dapur; ふきん=lap dapur; フライパン=wajan datar; でんしオーブンレンジ=oven microwave; すいはんき=penanak nasi; しゃもじ=centong nasi; かんきり=pembuka kaleng; せんぬき=pembuka botol; ざる=saringan; ポット=teko, termos; ガスだい=meja kompor; ながしだい=bak cuci piring; かんきせん=kipas pembuang udara
+l: ～か ～=～ atau ～; ～ぶん=porsi untuk ～; ～グラム=～ gram; ～こ=～ buah (benda kecil)
+k: ゆうべ=tadi malam; さっき=barusan; さきに=lebih dulu
+u: きが つきます=menyadari; おちゃを たてます=membuat teh (upacara minum teh); これで いいですか=begini sudah benar; ひに かけます=menaruh di atas api
+=== 35
+1: さきます=mekar; かわります=berubah; こまります=kesulitan; ひろいます=memungut; かかります=tersambung (telepon); まじわります=bergaul
+2: つけます=memberi tanda
+3: なかよくします=berteman akrab, rukun
+n: らく=ringan, nyaman; ひつよう=perlu
+i: ただしい=benar; めずらしい=langka; くわしい=terperinci
+b: かた=orang (sopan); むこう=seberang; しま=pulau; むら=desa; みなと=pelabuhan; きんじょ=sekitar rumah; おくじょう=atap datar gedung; かいがい=luar negeri; やまのぼり=mendaki gunung; ハイキング=jalan-jalan di alam; きかい=kesempatan; きょか=izin; まる=lingkaran; そうさ=pengoperasian; ほうほう=cara; せつび=fasilitas; カーテン=tirai; ひも=tali; ふた=tutup; は=daun; きょく=lagu; たのしみ=kesenangan; アフリカ=Afrika; やこうバス=bus malam; りょこうしゃ=biro perjalanan; スキーじょう=tempat bermain ski; しゅ=merah terang; ことわざ=peribahasa
+k: もっと=lebih; はじめに=pertama-tama
+u: これで おわります=kita akhiri sampai di sini; それなら=kalau begitu
+=== 36
+1: とどきます=sampai (barang); うちます=mengetik; ふとります=menjadi gemuk; はこびます=mengangkut; とびます=terbang; ふくむ=mengandung
+2: でます=ikut (pertandingan); やせます=menjadi kurus; すぎます=lewat; なれます=terbiasa
+3: ちょきんします=menabung; チャレンジします=mencoba tantangan
+n: とくべつ=istimewa; あんぜん=aman
+i: かたい=keras; やわらかい=lunak
+b: こうじょう=pabrik; けんこう=kesehatan; けんどう=kendo; おきゃくさま=tamu, pelanggan (sopan); すいえい=renang; タンゴ=tari tango; きもち=perasaan; のりもの=kendaraan; れきし=sejarah; ～せいき=abad ke-～; とおく=tempat yang jauh; きしゃ=kereta uap; きせん=kapal uap; うちゅう=antariksa; ちきゅう=bumi; えいようそ=zat gizi; たんすいかぶつ=karbohidrat; いも=umbi-umbian; しぼう=lemak; とうふ=tahu; たんぱくしつ=protein; まめ=kacang-kacangan; のり=rumput laut kering; カルシウム=kalsium; かいそう=rumput laut; ビタミン=vitamin
+l: でんし～=～ elektronik; けいたい～=～ yang bisa dibawa-bawa; ～ずつ=masing-masing ～, sedikit demi sedikit; ～とか、～とか=misalnya ～ dan ～; おおぜいの ～=banyak ～ (orang)
+k: まいしゅう=setiap minggu; まいつき=setiap bulan; まいとし／まいねん=setiap tahun; やっと=akhirnya; かなり=cukup, lumayan; かならず=pasti, selalu; ぜったいに=sama sekali; じょうずに=dengan pandai; できるだけ=sebisa mungkin; このごろ=belakangan ini; その ほうが ～=yang itu lebih ～
+u: して いらっしゃいます=sedang melakukan (menghormati); きそくただしい せいかつを する=hidup teratur; はやね、はやおきを する=tidur dan bangun lebih awal; うんどうする=berolahraga; よく あるく=banyak berjalan kaki; すききらいが ない=tidak pilih-pilih makanan; えいようの バランスを かんがえて たべる=makan dengan gizi seimbang; けんこうしんだんを うける=menjalani pemeriksaan kesehatan; よふかしを する=begadang; あまり うんどうしない=jarang berolahraga; すききらいが ある=pilih-pilih makanan; よく インスタントしょくひんを たべる=sering makan makanan instan; がいしょくが おおい=sering makan di luar; たばこを すう=merokok; よく おさけを のむ=sering minum minuman beralkohol
+=== 37
+1: しかります=memarahi; さそいます=mengajak; おこします=membangunkan; たのみます=meminta tolong; とります=mencuri; ふみます=menginjak; こわします=merusak; よごします=mengotori; おこないます=mengadakan; ねむります=tidur; ほります=memahat, menggali; ころす=membunuh; うつ=menembak; さす=menusuk; かむ=menggigit; ひく=menggilas; ぬすむ=mencuri; はこぶ=mengangkut
+2: ほめます=memuji; うめたてます=mengurug (laut); はねる=menabrak hingga terpental; たすける=menolong
+3: しょうたいします=mengundang; ちゅういします=menegur; ゆしゅつします=mengekspor; ゆにゅうします=mengimpor; ほんやくします=menerjemahkan; はつめいします=menemukan (ciptaan baru); はっけんします=menemukan (yang belum diketahui); せっけいします=merancang; りようします=memanfaatkan; しょうとつする=bertabrakan; ついとつする=menabrak dari belakang; ゆうかいする=menculik; ハイジャックする=membajak pesawat; ついらくする=jatuh (pesawat); ばくはつする=meledak; ちんぼつする=tenggelam (kapal)
+n: ごうか=mewah
+b: こめ=beras; むぎ=gandum; せきゆ=minyak bumi; げんりょう=bahan baku; デート=kencan; どろぼう=pencuri; けいかん=polisi; けんちくか=arsitek; かがくしゃ=ilmuwan; まんが=komik; せかいじゅう=seluruh dunia; ぎじゅつ=teknologi, teknik; とち=tanah, lahan; そうおん=kebisingan; アクセス=akses, jalur menuju tempat; ～せいき=abad ke-～; ちょうこく=ukiran, patung; なかま=teman, kelompok; ねずみ=tikus; ねむりねこ=ukiran kucing tidur
+l: ～じゅう=seluruh ～; ～に よって=oleh ～
+k: その あと=setelah itu; いっしょうけんめい=dengan sekuat tenaga
+u: いっぴきも いません=seekor pun tidak ada
+=== 38
+1: はこびます=mengangkut; なくなります=meninggal dunia; きります=mematikan (sakelar); おします=membubuhkan (cap)
+2: そだてます=membesarkan, merawat; いれます=menyalakan (sakelar); かけます=mengunci (dengan かぎを)
+3: にゅういんします=masuk rumah sakit; たいいんします=keluar dari rumah sakit; せいりします=merapikan; けんかします=bertengkar
+n: だいすき=sangat suka; ふしぎ=ajaib, aneh
+i: きもちが いい=terasa nyaman; きもちが わるい=terasa mual; おおきな ～=～ yang besar; ちいさな ～=～ yang kecil; おとなしい=pendiam, penurut
+b: あかちゃん=bayi; しょうがっこう=SD; ちゅうがっこう=SMP; えきまえ=depan stasiun; かいがん=pantai; うそ=bohong; しょるい=dokumen; でんげん=sumber listrik; かいらん=surat edaran; けんきゅうしつ=ruang penelitian; はんこ=stempel nama; ふたご=anak kembar; しまい=kakak beradik perempuan; ごねんせい=siswa kelas lima; せいかく=sifat, watak; クラス=kelas; ねんちゅうぎょうじ=acara tahunan; おしょうがつ=tahun baru; ひなまつり=festival anak perempuan; たなばた=festival bintang; おぼん=masa peringatan arwah leluhur; おつきみ=menikmati bulan purnama; おおみそか=malam tahun baru, 31 Desember
+l: ～せい=buatan ～; ～さつ=～ buah (buku); ～てん=～ poin
+k: きちんと=dengan rapi
+u: あ、いけない=aduh, gawat; おさきに しつれいします=saya pulang duluan; にて います=mirip; せわを します=mengurus, merawat; じかんが たちます=waktu berlalu
+=== 39
+1: とおります=lewat; しにます=meninggal; うかがいます=bertanya, berkunjung (merendah); ぶつかります=bertabrakan; ならびます=berbaris, antre; あいます=cocok, pas
+2: こたえます=menjawab; たおれます=roboh, jatuh; やけます=terbakar, terpanggang
+3: びっくりします=terkejut; がっかりします=kecewa; あんしんします=merasa lega; ちこくします=terlambat; そうたいします=pulang lebih awal; りこんします=bercerai; けんかします=bertengkar; せいようかします=menjadi kebarat-baratan; うっとりする=terpesona; いらいらする=kesal, gelisah; どきどきする=berdebar-debar; はらはらする=cemas, tegang; わくわくする=bersemangat menanti
+n: ふくざつ=rumit; じゃま=mengganggu
+i: きたない=kotor; うれしい=senang; かなしい=sedih; はずかしい=malu; たのしい=menyenangkan; さびしい=kesepian; うらやましい=iri; なつかしい=rindu masa lalu
+b: じしん=gempa bumi; たいふう=topan; かじ=kebakaran; じこ=kecelakaan; おみあい=perjodohan; でんわだい=tagihan telepon; ～だい=biaya ～; フロント=resepsionis hotel; タオル=handuk; せっけん=sabun; おおぜい=banyak orang; トラック=truk; おとな=orang dewasa; ようふく=pakaian bergaya Barat; せいじんしき=upacara kedewasaan; きもち=perasaan
+l: ～ごうしつ=kamar nomor ～
+k: とちゅう=tengah jalan; いまでは=kini
+u: あせ（を かきます）=berkeringat; おつかれさまでした=terima kasih atas kerja kerasnya
+=== 40
+1: はかります=mengukur; あいます=cocok, pas; よいます=mabuk; いらっしゃいます=datang (menghormati); つみます=memuat; うごかします=menggerakkan, menjalankan; たす=menambah; ひく=mengurangi; わる=membagi
+2: かぞえます=menghitung; たしかめます=memastikan; かける=mengalikan
+3: しゅっぱつします=berangkat; とうちゃくします=tiba; うわさします=bergosip
+n: きけん=berbahaya; ひつよう=perlu
+b: うちゅう=antariksa; ちきゅう=bumi; ぼうねんかい=pesta akhir tahun; しんねんかい=pesta tahun baru; にじかい=acara lanjutan setelah pesta; たいかい=turnamen; マラソン=maraton; コンテスト=lomba; おもて=bagian depan; うら=bagian belakang; へんじ=jawaban, balasan; もうしこみ=pendaftaran; ほんとう=benar, sungguhan; まちがい=kesalahan; きず=luka gores, cacat; ズボン=celana; ながさ=panjangnya; おもさ=beratnya; たかさ=tingginya; おおきさ=besarnya; ～びん=penerbangan ～; グラム=gram; テスト=ujian, tes; せいせき=nilai, hasil belajar; ようす=tampak luar, keadaan; じけん=kasus, peristiwa; オートバイ=sepeda motor; ばくだん=bom; うんてんしゅ=sopir; はんにん=pelaku kejahatan; たんい=satuan ukuran; せん=garis; かたち=bentuk; もよう=corak; めんせき=luas (bidang); へいほうセンチメートル=sentimeter persegi; へいほうメートル=meter persegi; へいほうキロメートル=kilometer persegi; ミリメートル=milimeter; センチメートル=sentimeter; メートル=meter; キロメートル=kilometer; たいせき／ようせき=volume, isi; りっぽうセンチメートル=sentimeter kubik; りっぽうメートル=meter kubik; ミリリットル=mililiter; シーシー=cc; リットル=liter; ミリグラム=miligram; キログラム=kilogram; トン=ton; けいさん=hitungan; は（イコール）=sama dengan; ちょくせん=garis lurus; きょくせん=garis lengkung; てんせん=garis putus-putus; えん（まる）=lingkaran; さんかくけい=segitiga; しかくけい=segi empat; たてじま=garis-garis tegak; よこじま=garis-garis mendatar; チェック=kotak-kotak; みずたま=bintik-bintik; はながら=motif bunga; むじ=polos
+l: ～ごう=nomor ～ (kereta, topan); ～こ=～ buah (benda kecil); ～ほん、～ぼん、～ぽん=～ batang (benda panjang); ～はい、～ばい、～ぱい=～ cangkir, ～ gelas; ～キロ=～ kilogram, ～ kilometer; ～センチ=～ sentimeter; ～ミリ=～ milimeter; ～いじょう=～ ke atas; ～いか=～ ke bawah; はなれた ～=～ yang jauh terpisah
+k: ところで=ngomong-ngomong; きゅうに=tiba-tiba; いまでも=sampai sekarang pun
+u: さあ=entahlah …; どうでしょうか=bagaimana ya (sopan); てに いれます=memperoleh
+=== 41
+1: いただきます=menerima (merendah); くださいます=memberi (menghormati); やります=memberi (kepada anak, hewan, tanaman); よびます=mengundang, memanggil; あずかります=menerima titipan; たすかります=terselamatkan, terbantu; くらします=hidup, menjalani hari
+2: とりかえます=menukar, mengganti; いじめます=mengganggu, merundung; たすけます=menolong
+3: しんせつに します=memperlakukan dengan baik
+n: まっしろ=putih bersih
+i: かわいい=manis, lucu
+b: おとしだま=uang tahun baru untuk anak; おみまい=jengukan, hadiah untuk orang sakit; きょうみ=minat; じょうほう=informasi; ぶんぽう=tata bahasa; はつおん=pengucapan; さる=monyet; えさ=pakan; おもちゃ=mainan; えほん=buku bergambar; えはがき=kartu pos bergambar; ドライバー=obeng; ハンカチ=saputangan; くつした=kaus kaki; てぶくろ=sarung tangan; ゆびわ=cincin; バッグ=tas; そふ=kakek saya; そぼ=nenek saya; まご=cucu; おじ=paman saya; おじさん=paman (orang lain); おば=bibi saya; おばさん=bibi (orang lain); おととし=dua tahun lalu; せんじつ=beberapa hari lalu; むかしばなし=dongeng zaman dulu; かめ=kura-kura; おしろ=istana, kastel; おひめさま=putri raja; りく=daratan; けむり=asap; なかみ=isi
+k: ある ～=suatu ～; たのしく=dengan gembira; すると=lalu, ternyata
+u: おいわい（を） します=merayakan, memberi hadiah selamat; もうしわけ ありません=mohon maaf sebesar-besarnya
+=== 42
+1: つつみます=membungkus; わかします=mendidihkan; はさむ=menjepit; きる=memotong; はる=menempelkan; けずる=meraut; けす=menghapus
+2: まぜます=mencampur; とじる=menjilid; とめる=menjepit, menyematkan; ゆるめる=melonggarkan
+3: けいさんします=menghitung; ファイルする=memasukkan ke map; けいさんする=menghitung
+i: あつい=tebal; うすい=tipis
+b: べんごし=pengacara; おんがくか=musisi; きょういく=pendidikan; れきし=sejarah; ぶんか=budaya; しゃかい=masyarakat; ほうりつ=hukum; せんそう=perang; へいわ=perdamaian; もくてき=tujuan; あんぜん=keselamatan, keamanan; ろんぶん=makalah ilmiah; かんけい=hubungan; ミキサー=blender; やかん=ketel; せんぬき=pembuka botol; かんきり=pembuka kaleng; かんづめ=makanan kaleng; ふろしき=kain pembungkus; そろばん=sempoa; たいおんけい=termometer badan; ざいりょう=bahan; いし=batu; ピラミッド=piramida; データ=data; ファイル=map, berkas; こくれん=Perserikatan Bangsa-Bangsa; ローン=pinjaman, kredit; セット=satu set; あと=sisanya; カップラーメン=mi instan dalam gelas; インスタントラーメン=mi instan; なべ=panci; どんぶり=mangkuk besar; しょくひん=bahan makanan; ちょうさ=survei, penyelidikan; カップ=cangkir, gelas; ホッチキス=stapler; クリップ=klip kertas; がびょう／おしピン=paku payung; カッター=pisau pemotong kertas; はさみ=gunting; セロテープ=selotip; ガムテープ=lakban; のり=lem; えんぴつけずり=rautan pensil; けしゴム=penghapus; しゅうせいえき=cairan koreksi; パンチ=pelubang kertas; でんたく=kalkulator; のこぎり=gergaji; かなづち=palu; じょうぎ=penggaris; ものさし=penggaris, alat ukur panjang; ペンチ=tang
+l: ～の かわりに=sebagai pengganti ～
+k: なぜ=mengapa
+u: あなを あける=melubangi; くぎを うつ=memaku; せんを ひく=membuat garis; ねじを しめる=mengencangkan sekrup
+=== 43
+1: へります=berkurang; あがります=naik; さがります=turun; なくなります=habis, hilang
+2: ふえます=bertambah; きれます=putus; とれます=lepas; おちます=jatuh
+n: じょうぶ=kuat, tahan lama; へん=aneh; しあわせ=bahagia; てきとう=cocok, sesuai; かっぱつ=aktif; せいじつ=tulus, jujur; わがまま=egois; がんこ=keras kepala; すなお=penurut, polos; いじわる=usil, jahat; かちき=pantang kalah; しんけいしつ=mudah cemas
+i: うまい=enak; まずい=tidak enak; つまらない=membosankan; あかるい=ceria; くらい=muram; つめたい=dingin, tidak ramah; きびしい=tegas, keras
+b: ガソリン=bensin; ひ=api; だんぼう=pemanas ruangan; れいぼう=pendingin ruangan; センス（ふくの ～が ある）=selera (dalam berpakaian); かいいん=anggota; ねんれい=usia; しゅうにゅう=penghasilan; ばら=mawar; ドライブ=jalan-jalan naik mobil
+k: いまにも=seolah akan segera; ぴったり=pas sekali; その うえ=lagi pula
+u: ～と いいます=bernama ～; きが ながい=sabar; きが みじかい=tidak sabaran; きが つよい=berkemauan keras; きが よわい=mudah gentar
+=== 44
+1: なきます=menangis; わらいます=tertawa; かわきます=kering; すべります=licin, tergelincir; おきます=terjadi (kecelakaan); いやがります=enggan, tidak mau (orang lain); そる=mencukur
+2: ぬれます=basah; わかれます=berpisah; わける=membagi, membelah (rambut)
+3: ちょうせつします=mengatur, menyesuaikan
+n: あんぜん=aman; ていねい=sopan, teliti
+i: こまかい=kecil-kecil, halus; こい=kental, pekat; うすい=tipis
+b: くうき=udara; なみだ=air mata; わしょく=masakan Jepang; ようしょく=masakan Barat; おかず=lauk; りょう=jumlah, porsi; はんぶん=setengah; シングル=kamar satu orang; ツイン=kamar dua tempat tidur; たんす=lemari laci; せんたくもの=cucian; りゆう=alasan; カット=potong rambut; シャンプー=sampo; ショート=rambut pendek; じゅんじょ=urutan; ひょうげん=ungkapan; びよういん=salon; りはつてん=tempat pangkas rambut; パーマ=pengeritingan rambut; セット=penataan rambut; リンス=kondisioner; トリートメント=perawatan rambut; ブロー=pengeringan rambut dengan alat; ヘアダイ=pewarnaan rambut; ボブ=potongan bob; レイヤーカット=potongan berlapis; ソバージュ=keriting kecil-kecil; おかっぱ=potongan bob berponi lurus; みつあみ=kepang tiga; ポニーテール=kucir kuda; まるがり=potongan cepak; ちょうはつ=rambut panjang; リーゼント=jambul ala rockabilly
+l: ～ばい=～ kali lipat; これら=ini (jamak)
+u: どう なさいますか=mau dibuat bagaimana (sopan); どういうふうに なさいますか=mau dibuat seperti apa (sopan); ～みたいに して ください=tolong buat seperti ～; これで よろしいでしょうか=begini sudah cocok (sopan); えんぎが わるい=membawa sial
+=== 45
+1: あやまります=meminta maaf; あいます=mengalami (kecelakaan); ねむります=tidur; なります=berbunyi; もぐる=masuk ke bawah (meja)
+2: しんじます=percaya; そなえる=bersiap menghadapi; たくわえる=menyimpan sebagai persediaan; きめます=memutuskan
+3: よういします=menyiapkan; キャンセルします=membatalkan; ゆうしょうします=menjadi juara; セットします=menyetel; ひなんする=mengungsi; かくにんします=memastikan; てんけんする=memeriksa kondisi
+b: ほしょうしょ=kartu garansi; りょうしゅうしょ=kuitansi; まちがいでんわ=salah sambung; キャンプ=berkemah; かかり=petugas, bagian; ちゅうし=pembatalan; てん=nilai, poin; レバー=tuas; かかりいん=petugas; コース=rute, jalur; スタート=start, awal; なやみ=masalah, kegelisahan; めざましとけい=jam beker; かいとう=jawaban, tanggapan; ひじょうの ばあい=dalam keadaan darurat; そなえ=persiapan; かぐ=perabot, mebel; しょうかき=alat pemadam api; ひじょうよう=untuk keadaan darurat; ふくろ=kantong; ちいき=wilayah; ひなんばしょ=tempat mengungsi; ちじん=kenalan; ゆうじん=teman; れんらくさき=kontak yang bisa dihubungi; と=pintu; がけくずれ=tebing longsor; やまくずれ=tanah longsor di gunung; きんきゅう=darurat
+l: ～さつ=lembar ～ (uang kertas); ～い=peringkat ～
+k: ちゃんと=dengan benar, semestinya; たのしみに して います=menantikannya; それでも=meskipun begitu; あわてて=dengan panik, terburu-buru
+u: うまく いきます=berjalan lancar; おくりもの（を） します=memberi hadiah; いじょうです=sekian; めが さめます=terbangun; すばやく ひの しまつ=segera matikan api; じしんが おさまる=gempa mereda
+=== 46
+1: やきます=memanggang; わたします=menyerahkan; むかいます=menuju
+2: でます=berangkat (bus)
+3: かえって きます=pulang kembali; にゅうりょくします=memasukkan data
+b: るす=tidak ada di rumah; たくはいびん=jasa pengiriman paket; げんいん=penyebab; ちゅうしゃ=suntikan; しょくよく=nafsu makan; パンフレット=brosur; ステレオ=stereo; こちら=di sini, sebelah sini (sopan); ガスサービスセンター=pusat layanan gas; ガスレンジ=kompor gas; ぐあい=kondisi; ちしき=pengetahuan; ほうこ=gudang harta, sumber yang kaya; システム=sistem; キーワード=kata kunci; いちぶぶん=sebagian; びょう=detik; ジャム=selai; ハム=ham; クッキー=kue kering; チーズ=keju; エプロン=celemek; スカート=rok; スーツ=setelan jas; インフルエンザ=influenza; ストレス=stres; ドラマ=drama; コーラス=paduan suara; メロディー=melodi; スケジュール=jadwal; ティッシュペーパー=tisu; トラブル=masalah, gangguan; レジャー=rekreasi; コロッケ=kroket; オムレツ=telur dadar; ピーマン=paprika hijau; ズボン=celana; ランジェリー=pakaian dalam wanita; キュロット=celana kulot; バレエ=balet; シャンソン=lagu chanson Prancis; アトリエ=studio seni; アンケート=angket; コンクール=lomba; ピエロ=badut; フランクフルト=sosis frankfurter; ソーセージ=sosis; レントゲン=foto rontgen; ノイローゼ=gangguan saraf; アレルギー=alergi; メルヘン=dongeng; アルバイト=kerja paruh waktu; エネルギー=energi; ゲレンデ=lereng ski; テーマ=tema; ビール=bir; コーヒー=kopi; ズック=sepatu kanvas; ホック=kancing kait; メス=pisau bedah; ピンセット=pinset; ゴム=karet; ペンキ=cat; ガラス=kaca; コック=juru masak; パン=roti; カステラ=bolu kasutera; ビロード=beludru; チョッキ=rompi; カルタ=permainan kartu Jepang; マカロニ=makaroni; スパゲッティ=spageti; オペラ=opera; バレリーナ=penari balet
+l: ～の ところ=sekitar ～
+k: ちょうど=tepat; たったいま=baru saja
+u: いま いいでしょうか=apakah sekarang ada waktu; どちらさまでしょうか=maaf, dengan siapa ini; おまたせしました=maaf membuat menunggu; てに はいります=didapat, diperoleh
+=== 47
+1: あつまります=berkumpul; さします=membuka (payung); しりあいます=saling mengenal
+2: わかれます=berpisah; くらべます=membandingkan
+3: ながいきします=berumur panjang; こんやくします=bertunangan
+i: ひどい=parah; こわい=menakutkan, takut
+b: てんきよほう=prakiraan cuaca; はっぴょう=pengumuman, presentasi; じっけん=percobaan; じんこう=jumlah penduduk; におい=bau; かがく=ilmu pengetahuan; いがく=ilmu kedokteran; ぶんがく=sastra; パトカー=mobil polisi; きゅうきゅうしゃ=ambulans; さんせい=setuju; はんたい=tidak setuju, kebalikan; だんせい=pria; じょせい=wanita; バリとう=Pulau Bali; あいて=pasangan, lawan bicara; へいきんじゅみょう=rata-rata usia harapan hidup; はかせ=doktor; のう=otak; ホルモン=hormon; けしょうひん=kosmetik; しらべ=hasil penyelidikan; ぎおんご、ぎたいご=kata tiruan bunyi dan keadaan
+l: ～に よると=menurut ～
+k: どうも=tampaknya; ザーザー（ふる）=(hujan) turun deras; ピューピュー（ふく）=(angin) bertiup kencang; ゴロゴロ（なる）=(petir) bergemuruh; ワンワン（ほえる）=(anjing) menggonggong guk-guk; ニャーニャー（なく）=(kucing) mengeong; カーカー（なく）=(burung gagak) berkoak; げらげら（わらう）=(tertawa) terbahak-bahak; しくしく（なく）=(menangis) terisak-isak; きょろきょろ（みる）=(melihat) celingukan; ぱくぱく（たべる）=(makan) dengan lahap; ぐうぐう（ねる）=(tidur) pulas mendengkur; すらすら（よむ）=(membaca) dengan lancar; ざらざら（して いる）=(terasa) kasar; べたべた（して いる）=(terasa) lengket; つるつる（して いる）=(terasa) licin
+u: おとが します=terdengar bunyi; こえが します=terdengar suara; あじが します=ada rasanya; においが します=tercium bau; けしょう（を） します=berdandan
+=== 48
+1: おろします=menurunkan; かまいません=tidak apa-apa; たのしみます=menikmati
+2: とどけます=mengantarkan; とらえます=menangkap, memikat; しつける=mendidik tata krama; きたえる=melatih, menempa
+3: きょうそうします=berlomba; さんかする=ikut serta; がまんする=bersabar, menahan diri
+n: いや=tidak suka
+i: きびしい=tegas, keras; うつくしい=indah
+b: じゅく=bimbingan belajar; スケジュール=jadwal; せいと=murid; もの=anggota keluarga atau bawahan (merendah); にゅうかん=kantor imigrasi; さいにゅうこくビザ=visa masuk kembali; ～かん=selama ～; ひさしぶり=setelah sekian lama; えいぎょう=penjualan, bisnis; スピード=kecepatan; サーカス=sirkus; げい=atraksi, keahlian; すがた=sosok, penampilan; こころ=hati; しぜん=alam; おとしより=lansia (sopan); ボランティア=sukarelawan; じしん=rasa percaya diri
+l: ～に とって=bagi ～
+k: じゆうに=dengan bebas; それまでに=sebelum waktu itu; もともと=pada dasarnya, sejak awal
+u: せわを します=mengurus, merawat; いい ことですね=itu hal yang baik; かわりを します=menggantikan; けいけんを する=mendapat pengalaman; せきにんを もつ=bertanggung jawab
+=== 49
+1: やすみます=tidur, beristirahat; すごします=menghabiskan (waktu); よります=mampir; いらっしゃいます=ada, pergi, datang (menghormati); めしあがります=makan, minum (menghormati); おっしゃいます=berkata (menghormati); なさいます=melakukan (menghormati); だします=mengalami (demam)
+2: つとめます=bekerja di; かけます=duduk
+3: じゅしょうします=menerima penghargaan
+b: あいさつ=salam, sambutan; はいざら=asbak; りょかん=penginapan tradisional; かいじょう=tempat acara; バスてい=halte bus; ぼうえき=perdagangan luar negeri; こうし=pengajar, pembicara; さくひん=karya; さっか=penulis; ちょうなん=anak laki-laki tertua; しょうがい=disabilitas; さっきょく=pembuatan lagu; かつどう=kegiatan; おたく=rumah Anda (sopan)
+l: ～さま=sapaan hormat (lebih sopan daripada ～さん); ～ねん ～くみ=kelas ～ rombongan ～; おおくの ～=banyak ～; ～で ございます=adalah ～ (sangat sopan); ～と もうします=nama saya ～ (merendah); ～で いらっしゃいます=adalah ～ (menghormati)
+k: かえりに=dalam perjalanan pulang; たまに=sesekali; ちっとも=sama sekali (dengan bentuk negatif); えんりょなく=tanpa sungkan; せかいてきに=di seluruh dunia; それでは=baiklah, kalau begitu
+u: ごらんに なります=melihat (menghormati); ごぞんじです=mengetahui (menghormati); では=kalau begitu; よろしく おつたえ ください=tolong sampaikan salam saya; しつれい いたします=permisi (merendah); おもちです=memiliki (menghormati)
+=== 50
+1: まいります=pergi, datang (merendah); おります=ada (merendah); いただきます=makan, minum, menerima (merendah); もうします=berkata, bernama (merendah); いたします=melakukan (merendah); ぞんじます=mengetahui (merendah); うかがいます=bertanya, berkunjung (merendah); おめに かかります=bertemu (merendah); ございます=ada (sangat sopan); とります=merekam (video); かないます=terkabul; いかします=memanfaatkan
+3: はいけんします=melihat (merendah); きんちょうします=gugup; ほうそうします=menyiarkan; きょうりょくします=bekerja sama; かんしゃします=berterima kasih
+i: うつくしい=indah
+b: わたくし=saya (sangat sopan); ガイド=pemandu; おたく=rumah Anda (sopan); こうがい=pinggiran kota; アルバム=album; さらいしゅう=dua minggu lagi; さらいげつ=dua bulan lagi; さらいねん=dua tahun lagi; はんとし=setengah tahun; しょうきん=uang hadiah; しぜん=alam; きりん=jerapah; ぞう=gajah; ころ=masa, waktu; おれい=ucapan terima kasih; おしろ=istana, kastel
+l: ～で ございます=adalah ～ (sangat sopan)
+k: さいしょに=paling awal; さいごに=paling akhir; ただいま=sekarang (sangat sopan); こころから=dari lubuk hati
+u: ひとこと よろしいでしょうか=bolehkah saya bicara sebentar; はいけい=dengan hormat (pembuka surat); おげんきで いらっしゃいますか=apa kabar (sangat sopan); めいわくを かけます=merepotkan; けいぐ=hormat saya (penutup surat)

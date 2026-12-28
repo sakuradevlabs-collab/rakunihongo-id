@@ -2,7 +2,7 @@ import { useRef, useState } from 'react';
 import { useProgress } from '../app/ProgressProvider.jsx';
 import { useTheme } from '../app/ThemeProvider.jsx';
 import { dayKey, freshProgress, parseProgress } from '../domain/progress.js';
-import { Choices } from './CardsPage.jsx';
+import { Choices } from '../components/Choices.jsx';
 
 export function SettingsPage() {
   const { progress, update } = useProgress();

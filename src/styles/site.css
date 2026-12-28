@@ -53,6 +53,7 @@ main { display: grid; align-content: start; gap: var(--space-5); grid-template-c
 /* tulisan */
 h1 { font: 700 clamp(1.75rem, 6vw, 2.25rem)/1.25 var(--font-latin); letter-spacing: -0.015em; }
 h2 { font-size: 1.25rem; line-height: 1.35; }
+h3 { font-size: 1rem; line-height: 1.35; }
 .lead { font-size: 1.125rem; max-width: 34em; }
 .note { border-radius: var(--radius-sm); background: var(--warning-soft); padding: var(--space-2) var(--space-3); font-size: 0.875rem; justify-self: start; }
 .success { background: var(--success-soft); color: var(--success); font-weight: 600; padding: var(--space-3) var(--space-4); border-radius: var(--radius-md); }
