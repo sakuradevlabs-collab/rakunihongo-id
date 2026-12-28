@@ -14,6 +14,7 @@ export function ChapterPage() {
   const { progress } = useProgress();
   const lesson = lessons.find(l => String(l.number) === bab);
   if (!lesson) return <NotFoundPage />;
+  const notes = Object.values(progress.notes).filter(n => n.link === `bab-${bab}`).length;
   const next = nextPattern(progress, lesson.patterns.map(p => p.id));
   return (
     <>
@@ -39,7 +40,10 @@ export function ChapterPage() {
           );
         })}
       </ol>
-      <Link className="btn fit" to={`/kosakata/${bab}`}>Kosakata Bab {bab}</Link>
+      <div className="actions">
+        <Link className="btn" to={`/kosakata/${bab}`}>Kosakata Bab {bab}</Link>
+        <Link className="btn" to={`/catatan?materi=bab-${bab}`}>{notes ? `Catatan Bab ${bab} (${notes})` : 'Tulis catatan'}</Link>
+      </div>
     </>
   );
 }

@@ -2,10 +2,11 @@ import { readFileSync } from 'node:fs';
 import { expect, test } from 'vitest';
 import { buildExam, EXAMS, examSize, passages } from '../src/data/exam/index.js';
 import { allKanji, kanjiQuestion, levels, MODES } from '../src/data/kanji/index.js';
+import { dictionary, examplesFor, searchDictionary } from '../src/data/dictionary.js';
 import { exerciseById } from '../src/data/lessons/index.js';
 import { quizWords, wordQuestion } from '../src/data/wordQuiz.js';
 import { finishExam, scoreExam, setAnswer, startExam, toggleMark } from '../src/domain/exam.js';
-import { freshProgress, parseProgress, recordGame, toggleSaved } from '../src/domain/progress.js';
+import { freshProgress, parseProgress, deleteNote, recordGame, saveNote, toggleSaved } from '../src/domain/progress.js';
 import { seeded } from '../src/domain/random.js';
 
 const HAN = /[\u4e00-\u9fff々]/;
@@ -89,4 +90,25 @@ test('hasil terbaik permainan dan simpanan kanji', () => {
   p = recordGame(recordGame(p, 'kilat:0', 5), 'kilat:0', 9);
   expect(p.games['kilat:0'].best).toBe(9);
   expect(toggleSaved(toggleSaved(p, '日', 1), '日', 2).saved).toEqual({});
+});
+
+test('kamus: dua arah, bentuk kamus, kanji, dan contoh', () => {
+  const top = (q, f) => searchDictionary(q, f)[0]?.kana;
+  for (const q of ['たべます', 'たべる', '食べる']) expect(top(q), q).toBe('たべます');
+  expect(searchDictionary('makan').slice(0, 3).map(w => w.kana)).toContain('たべます');
+  expect(top('てれび')).toBe('テレビ');
+  expect(searchDictionary('')).toEqual([]);
+  expect(searchDictionary('(')).toBeInstanceOf(Array);
+  expect(searchDictionary('buku', { level: 'n4' }).every(w => w.babs[0] > 25)).toBe(true);
+  const plain = k => dictionary.find(w => w.kana === k).plain;
+  expect(['いきます', 'のみます', 'おきます', 'きます', 'べんきょうします'].map(plain)).toEqual(['いく', 'のむ', 'おきる', 'くる', 'べんきょうする']);
+  for (const e of examplesFor(dictionary.find(w => w.kana === 'たべます'))) expect(e.jp).toMatch(/たべ/);
+});
+
+test('catatan disimpan, terbaca kembali, dan bisa dihapus', () => {
+  const p = saveNote(freshProgress(), 'n1', { title: ' a ', text: ' isi ', link: 'bab-3' }, 5);
+  expect(p.notes.n1).toEqual({ title: 'a', text: 'isi', link: 'bab-3', at: 5 });
+  expect(parseProgress(JSON.parse(JSON.stringify(p))).notes).toEqual(p.notes);
+  expect(parseProgress({ v: 1, patterns: {}, notes: { x: { text: 1 } } }).notes).toEqual({});
+  expect(deleteNote(p, 'n1').notes).toEqual({});
 });

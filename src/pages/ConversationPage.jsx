@@ -4,6 +4,7 @@ import { Chibi } from '../components/Chibi.jsx';
 import { scrollToTop } from '../app/smoothScroll.js';
 import { useProgress } from '../app/ProgressProvider.jsx';
 import { Exercise } from '../components/Exercise.jsx';
+import { SaveButton } from '../components/SaveButton.jsx';
 import { Ja } from '../components/Japanese.jsx';
 import { conversations } from '../data/conversations/index.js';
 import { exerciseById } from '../data/lessons/index.js';
@@ -103,6 +104,7 @@ function Reading({ talk, me, onNext }) {
         <h2>Ungkapan penting</h2>
         <dl className="details stacked">{talk.expressions.map(([jp, text]) => <div key={jp}><Ja as="dt">{jp}</Ja><dd><Lines text={text} /></dd></div>)}</dl>
       </section>
+      <SaveButton id={`c:${talk.id}`} what="percakapan" />
       <button type="button" className="btn primary" onClick={onNext}>Mulai soal pemahaman</button>
     </>
   );

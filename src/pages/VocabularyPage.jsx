@@ -66,6 +66,7 @@ function Chapter({ no }) {
     <>
       <PageTitle jp="ことば">Kosakata</PageTitle>
       <p className="muted"><Lines text={'Kata tiap bab mengikuti daftar kosakata Minna no Nihongo I dan II\nArtinya ditulis sendiri dan belum diperiksa guru'} /></p>
+      <p><Link to="/kamus">Buka kamus</Link> untuk melihat contoh kalimat dan menyimpan kata</p>
       {round && <p className="success" role="status">Latihan selesai, {firstTryCorrect(round)} dari {Object.keys(round.first).length} kata langsung diingat</p>}
       {review.length > 0 && (
         <div className="actions">

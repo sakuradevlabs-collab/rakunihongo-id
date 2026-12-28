@@ -5,6 +5,7 @@ import { PatternDetails } from '../components/PatternDetails.jsx';
 import { lessonPatternById } from '../data/lessons/index.js';
 import { patternChapters } from '../data/patterns/index.js';
 import { searchPatterns } from '../data/patterns/parse.js';
+import { SaveButton } from '../components/SaveButton.jsx';
 import { PageTitle } from '../components/PageTitle.jsx';
 import { NotFoundPage } from './NotFoundPage.jsx';
 import { Lines } from '../components/Lines.jsx';
@@ -50,7 +51,10 @@ export function PatternsPage() {
         <article key={p.id} className="pattern">
           {searching && <p className="small muted">Bab {p.no}</p>}
           <PatternDetails pattern={p} explain={[p.jelas]} examples={p.contoh} />
-          {lessonPatternById[p.id] && <Link className="btn fit" to={`/pelajaran/${p.no}/${p.id}`}>Latih pola ini</Link>}
+          <div className="actions">
+            {lessonPatternById[p.id] && <Link className="btn" to={`/pelajaran/${p.no}/${p.id}`}>Latih pola ini</Link>}
+            <SaveButton id={`p:${p.id}`} what="pola" />
+          </div>
         </article>
       ))}
       {!searching && (

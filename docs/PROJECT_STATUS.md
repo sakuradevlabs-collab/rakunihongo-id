@@ -16,7 +16,9 @@ Diperbarui 28 Desember 2026.
 | Karakter chibi sakura di beranda, halaman daftar, dan halaman selesai | SEBAGIAN | Gambar dari pemilik proyek. Asal dan hak pakainya PERLU_CEK sebelum situs dibuka untuk umum |
 | Latar pagoda, Gunung Fuji, dan sakura, siang dan malam; lembar materi di tengah layar | SEBAGIAN | Gambar dari pemilik proyek, asal dan hak pakainya PERLU_CEK sebelum situs dibuka untuk umum. Gerak mati bila perangkat meminta gerak dikurangi. Lihat DESIGN_REFERENCES.md |
 | Terbit di GitHub Pages | TERTUNDA | Menunggu repository. Alurnya sudah ada di `.github/workflows/deploy.yml`, BELUM DIUJI |
-| Mendengar, kamus terpisah, catatan, materi tersimpan selain kanji | TERTUNDA | Tidak ditampilkan di menu sampai berfungsi |
+| Kamus dua arah: kana, kanji, bentuk kamus, contoh kalimat, saringan tingkat dan jenis kata | SEBAGIAN | Isi dari kosakata Bab 1–50, PERLU_CEK. Kanji hanya untuk kata yang memakai 246 kanji belajar, contoh hanya untuk kata yang muncul di pola kalimat |
+| Materi tersimpan (kata, kanji, pola, percakapan) dan Catatan Saya | SELESAI | Disimpan di browser dan ikut dalam file progres |
+| Mendengar | TERTUNDA | Tidak ditampilkan di menu sampai berfungsi |
 | Akun | TERTUNDA | Tahap akhir. Cara menambahkannya ada di README |
 
 ## Keputusan teknis

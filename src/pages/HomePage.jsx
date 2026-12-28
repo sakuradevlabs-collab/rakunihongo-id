@@ -59,6 +59,10 @@ export function HomePage() {
         <li><Link to="/pelajaran#percakapan"><strong>Percakapan</strong><span>{talks} dari {conversations.length} percakapan selesai</span></Link></li>
         <li><Link to="/permainan"><strong>Permainan</strong><span>5 permainan untuk kana, kata, kanji, dan kalimat</span></Link></li>
         <li><Link to="/ujian"><strong>Ujian Latihan</strong><span>{progress.exam ? 'Ujianmu belum selesai' : lastExam ? `Ujian terakhir: ${lastExam[0]} dari ${lastExam[1]} benar` : 'Paket soal N5 dan N4 dengan pembahasan'}</span></Link></li>
+        <li><Link to="/kamus"><strong>Kamus</strong><span>Cari kata Jepang atau artinya, lengkap dengan contoh</span></Link></li>
+        <li><Link to="/tersimpan"><strong>Tersimpan</strong><span>{Object.keys(progress.saved).length} materi tersimpan</span></Link></li>
+        <li><Link to="/catatan"><strong>Catatan Saya</strong><span>{Object.keys(progress.notes).length} catatan</span></Link></li>
+        <li><Link to="/hasil"><strong>Hasil Belajar</strong><span>{Object.keys(progress.days).length} hari belajar tercatat</span></Link></li>
       </ul>
       <p className="note">Materi buatan sendiri dan belum diperiksa guru bahasa Jepang</p>
     </>

@@ -6,9 +6,9 @@ import { Ja } from '../components/Japanese.jsx';
 import { KanjiPractice } from '../components/KanjiPractice.jsx';
 import { Lines } from '../components/Lines.jsx';
 import { PageTitle } from '../components/PageTitle.jsx';
+import { SaveButton } from '../components/SaveButton.jsx';
 import { StrokeCredit, StrokeOrder } from '../components/StrokeOrder.jsx';
 import { kanjiById, levelById, levels, MODES, parseKanjiKey } from '../data/kanji/index.js';
-import { toggleSaved } from '../domain/progress.js';
 import { due } from '../domain/schedule.js';
 import { NotFoundPage } from './NotFoundPage.jsx';
 
@@ -110,13 +110,11 @@ function Group({ level, group }) {
 
 export function KanjiDetailPage() {
   const { id } = useParams();
-  const { progress, update } = useProgress();
   const item = kanjiById[id];
   if (!item) return <NotFoundPage />;
   const all = levelById[item.level].items;
   const at = all.findIndex(k => k.id === id);
   const [prev, next] = [all[at - 1], all[at + 1]];
-  const saved = !!progress.saved[id];
   return (
     <div className="narrow">
       <Link className="back" to={`/kanji/${item.level}/${item.group.no}`}>‹ {item.group.name}</Link>
@@ -130,7 +128,7 @@ export function KanjiDetailPage() {
         <h2>Contoh kata</h2>
         <dl className="vocab single">{item.words.map(w => <div key={w.kanji}><Ja as="dt">{w.kanji}（{w.kana}）</Ja><dd>{w.arti}</dd></div>)}</dl>
       </section>
-      <button type="button" className="btn fit" aria-pressed={saved} onClick={() => update(old => toggleSaved(old, id, Date.now()))}>{saved ? '✓ Tersimpan, hapus dari simpanan' : 'Simpan kanji ini'}</button>
+      <SaveButton id={id} what="kanji" />
       <StrokeCredit />
       <nav className="pager" aria-label="Kanji lain">
         {prev && <Link className="btn" to={`/kanji/huruf/${prev.id}`}>‹ <Ja>{prev.id}</Ja></Link>}

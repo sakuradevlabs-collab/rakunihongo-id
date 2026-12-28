@@ -1,11 +1,12 @@
 // Bentuk data progres satu pelajar. Tidak tahu di mana data disimpan.
 import { STAGES } from './schedule.js';
 
-export const freshProgress = () => ({ v: 1, patterns: {}, exercises: {}, cards: {}, kana: {}, kanji: {}, saved: {}, games: {}, exam: null, exams: [], days: {} });
+export const freshProgress = () => ({ v: 1, patterns: {}, exercises: {}, cards: {}, kana: {}, kanji: {}, saved: {}, notes: {}, games: {}, exam: null, exams: [], days: {} });
 
 const isObject = x => x !== null && typeof x === 'object' && !Array.isArray(x);
 const pick = (source, valid) => Object.fromEntries(Object.entries(isObject(source) ? source : {}).filter(([, x]) => valid(x)));
 const isRecord = x => isObject(x) && Number.isInteger(x.stage) && x.stage >= 0 && x.stage < STAGES.length && Number.isFinite(x.due) && Number.isFinite(x.at);
+const isNote = x => isObject(x) && ['title', 'text', 'link'].every(k => typeof x[k] === 'string') && Number.isFinite(x.at);
 const isAnswers = x => isObject(x) && Object.values(x).every(Number.isInteger);
 const isExam = x => isObject(x) && ['n5', 'n4'].includes(x.level) && Number.isInteger(x.seed) && isAnswers(x.answers) && isObject(x.marks) && Number.isFinite(x.startedAt) && (x.endsAt === null || Number.isFinite(x.endsAt));
 const isResult = x => isObject(x) && ['n5', 'n4'].includes(x.level) && Number.isInteger(x.seed) && Number.isFinite(x.at) && Number.isFinite(x.took) && isAnswers(x.answers)
@@ -23,6 +24,7 @@ export function parseProgress(data) {
     kana: pick(data.kana, isRecord),
     kanji: pick(data.kanji, isRecord),
     saved: pick(data.saved, Number.isFinite),
+    notes: pick(data.notes, isNote),
     games: pick(data.games, x => isObject(x) && Number.isFinite(x.best) && Number.isInteger(x.plays)),
     exam: isExam(data.exam) ? data.exam : null,
     exams: (Array.isArray(data.exams) ? data.exams : []).filter(isResult),
@@ -63,4 +65,11 @@ export function recordGame(progress, key, score, lower = false) {
   const old = progress.games[key];
   const best = !old ? score : lower ? Math.min(old.best, score) : Math.max(old.best, score);
   return { ...progress, games: { ...progress.games, [key]: { best, plays: (old?.plays ?? 0) + 1 } } };
+}
+
+// Catatan pribadi: { title, text, link, at }. link = id materi, misalnya "bab-3", atau kosong.
+export const saveNote = (progress, id, { title, text, link }, now) => ({ ...progress, notes: { ...progress.notes, [id]: { title: title.trim(), text: text.trim(), link, at: now } } });
+export function deleteNote(progress, id) {
+  const { [id]: gone, ...rest } = progress.notes;
+  return { ...progress, notes: rest };
 }

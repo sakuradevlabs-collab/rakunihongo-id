@@ -6,6 +6,7 @@ import { useProgress } from '../app/ProgressProvider.jsx';
 import { Exercise } from '../components/Exercise.jsx';
 import { Formula } from '../components/Japanese.jsx';
 import { PatternDetails } from '../components/PatternDetails.jsx';
+import { SaveButton } from '../components/SaveButton.jsx';
 import { Stamp } from '../components/Stamp.jsx';
 import { Vocab } from '../components/Vocab.jsx';
 import { exerciseById, lessonPatternById } from '../data/lessons/index.js';
@@ -69,6 +70,7 @@ function Lesson({ pattern, lesson }) {
         <>
           <PatternDetails pattern={pattern} explain={pattern.explain} examples={pattern.examples} marks={pattern.mark} heading="p" />
           <section className="section"><h2>Kosakata</h2><Vocab words={pattern.vocab} /></section>
+          <SaveButton id={`p:${pattern.id}`} what="pola" />
           <button type="button" className="btn primary" onClick={() => go('paham')}>Mulai soal pemahaman</button>
         </>
       )}

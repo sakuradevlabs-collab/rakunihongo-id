@@ -20,6 +20,9 @@ import { SettingsPage } from '../pages/SettingsPage.jsx';
 import { KanjiDetailPage, KanjiGroupPage, KanjiPage } from '../pages/KanjiPage.jsx';
 import { GamePage, GamesPage } from '../pages/GamesPage.jsx';
 import { ExamPage, ExamResultPage, ExamRunPage } from '../pages/ExamPage.jsx';
+import { DictionaryPage, WordPage } from '../pages/DictionaryPage.jsx';
+import { SavedPage } from '../pages/SavedPage.jsx';
+import { NotesPage } from '../pages/NotesPage.jsx';
 import { NotFoundPage } from '../pages/NotFoundPage.jsx';
 
 // wide: hanya di menu samping laptop. Di HP dibuka dari Beranda, karena menu bawah muat lima.
@@ -34,6 +37,9 @@ const MENU = [
   { to: '/ujian', label: 'Ujian Latihan', jp: '模擬試験', icon: 'exam', wide: true },
 ];
 const EXTRA = [
+  { to: '/kamus', label: 'Kamus', jp: '辞書', icon: 'search', wide: true },
+  { to: '/tersimpan', label: 'Tersimpan', jp: '保存', icon: 'save', wide: true },
+  { to: '/catatan', label: 'Catatan Saya', jp: 'ノート', icon: 'note', wide: true },
   { to: '/hasil', label: 'Hasil Belajar', jp: '学習記録', icon: 'chart' },
   { to: '/pengaturan', label: 'Pengaturan', jp: '設定', icon: 'settings' },
 ];
@@ -98,6 +104,10 @@ export function App() {
           <Route path="kanji" element={<KanjiPage />} />
           <Route path="kanji/huruf/:id" element={<KanjiDetailPage />} />
           <Route path="kanji/:level/:no" element={<KanjiGroupPage />} />
+          <Route path="kamus" element={<DictionaryPage />} />
+          <Route path="kamus/:id" element={<WordPage />} />
+          <Route path="tersimpan" element={<SavedPage />} />
+          <Route path="catatan" element={<NotesPage />} />
           <Route path="permainan" element={<GamesPage />} />
           <Route path="permainan/:game" element={<GamePage />} />
           <Route path="ujian" element={<ExamPage />} />
