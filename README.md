@@ -24,6 +24,17 @@ npm run build    # hasil siap terbit di dist/
 2. Tambahkan kata baru ke `src/data/vocabulary.txt` di bawah babnya. Format dan kode jenis kata ada di `parseVocabulary.js`.
 3. Jalankan `npm test`. Tes menolak jumlah contoh atau soal yang kurang, kanji atau romaji di contoh, dan susunan kata yang tidak cocok dengan jawabannya.
 
+## Menerbitkan
+
+`.github/workflows/tes.yml` menjalankan tes setiap ada perubahan. Situs baru terbit setelah alur "Terbitkan ke GitHub Pages" dijalankan sendiri dari tab Actions, dengan sumber Pages diatur ke GitHub Actions.
+
+Selesaikan dulu sebelum situs dibuka untuk umum:
+
+- [ ] Guru bahasa Jepang memeriksa materi yang berstatus PERLU_CEK di `docs/PROJECT_STATUS.md`
+- [ ] Hak pakai gambar pagoda dan karakter chibi sudah jelas, atau gambarnya diganti
+- [ ] Izin 3A Corporation untuk daftar kosakata per bab sudah ada, atau daftarnya diganti
+- [ ] 3–5 pemula sudah mencoba situs, termasuk latihan mendengar di HP dan laptop
+
 ## Menambah akun nanti
 
 Halaman tidak pernah menyentuh penyimpanan secara langsung. Semuanya lewat `progressRepository` di `src/services/progress/index.js`. Untuk akun, buat repository baru dengan `load`, `save`, dan `subscribe` yang sama, lalu pilih repository itu saat pengguna login. Setiap catatan menyimpan waktu perubahan (`at`), sehingga progres browser dan progres akun bisa digabung.

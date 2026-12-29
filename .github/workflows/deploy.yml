@@ -1,7 +1,6 @@
+# Situs hanya terbit bila dijalankan sendiri lewat tab Actions, supaya tidak terbuka untuk umum tanpa sengaja.
 name: Terbitkan ke GitHub Pages
 on:
-  push:
-    branches: [main]
   workflow_dispatch:
 permissions:
   contents: read

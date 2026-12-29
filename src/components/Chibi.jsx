@@ -13,7 +13,7 @@ const POSES = {
 
 // Karakter penghias. Tidak membawa informasi, jadi disembunyikan dari pembaca layar. Melompat kecil saat disentuh.
 export const Chibi = ({ pose, flip = false, delay = 0 }) => (
-  <motion.span className="chibi" aria-hidden="true"
+  <motion.span tabIndex={-1} className="chibi" aria-hidden="true"
     initial={{ y: -16 }} animate={{ y: 0 }}
     transition={{ type: 'spring', duration: 0.55, bounce: 0.2, delay }}
     whileHover={{ y: -8 }} whileTap={{ y: -16, rotate: flip ? 3 : -3 }}>

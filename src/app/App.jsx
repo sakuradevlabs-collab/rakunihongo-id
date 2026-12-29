@@ -24,6 +24,7 @@ import { ExamPage, ExamResultPage, ExamRunPage } from '../pages/ExamPage.jsx';
 import { DictionaryPage, WordPage } from '../pages/DictionaryPage.jsx';
 import { SavedPage } from '../pages/SavedPage.jsx';
 import { NotesPage } from '../pages/NotesPage.jsx';
+import { ErrorBoundary } from '../components/ErrorBoundary.jsx';
 import { NotFoundPage } from '../pages/NotFoundPage.jsx';
 
 // wide: hanya di menu samping laptop. Di HP dibuka dari Beranda, karena menu bawah muat lima.
@@ -71,6 +72,10 @@ export function App() {
 
   useEffect(() => {
     scrollToTop();
+    // Judul tab mengikuti judul halaman, tanpa hiasan kana di sampingnya.
+    const h1 = document.querySelector('main h1');
+    const latin = [...h1?.childNodes ?? []].filter(n => n.lang !== 'ja').map(n => n.textContent).join('').trim();
+    document.title = home ? 'RAKUNIHONGO.ID' : `${latin || h1?.textContent || 'Belajar'} | RAKUNIHONGO.ID`;
     const target = hash && document.getElementById(hash.slice(1));
     if (target) { target.scrollIntoView(); target.setAttribute('tabindex', '-1'); target.focus({ preventScroll: true }); return; }
     document.querySelector('main h1')?.focus({ preventScroll: true });
@@ -94,6 +99,7 @@ export function App() {
       <main id="isi" tabIndex="-1" ref={main} className={home ? 'home' : 'sheet'}>
         <Perch pathname={pathname} />
         {saveFailed && <p className="note" role="status">Browser ini tidak mengizinkan penyimpanan, jadi progres hilang saat halaman ditutup</p>}
+        <ErrorBoundary pathname={pathname}>
         <Routes>
           <Route index element={<HomePage />} />
           <Route path="pelajaran" element={<LessonListPage />} />
@@ -124,6 +130,7 @@ export function App() {
           <Route path="pengaturan" element={<SettingsPage />} />
           <Route path="*" element={<NotFoundPage />} />
         </Routes>
+        </ErrorBoundary>
       </main>
     </div>
     </MotionConfig>
