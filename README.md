@@ -28,7 +28,7 @@ npm run build    # hasil siap terbit di dist/
 
 `.github/workflows/tes.yml` menjalankan tes setiap ada perubahan. Situs baru terbit setelah alur "Terbitkan ke GitHub Pages" dijalankan sendiri dari tab Actions, dengan sumber Pages diatur ke GitHub Actions.
 
-Selesaikan dulu sebelum situs dibuka untuk umum:
+Pemilik proyek memutuskan penerbitan tidak menunggu daftar ini (29 Desember 2026). Yang belum dicentang tetap perlu diselesaikan:
 
 - [ ] Guru bahasa Jepang memeriksa materi yang berstatus PERLU_CEK di `docs/PROJECT_STATUS.md`
 - [x] Gambar pagoda dan karakter chibi boleh dipakai untuk umum, menurut pemilik proyek (29 Desember 2026)
