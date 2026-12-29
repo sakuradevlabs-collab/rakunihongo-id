@@ -64,7 +64,6 @@ export function HomePage() {
         <li><Link to="/catatan"><strong>Catatan Saya</strong><span>{Object.keys(progress.notes).length} catatan</span></Link></li>
         <li><Link to="/hasil"><strong>Hasil Belajar</strong><span>{Object.keys(progress.days).length} hari belajar tercatat</span></Link></li>
       </ul>
-      <p className="note">Materi buatan sendiri dan belum diperiksa guru bahasa Jepang</p>
     </>
   );
 }

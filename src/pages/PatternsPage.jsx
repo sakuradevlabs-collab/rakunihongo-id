@@ -24,7 +24,7 @@ export function PatternsPage() {
   return (
     <div className="narrow">
       <PageTitle jp="ぶんけい">Pola Kalimat</PageTitle>
-      <p className="muted"><Lines text={`Urutannya mengikuti Minna no Nihongo Bab 1 sampai ${last}\nPenjelasan dan contohnya dibuat sendiri dan belum diperiksa guru`} /></p>
+      <p className="muted">Urutannya mengikuti Minna no Nihongo Bab 1 sampai {last}</p>
       <details>
         <summary>Cara membaca rumus</summary>
         <ul className="legend">

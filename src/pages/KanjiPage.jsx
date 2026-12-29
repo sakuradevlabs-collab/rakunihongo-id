@@ -73,7 +73,7 @@ export function KanjiPage() {
         </section>
       ))}
       <p className="small muted"><Lines text={'Ini daftar belajar, bukan daftar resmi JLPT, karena JLPT tidak menerbitkan daftar kanji per level\nPembagian N5 dan N4 mengikuti daftar tidak resmi susunan Jonathan Waller'} /></p>
-      <p className="small muted">Cara baca dan jumlah goresan dicocokkan dengan <a href="https://www.edrdg.org/wiki/index.php/KANJIDIC_Project" target="_blank" rel="noreferrer">KANJIDIC</a> milik EDRDG, sedangkan artinya kami tulis sendiri dan belum diperiksa guru</p>
+      <p className="small muted">Cara baca dan jumlah goresan dicocokkan dengan <a href="https://www.edrdg.org/wiki/index.php/KANJIDIC_Project" target="_blank" rel="noreferrer">KANJIDIC</a> milik EDRDG</p>
       <StrokeCredit />
     </>
   );

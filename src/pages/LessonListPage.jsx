@@ -5,7 +5,6 @@ import { conversations } from '../data/conversations/index.js';
 import { scripts } from '../data/kana.js';
 import { levels, MODES } from '../data/kanji/index.js';
 import { lessons } from '../data/lessons/index.js';
-import { Lines } from '../components/Lines.jsx';
 import { PageTitle } from '../components/PageTitle.jsx';
 import { patternStatus } from '../domain/progress.js';
 
@@ -54,7 +53,7 @@ export function LessonListPage() {
             done={status === 'selesai'} status={{ baru: 'Belum mulai', sedang: 'Sedang dipelajari', selesai: 'Selesai' }[status]} />;
         })}
       </ol>
-      <p className="muted"><Lines text={'Materi ditulis sendiri dan belum diperiksa guru bahasa Jepang\nUntuk membaca pola tanpa latihan, buka Pola Kalimat'} /></p>
+      <p className="muted">Untuk membaca pola tanpa latihan, buka Pola Kalimat</p>
     </>
   );
 }
