@@ -31,7 +31,7 @@ npm run build    # hasil siap terbit di dist/
 Selesaikan dulu sebelum situs dibuka untuk umum:
 
 - [ ] Guru bahasa Jepang memeriksa materi yang berstatus PERLU_CEK di `docs/PROJECT_STATUS.md`
-- [ ] Hak pakai gambar pagoda dan karakter chibi sudah jelas, atau gambarnya diganti
+- [x] Gambar pagoda dan karakter chibi boleh dipakai untuk umum, menurut pemilik proyek (29 Desember 2026)
 - [ ] Izin 3A Corporation untuk daftar kosakata per bab sudah ada, atau daftarnya diganti
 - [ ] 3–5 pemula sudah mencoba situs, termasuk latihan mendengar di HP dan laptop
 
