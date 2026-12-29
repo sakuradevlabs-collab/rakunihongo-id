@@ -1,6 +1,6 @@
 # RAKUNIHONGO.ID
 
-Web belajar bahasa Jepang untuk pemula, dijelaskan dalam bahasa Indonesia. React + Vite, tanpa server dan tanpa login.
+Web belajar bahasa Jepang untuk pemula, dijelaskan dalam bahasa Indonesia: https://sakuradevlabs-collab.github.io/rakunihongo-id/ React + Vite, tanpa server dan tanpa login.
 
 ```
 npm install
