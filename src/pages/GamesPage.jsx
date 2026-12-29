@@ -11,6 +11,7 @@ import { PageTitle } from '../components/PageTitle.jsx';
 import { scripts } from '../data/kana.js';
 import { kanjiById, levelById } from '../data/kanji/index.js';
 import { exerciseById, lessons } from '../data/lessons/index.js';
+import { RANGES, rangeOptions } from '../data/listening.js';
 import { pickDistinct } from '../data/similar.js';
 import { quizWordsIn, wordQuestion } from '../data/wordQuiz.js';
 import { countAnswer, recordGame } from '../domain/progress.js';
@@ -18,8 +19,6 @@ import { current, firstTryCorrect, isDone, isFirstTry, shuffle, startRound, subm
 import { answer } from '../domain/schedule.js';
 import { NotFoundPage } from './NotFoundPage.jsx';
 
-const RANGES = Array.from({ length: 10 }, (_, i) => [i * 5 + 1, i * 5 + 5]);
-const rangeOptions = RANGES.map(([a, b], i) => [String(i), `Bab ${a}–${b}`]);
 const levelOptions = [['n5', 'N5'], ['n4', 'N4']];
 const kanaRows = [['dasar', 'Huruf dasar'], ['tanda', 'Huruf bertanda']];
 

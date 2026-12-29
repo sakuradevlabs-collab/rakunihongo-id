@@ -1,6 +1,6 @@
 # Status proyek
 
-Diperbarui 28 Desember 2026.
+Diperbarui 29 Desember 2026.
 
 | Bagian | Status | Catatan |
 |---|---|---|
@@ -9,7 +9,7 @@ Diperbarui 28 Desember 2026.
 | Hiragana dan katakana, 222 bunyi dengan latihan | SEBAGIAN | PERLU_CEK oleh guru. Urutan goresan ada untuk semua huruf dasar, bertanda, dan huruf kecil |
 | Kanji: 80 untuk N5 dan 166 untuk N4, dengan arti, onyomi, kunyomi, contoh kata, urutan goresan, latihan, ulangan, dan simpanan | SEBAGIAN | Arti ditulis sendiri, PERLU_CEK. Bacaan dan jumlah goresan sudah dicocokkan dengan KANJIDIC. Pembagian N5/N4 mengikuti daftar tidak resmi Jonathan Waller, bukan daftar resmi JLPT |
 | 5 permainan: pasangkan kata, kartu memori kana, kuis cepat, tantangan kanji, susun kalimat | SELESAI | Hasil terbaik disimpan per pilihan |
-| Ujian latihan N5 dan N4: 36 soal, waktu, tandai soal, hasil per bagian, pembahasan, riwayat | SEBAGIAN | 14 bacaan orisinal PERLU_CEK. Belum ada bagian mendengar. Bukan nilai resmi JLPT |
+| Ujian latihan N5 dan N4: 36 soal, waktu, tandai soal, hasil per bagian, pembahasan, riwayat | SEBAGIAN | 14 bacaan orisinal PERLU_CEK. Belum ada bagian mendengar di ujian. Bukan nilai resmi JLPT |
 | 9 percakapan, masing-masing 8 ucapan, 5 soal, simulasi dari dua sisi | SEBAGIAN | PERLU_CEK oleh guru. Belum ada rekaman suara |
 | Pola Kalimat Bab 1–50 | SEBAGIAN | PERLU_CEK oleh guru |
 | Kosakata Bab 1–50 dengan kartu hafalan per bab dan pencarian | SEBAGIAN | Kata per bab mengikuti PDF daftar kata yang diberikan pemilik proyek, artinya ditulis sendiri, PERLU_CEK. Sebelum situs dibuka untuk umum, tanyakan izin 3A Corporation untuk memuat daftar kata selengkap ini. Belum ada foto. Suara memakai suara Jepang bawaan perangkat |
@@ -18,7 +18,7 @@ Diperbarui 28 Desember 2026.
 | Terbit di GitHub Pages | TERTUNDA | Menunggu repository. Alurnya sudah ada di `.github/workflows/deploy.yml`, BELUM DIUJI |
 | Kamus dua arah: kana, kanji, bentuk kamus, contoh kalimat, saringan tingkat dan jenis kata | SEBAGIAN | Isi dari kosakata Bab 1–50, PERLU_CEK. Kanji hanya untuk kata yang memakai 246 kanji belajar, contoh hanya untuk kata yang muncul di pola kalimat |
 | Materi tersimpan (kata, kanji, pola, percakapan) dan Catatan Saya | SELESAI | Disimpan di browser dan ikut dalam file progres |
-| Mendengar | TERTUNDA | Tidak ditampilkan di menu sampai berfungsi |
+| Mendengar: kata dan kalimat per 5 bab, 9 percakapan dengan soal, putar pelan, ulangi | SEBAGIAN | Memakai suara Jepang bawaan perangkat, bukan rekaman. Diuji dengan suara tiruan, BELUM didengarkan langsung di HP dan laptop. Tanpa suara Jepang, halaman menampilkan cara memasangnya. Rekaman penutur asli TERTUNDA |
 | Akun | TERTUNDA | Tahap akhir. Cara menambahkannya ada di README |
 
 ## Keputusan teknis
@@ -27,7 +27,7 @@ Diperbarui 28 Desember 2026.
 - Mengulang soal atau kartu sebelum waktunya tidak menaikkan tahap ingatan.
 - Huruf Latin hanya muncul di pelajaran kana, sebagai keterangan bunyi.
 - Kalimat di situs tidak diakhiri titik (。 dan .). Kalimat berurutan ditulis di baris sendiri: `\n` di file .js, ` // ` di file pola .txt. Dijaga oleh tes di `tests/content.test.js`.
-- Suara perangkat hanya untuk kata, bukan kalimat, karena partikel は dalam teks kana bisa dibaca keliru.
+- Sebelum dibacakan, partikel は dan へ diganti わ dan え hanya untuk mesin suara (`src/domain/speech.js`), karena teks kana bisa dibaca sesuai hurufnya. Tulisan di layar tidak berubah.
 
 ## Data pihak ketiga
 

@@ -57,6 +57,7 @@ export function HomePage() {
         <li><Link to="/pola"><strong>Pola Kalimat</strong><span>{patternChapters.length} bab untuk dibaca dan dicari</span></Link></li>
         <li><Link to="/kanji"><strong>Kanji</strong><span>{kanjiDue ? `${kanjiDue} soal perlu diulang` : `${kanjiKnown} dari ${allKanji.length} kanji pernah dilatih`}</span></Link></li>
         <li><Link to="/pelajaran#percakapan"><strong>Percakapan</strong><span>{talks} dari {conversations.length} percakapan selesai</span></Link></li>
+        <li><Link to="/mendengar"><strong>Mendengar</strong><span>Latihan mendengar kata, kalimat, dan percakapan</span></Link></li>
         <li><Link to="/permainan"><strong>Permainan</strong><span>5 permainan untuk kana, kata, kanji, dan kalimat</span></Link></li>
         <li><Link to="/ujian"><strong>Ujian Latihan</strong><span>{progress.exam ? 'Ujianmu belum selesai' : lastExam ? `Ujian terakhir: ${lastExam[0]} dari ${lastExam[1]} benar` : 'Paket soal N5 dan N4 dengan pembahasan'}</span></Link></li>
         <li><Link to="/kamus"><strong>Kamus</strong><span>Cari kata Jepang atau artinya, lengkap dengan contoh</span></Link></li>

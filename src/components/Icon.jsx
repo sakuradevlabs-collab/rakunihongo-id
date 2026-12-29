@@ -12,6 +12,7 @@ const PATHS = {
   save: 'M6 4h12v16l-6-4-6 4z',
   note: 'M5 4h14v11l-5 5H5zM14 20v-5h5M8 9h8M8 13h4',
   exam: 'M6 3h12v18H6zM9 8h6M9 12h6M9 16h3',
+  stop: 'M7 7h10v10H7z',
   sound: 'M4 9v6h4l5 4V5L8 9zM17 9a4 4 0 0 1 0 6',
 };
 export const Icon = ({ name }) => (

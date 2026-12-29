@@ -31,6 +31,7 @@ const PERCH = [
   [/^\/tersimpan$/, 'girl-front'],
   [/^\/catatan$/, 'boy-side'],
   [/^\/permainan$/, 'girl-front'],
+  [/^\/mendengar$/, 'girl-side'],
   [/^\/ujian$/, 'boy-front'],
   [/^\/ulangan$/, 'boy-side'],
   [/^\/hasil$/, 'girl-front'],

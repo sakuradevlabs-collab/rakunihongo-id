@@ -77,6 +77,7 @@ function Conversation({ talk }) {
           <div className="actions">
             <button type="button" className="btn primary" onClick={() => { setRole(otherRole); go('susun'); }}>Simulasi sebagai {talk.roles[otherRole]}</button>
             <button type="button" className="btn" onClick={() => go('pola')}>Baca dialog lagi</button>
+            <Link className="btn" to={`/mendengar/percakapan/${talk.slug}`}>Latihan mendengar</Link>
             <Link className="btn" to="/pelajaran">Semua pelajaran</Link>
           </div>
         </section>

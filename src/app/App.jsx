@@ -19,6 +19,7 @@ import { ResultsPage } from '../pages/ResultsPage.jsx';
 import { SettingsPage } from '../pages/SettingsPage.jsx';
 import { KanjiDetailPage, KanjiGroupPage, KanjiPage } from '../pages/KanjiPage.jsx';
 import { GamePage, GamesPage } from '../pages/GamesPage.jsx';
+import { ListeningPage, ListeningRoundPage, ListeningTalkPage } from '../pages/ListeningPage.jsx';
 import { ExamPage, ExamResultPage, ExamRunPage } from '../pages/ExamPage.jsx';
 import { DictionaryPage, WordPage } from '../pages/DictionaryPage.jsx';
 import { SavedPage } from '../pages/SavedPage.jsx';
@@ -32,6 +33,7 @@ const MENU = [
   { to: '/pola', label: 'Pola Kalimat', short: 'Pola', jp: '文型', icon: 'pattern' },
   { to: '/kosakata', label: 'Kosakata', jp: '語彙', icon: 'cards' },
   { to: '/kanji', label: 'Kanji', jp: '漢字', icon: 'kanji', wide: true },
+  { to: '/mendengar', label: 'Mendengar', jp: '聴解', icon: 'sound', wide: true },
   { to: '/ulangan', label: 'Ulangan', jp: '復習', icon: 'repeat' },
   { to: '/permainan', label: 'Permainan', jp: 'ゲーム', icon: 'game', wide: true },
   { to: '/ujian', label: 'Ujian Latihan', jp: '模擬試験', icon: 'exam', wide: true },
@@ -110,6 +112,9 @@ export function App() {
           <Route path="catatan" element={<NotesPage />} />
           <Route path="permainan" element={<GamesPage />} />
           <Route path="permainan/:game" element={<GamePage />} />
+          <Route path="mendengar" element={<ListeningPage />} />
+          <Route path="mendengar/percakapan/:slug" element={<ListeningTalkPage />} />
+          <Route path="mendengar/:mode" element={<ListeningRoundPage />} />
           <Route path="ujian" element={<ExamPage />} />
           <Route path="ujian/soal" element={<ExamRunPage />} />
           <Route path="ujian/hasil/:at" element={<ExamResultPage />} />
