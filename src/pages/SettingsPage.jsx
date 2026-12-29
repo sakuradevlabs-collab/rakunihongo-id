@@ -4,6 +4,7 @@ import { useTheme } from '../app/ThemeProvider.jsx';
 import { dayKey, freshProgress, parseProgress } from '../domain/progress.js';
 import { PageTitle } from '../components/PageTitle.jsx';
 import { Choices } from '../components/Choices.jsx';
+import { InstallSection } from '../components/InstallSection.jsx';
 import { Lines } from '../components/Lines.jsx';
 
 export function SettingsPage() {
@@ -36,6 +37,7 @@ export function SettingsPage() {
     <div className="narrow">
       <PageTitle jp="せってい">Pengaturan</PageTitle>
       <Choices legend="Tema" name="theme" value={choice} onChange={setChoice} options={[['auto', 'Ikuti perangkat'], ['light', 'Terang'], ['dark', 'Gelap']]} />
+      <InstallSection />
       <section className="section">
         <h2>Progres belajar</h2>
         <p><Lines text={'Progres hanya tersimpan di browser ini\nProgres hilang jika data browser dihapus, dan tidak muncul di perangkat lain\nPakai file progres untuk memindahkannya'} /></p>

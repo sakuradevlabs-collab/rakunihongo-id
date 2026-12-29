@@ -19,6 +19,7 @@ Diperbarui 29 Desember 2026.
 | Kamus dua arah: kana, kanji, bentuk kamus, contoh kalimat, saringan tingkat dan jenis kata | SEBAGIAN | Isi dari kosakata Bab 1–50, PERLU_CEK. Kanji hanya untuk kata yang memakai 246 kanji belajar, contoh hanya untuk kata yang muncul di pola kalimat |
 | Materi tersimpan (kata, kanji, pola, percakapan) dan Catatan Saya | SELESAI | Disimpan di browser dan ikut dalam file progres |
 | Mendengar: kata dan kalimat per 5 bab, 9 percakapan dengan soal, putar pelan, ulangi | SEBAGIAN | Memakai suara Jepang bawaan perangkat, bukan rekaman. Diuji dengan suara tiruan, BELUM didengarkan langsung di HP dan laptop. Tanpa suara Jepang, halaman menampilkan cara memasangnya. Rekaman penutur asli TERTUNDA |
+| Pasang di HP dan laptop (PWA), tetap terbuka tanpa internet | SEBAGIAN | Lolos syarat pemasangan Chrome dan diuji tanpa internet di alamat subfolder. BELUM dipasang di HP sungguhan. Suara Jepang bisa tetap perlu internet |
 | Akun | TERTUNDA | Tahap akhir. Cara menambahkannya ada di README |
 
 ## Pemeriksaan akhir versi 1.0.0 (29 Desember 2026)
@@ -34,6 +35,8 @@ Diperbarui 29 Desember 2026.
 - Huruf Latin hanya muncul di pelajaran kana, sebagai keterangan bunyi.
 - Kalimat di situs tidak diakhiri titik (。 dan .). Kalimat berurutan ditulis di baris sendiri: `\n` di file .js, ` // ` di file pola .txt. Dijaga oleh tes di `tests/content.test.js`.
 - Sebelum dibacakan, partikel は dan へ diganti わ dan え hanya untuk mesin suara (`src/domain/speech.js`), karena teks kana bisa dibaca sesuai hurufnya. Tulisan di layar tidak berubah.
+
+- `tools/pwa.js` membuat `dist/sw.js` saat build, berisi daftar semua berkas. Versi baru dipakai setelah semua tab dan aplikasi ditutup, supaya halaman yang sedang terbuka tidak kehilangan berkasnya.
 
 ## Data pihak ketiga
 

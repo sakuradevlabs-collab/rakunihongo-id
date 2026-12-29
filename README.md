@@ -35,6 +35,10 @@ Selesaikan dulu sebelum situs dibuka untuk umum:
 - [ ] Izin 3A Corporation untuk daftar kosakata per bab sudah ada, atau daftarnya diganti
 - [ ] 3–5 pemula sudah mencoba situs, termasuk latihan mendengar di HP dan laptop
 
+## Pemasangan di HP dan laptop
+
+Situs hasil build bisa dipasang dari browser. Nama dan warnanya ada di `public/manifest.webmanifest`, ikonnya di `public/ikon`, dan aturan mode tanpa internet di `tools/sw.template.js`. Ini hanya jalan di alamat https atau localhost, jadi coba dengan `npm run build && npm run preview`.
+
 ## Menambah akun nanti
 
 Halaman tidak pernah menyentuh penyimpanan secara langsung. Semuanya lewat `progressRepository` di `src/services/progress/index.js`. Untuk akun, buat repository baru dengan `load`, `save`, dan `subscribe` yang sama, lalu pilih repository itu saat pengguna login. Setiap catatan menyimpan waktu perubahan (`at`), sehingga progres browser dan progres akun bisa digabung.
